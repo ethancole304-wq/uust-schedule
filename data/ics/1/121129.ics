@@ -177,16 +177,6 @@ LOCATION:3-405\, Корпус 3
 DESCRIPTION:ЭБ-ЭББ-201С\n2 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:25360be275ab65a9@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261207T093500
-DTEND;TZID=Asia/Yekaterinburg:20261207T105500
-SUMMARY:Экономика организации (предприятия) 
- (лекция)
-LOCATION:3-405\, Корпус 3
-DESCRIPTION:ЭБ-ЭББ-201С\n2 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:5bbd84963b6cda55@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261026T131000
@@ -343,6 +333,16 @@ SUMMARY:Основы стартап-менеджмента и проект
  ной акселерации (практика)
 LOCATION:3-204\, Корпус 3
 DESCRIPTION:ИВТ-ИСУ-203Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c824b0bed7b0c334@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261202T080000
+DTEND;TZID=Asia/Yekaterinburg:20261202T092000
+SUMMARY:Управление инвестиционными проекта
+ ми (лекция)
+LOCATION:3-415\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-401С\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:0aba08dd151d35eb@uust-schedule
@@ -564,6 +564,16 @@ SUMMARY:Экономика организации (предприятия)
  (лекция)
 LOCATION:3-204\, Корпус 3
 DESCRIPTION:ЭБ-ЭББ-203Сзу\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7b94e14840eec832@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T093500
+DTEND;TZID=Asia/Yekaterinburg:20261203T105500
+SUMMARY:Экономика организации (предприятия) 
+ (лекция)
+LOCATION:3-405\, Корпус 3
+DESCRIPTION:ЭБ-ЭББ-201С\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:ab9ce0c1d1c8c1e1@uust-schedule

@@ -117,16 +117,6 @@ LOCATION:7-307\, Корпус 7
 DESCRIPTION:ПИ-110Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:7874a66190134008@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261228T080000
-DTEND;TZID=Asia/Yekaterinburg:20261228T092000
-SUMMARY:Дискретная математика и математичес
- кая логика (практика)
-LOCATION:7-307\, Корпус 7
-DESCRIPTION:ПИ-110Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:93f9db162eddecec@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261026T093500
@@ -487,16 +477,6 @@ SUMMARY:Дискретная математика и математичес
  кая логика (практика)
 LOCATION:7-205\, Корпус 7
 DESCRIPTION:ПИ-110Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:d63be4d8676a20f4@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
-DTEND;TZID=Asia/Yekaterinburg:20261223T125500
-SUMMARY:Дискретная математика и математичес
- кая логика (практика)
-LOCATION:7-307\, Корпус 7
-DESCRIPTION:ПИ-111Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:6c8b75db45123028@uust-schedule
@@ -1009,6 +989,26 @@ SUMMARY:Дискретная математика и математичес
  кая логика (практика)
 LOCATION:6-204\, Корпус 6
 DESCRIPTION:ПИ-111Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0dc2390593dd0c30@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T080000
+DTEND;TZID=Asia/Yekaterinburg:20261205T092000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ПИ-111Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e4c19de61ff8e89e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T093500
+DTEND;TZID=Asia/Yekaterinburg:20261205T105500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ПИ-110Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:71b91f5c69166ffd@uust-schedule

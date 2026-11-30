@@ -1037,6 +1037,36 @@ LOCATION:3-405\, Корпус 3
 DESCRIPTION:ЭБ-ЭББ-103Сз\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:527eea2fe9eb970a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T182000
+DTEND;TZID=Asia/Yekaterinburg:20270118T194000
+SUMMARY:Основы российской государственност
+ и (лекция)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ЗК-103Бз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e61de5ca19b14ca7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T195500
+DTEND;TZID=Asia/Yekaterinburg:20270118T211500
+SUMMARY:Основы российской государственност
+ и (лекция)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ЗК-103Бз\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:adef5243fc6270e5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T212500
+DTEND;TZID=Asia/Yekaterinburg:20270118T224500
+SUMMARY:Основы российской государственност
+ и (лекция)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ЗК-103Бз\n9 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:bf033f9c27733feb@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261103T080000
@@ -1927,6 +1957,16 @@ LOCATION:405\, Корпус 9
 DESCRIPTION:ПИ-110Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:cadbb42eb34934da@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T164500
+DTEND;TZID=Asia/Yekaterinburg:20270119T180500
+SUMMARY:Основы российской государственност
+ и (лекция)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ТБ-104Бз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:dcd815a380872551@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261201T182000
@@ -1937,6 +1977,16 @@ LOCATION:3-405\, Корпус 3
 DESCRIPTION:ЭБ-ЭББ-103Сз\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:6948e53ef71076a0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T182000
+DTEND;TZID=Asia/Yekaterinburg:20270119T194000
+SUMMARY:Основы российской государственност
+ и (лекция)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ТБ-104Бз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:5274b2e60e475723@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261201T195500
@@ -1945,6 +1995,16 @@ SUMMARY:Основы российской государственност
  и (практика)
 LOCATION:3-405\, Корпус 3
 DESCRIPTION:ЭБ-ЭББ-103Сз\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c1ff1352d2894358@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T195500
+DTEND;TZID=Asia/Yekaterinburg:20270119T211500
+SUMMARY:Основы российской государственност
+ и (лекция)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ТБ-104Бз\n8 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:fcab9d5d6df28e69@uust-schedule
@@ -4687,6 +4747,16 @@ LOCATION:106\, Корпус 9
 DESCRIPTION:ПРО-112Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:96a4456df1245fe4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270123T080000
+DTEND;TZID=Asia/Yekaterinburg:20270123T092000
+SUMMARY:Основы российской государственност
+ и (практика)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ТБ-104Бз\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:7775ff0aa69fc6c1@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261114T093500
@@ -4845,6 +4915,16 @@ SUMMARY:Основы российской государственност
  и (практика)
 LOCATION:106\, Корпус 9
 DESCRIPTION:ПРО-112Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:82089c515c56a66e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270123T093500
+DTEND;TZID=Asia/Yekaterinburg:20270123T105500
+SUMMARY:Основы российской государственност
+ и (практика)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ТБ-104Бз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c3fd1a7ac179e20e@uust-schedule
@@ -5007,6 +5087,16 @@ LOCATION:105\, Корпус 9
 DESCRIPTION:СТС-104С\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:dea985edd8585a99@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270123T113500
+DTEND;TZID=Asia/Yekaterinburg:20270123T125500
+SUMMARY:Основы российской государственност
+ и (практика)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ТБ-104Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:7117c71550f12290@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261226T131000
@@ -5167,6 +5257,16 @@ LOCATION:105\, Корпус 9
 DESCRIPTION:Э-Э-103Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:fef3fd0442d08580@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270123T131000
+DTEND;TZID=Asia/Yekaterinburg:20270123T143000
+SUMMARY:Основы российской государственност
+ и (практика)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ТБ-104Бз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:be558e1fec4cf6b5@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260926T151000
@@ -5305,6 +5405,16 @@ SUMMARY:Основы российской государственност
  и (практика)
 LOCATION:106\, Корпус 9
 DESCRIPTION:ИВТ-ИВС-104Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1f4c3a0381b8bff9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270123T151000
+DTEND;TZID=Asia/Yekaterinburg:20270123T163000
+SUMMARY:Основы российской государственност
+ и (зачёт)
+LOCATION:406\, Корпус 9
+DESCRIPTION:ТБ-104Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:99a10357cc9a398f@uust-schedule
