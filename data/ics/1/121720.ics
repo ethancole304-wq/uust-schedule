@@ -644,6 +644,16 @@ LOCATION:3-409\, Корпус 3
 DESCRIPTION:Э-ЭПБП-201Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:7c8239f9d3a23909@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T113500
+DTEND;TZID=Asia/Yekaterinburg:20270113T125500
+SUMMARY:Маркетинг и PR технологии (консультац
+ ия экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:Э-ЭПБП-201Боз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:cf8e25b618bcfe96@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260930T113500
@@ -1067,6 +1077,16 @@ LOCATION:7-204\, Корпус 7
 DESCRIPTION:Э-ЭПБП-201Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:98d725b593d973e6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270114T151000
+DTEND;TZID=Asia/Yekaterinburg:20270114T163000
+SUMMARY:Маркетинг и PR технологии (консультац
+ ия экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:Э-ЭПБП-201Бозу\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:30e6b6c8b722f7f9@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260917T164500
@@ -1287,6 +1307,15 @@ DESCRIPTION:Э-ЭФП-203М\n2 пара\nНачало экзамена в 0
  9:00 ч (3-402)
 END:VEVENT
 BEGIN:VEVENT
+UID:dda1fc391f437c2a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270115T113500
+DTEND;TZID=Asia/Yekaterinburg:20270115T125500
+SUMMARY:Управление проектами (зачёт)
+LOCATION:3-313\, Корпус 3
+DESCRIPTION:Э-ЭФП-203Мз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:e44f83fc12aa563d@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261016T131000
@@ -1305,6 +1334,24 @@ SUMMARY:Бизнес-управление производственным
  и системами (лекция)
 LOCATION:501\, Корпус 9
 DESCRIPTION:ПАД-524С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cb5ede5cfe4eaffe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270115T131000
+DTEND;TZID=Asia/Yekaterinburg:20270115T143000
+SUMMARY:Маркетинг и PR технологии (экзамен)
+LOCATION:3-313\, Корпус 3
+DESCRIPTION:Э-ЭПБП-201Боз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c49b3ab8086ba532@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270115T151000
+DTEND;TZID=Asia/Yekaterinburg:20270115T163000
+SUMMARY:Маркетинг и PR технологии (экзамен)
+LOCATION:3-313\, Корпус 3
+DESCRIPTION:Э-ЭПБП-201Бозу\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:b9b8c615c55bc333@uust-schedule

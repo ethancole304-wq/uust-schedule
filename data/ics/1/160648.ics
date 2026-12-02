@@ -1817,6 +1817,24 @@ LOCATION:308\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:К-УСК-401Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:a3d560581b70be8a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T131000
+DTEND;TZID=Asia/Yekaterinburg:20261211T143000
+SUMMARY:Логика и аргументация (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:К-УСК-203Буз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:382c4f52252dfa6a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T131000
+DTEND;TZID=Asia/Yekaterinburg:20261225T143000
+SUMMARY:Логика и аргументация (экзамен)
+LOCATION:Дистанционно
+DESCRIPTION:К-УСК-203Буз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:c289d2bb8271b1ae@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260904T131000
@@ -1905,6 +1923,15 @@ SUMMARY:Цифровая культура (лекция)
 LOCATION:308\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:К-УСК-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3598c68994d04284@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T151000
+DTEND;TZID=Asia/Yekaterinburg:20261211T163000
+SUMMARY:Логика и аргументация (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:К-УСК-203Буз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a79dbb21d486a8f6@uust-schedule

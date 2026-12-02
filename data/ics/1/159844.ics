@@ -668,6 +668,26 @@ LOCATION:305\, Корпус 9
 DESCRIPTION:ИВТ-КАИД-104М\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:023673b36c894637@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T151000
+DTEND;TZID=Asia/Yekaterinburg:20261210T163000
+SUMMARY:Культура и межкультурные взаимодейс
+ твия в современном мире (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:С-СПРУ-103Мз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aecb0f4ac32b3755@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T164500
+DTEND;TZID=Asia/Yekaterinburg:20261210T180500
+SUMMARY:Культура и межкультурные взаимодейс
+ твия в современном мире (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:С-СПРУ-103Мз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:45e18c5a6ed15a61@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261119T164500
@@ -676,6 +696,16 @@ SUMMARY:Межкультурное взаимодействие (лекци
  я)
 LOCATION:213\, Главный корпус (Заки Валиди 32)
 DESCRIPTION:ФИЛ-РЯЛ-102Бз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2bb0c8a47ceccbdb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T182000
+DTEND;TZID=Asia/Yekaterinburg:20261210T194000
+SUMMARY:Культура и межкультурные взаимодейс
+ твия в современном мире (зачёт)
+LOCATION:Дистанционно
+DESCRIPTION:С-СПРУ-103Мз\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c3c6064641f26e74@uust-schedule

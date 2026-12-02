@@ -354,6 +354,17 @@ LOCATION:402\, Спортзал.КФ
 DESCRIPTION:ПРО-210Б\n4 пара\n3-402
 END:VEVENT
 BEGIN:VEVENT
+UID:af9a7a320f2d78dd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270114T131000
+DTEND;TZID=Asia/Yekaterinburg:20270114T143000
+SUMMARY:Психология межличностной коммуника
+ ции в современном информационном общест
+ ве (зачёт)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:ПМИ-ПАД-206Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a8422248948e7a0a@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261106T093500
