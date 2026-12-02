@@ -3815,6 +3815,46 @@ LOCATION:Асинхронно
 DESCRIPTION:7 пара\nIT консалтинг
 END:VEVENT
 BEGIN:VEVENT
+UID:ea279c64e12ef70e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T080000
+DTEND;TZID=Asia/Yekaterinburg:20261205T092000
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-417\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:32433fb81e9f0408@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261212T080000
+DTEND;TZID=Asia/Yekaterinburg:20261212T092000
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-417\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3a44ef3daadd3e91@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T080000
+DTEND;TZID=Asia/Yekaterinburg:20261219T092000
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-417\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:affda35e090c184e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261226T080000
+DTEND;TZID=Asia/Yekaterinburg:20261226T092000
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-417\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:73ddb6d9ce55cd31@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260919T080000
@@ -3923,6 +3963,46 @@ SUMMARY:Элективные дисциплины по физической
   культуре и спорту (практика)
 LOCATION:Спортивный зал\, Корпус 3 - Спортзал
 DESCRIPTION:1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3aac789ac04ccff7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T093500
+DTEND;TZID=Asia/Yekaterinburg:20261205T105500
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-417\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c2d2b338c3ade209@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261212T093500
+DTEND;TZID=Asia/Yekaterinburg:20261212T105500
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-417\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d6335b0bc8bf757a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T093500
+DTEND;TZID=Asia/Yekaterinburg:20261219T105500
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-417\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5a91dd3cb3562f5c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261226T093500
+DTEND;TZID=Asia/Yekaterinburg:20261226T105500
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-417\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:52cb65b03657aa8f@uust-schedule
@@ -4105,46 +4185,6 @@ DESCRIPTION:Котельников Виталий Александрови
  ч\n3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:486af49874ddb978@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261205T113500
-DTEND;TZID=Asia/Yekaterinburg:20261205T125500
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:Котельников Виталий Александрови
- ч\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:be9a51807fd8db04@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261212T113500
-DTEND;TZID=Asia/Yekaterinburg:20261212T125500
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:Котельников Виталий Александрови
- ч\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:87b3350954411f99@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261219T113500
-DTEND;TZID=Asia/Yekaterinburg:20261219T125500
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:Котельников Виталий Александрови
- ч\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:163602bdaea5edf5@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261226T113500
-DTEND;TZID=Asia/Yekaterinburg:20261226T125500
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:Котельников Виталий Александрови
- ч\n3 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:ae8ede8cfd92ffaf@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261017T113500
@@ -4249,46 +4289,6 @@ UID:d7943ad97279e09f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261121T131000
 DTEND;TZID=Asia/Yekaterinburg:20261121T143000
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:Котельников Виталий Александрови
- ч\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:ad18071ad9a981a2@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261205T131000
-DTEND;TZID=Asia/Yekaterinburg:20261205T143000
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:Котельников Виталий Александрови
- ч\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:bdcc3c1172a80183@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261212T131000
-DTEND;TZID=Asia/Yekaterinburg:20261212T143000
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:Котельников Виталий Александрови
- ч\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:785c615a641fecfa@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261219T131000
-DTEND;TZID=Asia/Yekaterinburg:20261219T143000
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:Котельников Виталий Александрови
- ч\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:1935999c52095706@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261226T131000
-DTEND;TZID=Asia/Yekaterinburg:20261226T143000
 SUMMARY:Модели хранения данных (лаб.)
 LOCATION:6-414\, Корпус 6
 DESCRIPTION:Котельников Виталий Александрови

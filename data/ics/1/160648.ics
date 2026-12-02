@@ -615,10 +615,10 @@ DESCRIPTION:ПИШ-ЭСиС-203Б\n7 пара\nМышление и текс
  т. Основы логического анализа
 END:VEVENT
 BEGIN:VEVENT
-UID:cdffb5ae18913ae5@uust-schedule
+UID:d190b831d51a74f8@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261222T182000
-DTEND;TZID=Asia/Yekaterinburg:20261222T194000
+DTSTART;TZID=Asia/Yekaterinburg:20261208T182000
+DTEND;TZID=Asia/Yekaterinburg:20261208T194000
 SUMMARY:Философия науки и техники (практика)
 LOCATION:Уточняется
 DESCRIPTION:ПИШ-ДЛА-103М\n7 пара
@@ -694,10 +694,10 @@ LOCATION:Дистанционно
 DESCRIPTION:ФС-ИИ-201М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:0f2ea878d3f9e7b5@uust-schedule
+UID:5098db35848643c3@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261222T195500
-DTEND;TZID=Asia/Yekaterinburg:20261222T211500
+DTSTART;TZID=Asia/Yekaterinburg:20261208T195500
+DTEND;TZID=Asia/Yekaterinburg:20261208T211500
 SUMMARY:Философия науки и техники (практика)
 LOCATION:Уточняется
 DESCRIPTION:ПИШ-ДЛА-103М\n8 пара
