@@ -527,6 +527,28 @@ LOCATION:Дистанционно
 DESCRIPTION:МО-МБ-203М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:b157214682f78a44@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T080000
+DTEND;TZID=Asia/Yekaterinburg:20270126T092000
+SUMMARY:Лингвистическое измерение междунар
+ одных отношений (анг.яз.) (экзамен)
+LOCATION:515\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВП-205Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9b7cefb6fb6d3c39@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T093500
+DTEND;TZID=Asia/Yekaterinburg:20270126T105500
+SUMMARY:Лингвистическое измерение междунар
+ одных отношений (анг.яз.) (экзамен)
+LOCATION:515\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВП-205Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:8b2b0340009d359f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260901T113500
@@ -701,6 +723,17 @@ SUMMARY:Лингвистическое измерение междунар
 LOCATION:608\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-ВП-205Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:43845b46c40412e0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T113500
+DTEND;TZID=Asia/Yekaterinburg:20270126T125500
+SUMMARY:Лингвистическое измерение междунар
+ одных отношений (анг.яз.) (экзамен)
+LOCATION:515\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВП-206Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:efd76b14d289df17@uust-schedule
@@ -899,6 +932,17 @@ LOCATION:608\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:МО-ВП-205Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:0e14894eef4692f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T131000
+DTEND;TZID=Asia/Yekaterinburg:20270126T143000
+SUMMARY:Лингвистическое измерение междунар
+ одных отношений (анг.яз.) (экзамен)
+LOCATION:515\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВП-206Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:7742a98cb8c31fc6@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261222T131000
@@ -917,6 +961,17 @@ SUMMARY:Основы российской государственност
  и (практика)
 LOCATION:301\, Корпус 9
 DESCRIPTION:ПРО-АН-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1f535594c433c0b2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T151000
+DTEND;TZID=Asia/Yekaterinburg:20270126T163000
+SUMMARY:Лингвистическое измерение междунар
+ одных отношений (анг.яз.) (экзамен)
+LOCATION:515\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВП-207Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:41d42fce8425fb19@uust-schedule
@@ -1104,6 +1159,17 @@ SUMMARY:Основы международной безопасности (
 LOCATION:515\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-ВП-303Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7bc789b7ef3fccb0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T164500
+DTEND;TZID=Asia/Yekaterinburg:20270126T180500
+SUMMARY:Лингвистическое измерение междунар
+ одных отношений (анг.яз.) (экзамен)
+LOCATION:515\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВП-207Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a2198c177750fa37@uust-schedule
@@ -2662,6 +2728,18 @@ SUMMARY:Кросс-культурная коммуникация (прак
 LOCATION:608\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-ВП-205Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1b9aea1d4c29d266@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T113500
+DTEND;TZID=Asia/Yekaterinburg:20270122T125500
+SUMMARY:Лингвистическое измерение междунар
+ одных отношений (анг.яз.) (консультация э
+ кзамена)
+LOCATION:516\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВП-207Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3668474ec6425b26@uust-schedule
