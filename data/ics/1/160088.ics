@@ -473,7 +473,8 @@ DTEND;TZID=Asia/Yekaterinburg:20261214T180500
 SUMMARY:Научно-исследовательская работа (по
  лучение навыков научно-исследовательск
  ой работы) (практика)
-LOCATION:Дистанционно
+LOCATION:613\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
 DESCRIPTION:МО-МБ-104М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -3108,5 +3109,17 @@ DTEND;TZID=Asia/Yekaterinburg:20261226T092000
 SUMMARY:Глобальные финансы (зачёт)
 LOCATION:Дистанционно
 DESCRIPTION:МО-МБ-203М\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:91db2ae6299f02e0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261226T093500
+DTEND;TZID=Asia/Yekaterinburg:20261226T105500
+SUMMARY:Международная деятельность ЕАЭС: пр
+ авовое\, экономическое и политическое об
+ еспечение (зачёт)
+LOCATION:613\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-МБ-104М\n2 пара
 END:VEVENT
 END:VCALENDAR
