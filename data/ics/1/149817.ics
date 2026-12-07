@@ -323,6 +323,16 @@ LOCATION:4-317\, Корпус 4
 DESCRIPTION:ТБ-104М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:29bbac408ab16806@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261208T164500
+DTEND;TZID=Asia/Yekaterinburg:20261208T180500
+SUMMARY:Безопасность оборудования\, работаю
+ щего под избыточным давлением (практика)
+LOCATION:304\, УК-3-4
+DESCRIPTION:ТБ-104М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:587051a2506ae1bd@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261027T182000
@@ -1343,16 +1353,6 @@ UID:78edcb955931dca5@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261127T182000
 DTEND;TZID=Asia/Yekaterinburg:20261127T194000
-SUMMARY:Безопасность оборудования\, работаю
- щего под избыточным давлением (практика)
-LOCATION:4-314\, Корпус 4
-DESCRIPTION:ТБ-104М\n7 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:e8d4bb738195f7d7@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261211T182000
-DTEND;TZID=Asia/Yekaterinburg:20261211T194000
 SUMMARY:Безопасность оборудования\, работаю
  щего под избыточным давлением (практика)
 LOCATION:4-314\, Корпус 4

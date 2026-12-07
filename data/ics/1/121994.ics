@@ -267,14 +267,14 @@ LOCATION:6-301\, Корпус 6
 DESCRIPTION:ИСТ-АМО-204Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:979f888cadfd6694@uust-schedule
+UID:dfd94fd69178ab75@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261221T113500
 DTEND;TZID=Asia/Yekaterinburg:20261221T125500
-SUMMARY:Методы и технологии статистического
-  анализа (лаб.)
-LOCATION:6-301\, Корпус 6
-DESCRIPTION:ИСТ-АМО-204Б\n3 пара
+SUMMARY:Теоретические основы нейронных сете
+ й и машинного обучения (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-303Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:465a799ffab3f2cd@uust-schedule
@@ -357,16 +357,6 @@ LOCATION:6-301\, Корпус 6
 DESCRIPTION:ИСТ-АМО-204Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:fd16cc9459b10153@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261221T131000
-DTEND;TZID=Asia/Yekaterinburg:20261221T143000
-SUMMARY:Методы и технологии статистического
-  анализа (лаб.)
-LOCATION:6-301\, Корпус 6
-DESCRIPTION:ИСТ-АМО-204Б\n4 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:c7c4bf7459082ab2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270118T131000
@@ -377,6 +367,16 @@ SUMMARY:Теоретические основы нейронных сете
 LOCATION:6-305\, Корпус 6
 DESCRIPTION:ИСТ-АМО-303Б\n4 пара\nНачало консульт
  ации в 13:00
+END:VEVENT
+BEGIN:VEVENT
+UID:47da59d14a8ed156@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T131000
+DTEND;TZID=Asia/Yekaterinburg:20261221T143000
+SUMMARY:Теоретические основы нейронных сете
+ й и машинного обучения (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-303Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1b12874316e2d16e@uust-schedule
@@ -1032,16 +1032,6 @@ LOCATION:6-301\, Корпус 6
 DESCRIPTION:ИСТ-АМО-204Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:d470d2f95146f42a@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261209T080000
-DTEND;TZID=Asia/Yekaterinburg:20261209T092000
-SUMMARY:Информационные системы и технологии
-  (лаб.)
-LOCATION:6-301\, Корпус 6
-DESCRIPTION:ИСТ-АМО-204Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:7020573dfde294bc@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261216T080000
@@ -1162,20 +1152,20 @@ LOCATION:6-301\, Корпус 6
 DESCRIPTION:ИСТ-АМО-303Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:2fe636fae8af31eb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261209T080000
+DTEND;TZID=Asia/Yekaterinburg:20261209T092000
+SUMMARY:Теоретические основы нейронных сете
+ й и машинного обучения (лаб.)
+LOCATION:6-309\, Корпус 6
+DESCRIPTION:ИСТ-АМО-303Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:58f357040f245992@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261202T093500
 DTEND;TZID=Asia/Yekaterinburg:20261202T105500
-SUMMARY:Информационные системы и технологии
-  (лаб.)
-LOCATION:6-301\, Корпус 6
-DESCRIPTION:ИСТ-АМО-204Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:934fd7272968f40b@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261209T093500
-DTEND;TZID=Asia/Yekaterinburg:20261209T105500
 SUMMARY:Информационные системы и технологии
   (лаб.)
 LOCATION:6-301\, Корпус 6
@@ -1302,6 +1292,16 @@ LOCATION:6-305\, Корпус 6
 DESCRIPTION:ИСТ-АМО-303Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:aa1aad439846a6b5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261209T093500
+DTEND;TZID=Asia/Yekaterinburg:20261209T105500
+SUMMARY:Теоретические основы нейронных сете
+ й и машинного обучения (лаб.)
+LOCATION:6-309\, Корпус 6
+DESCRIPTION:ИСТ-АМО-303Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:37cd3f23ba0db56b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261216T113500
@@ -1360,16 +1360,6 @@ SUMMARY:Основы 3D-моделирования и визуализац
  ии данных (лаб.)
 LOCATION:6-303а\, Корпус 6
 DESCRIPTION:ПРО-АН-104Б\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:ed2e2071875ec9c7@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
-DTEND;TZID=Asia/Yekaterinburg:20261223T125500
-SUMMARY:Теоретические основы нейронных сете
- й и машинного обучения (лаб.)
-LOCATION:6-309\, Корпус 6
-DESCRIPTION:ИСТ-АМО-303Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c35db44245764b80@uust-schedule
@@ -1442,16 +1432,6 @@ LOCATION:6-303а\, Корпус 6
 DESCRIPTION:ПРО-АН-104Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:5ec972a53c39cb8e@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261223T131000
-DTEND;TZID=Asia/Yekaterinburg:20261223T143000
-SUMMARY:Теоретические основы нейронных сете
- й и машинного обучения (лаб.)
-LOCATION:6-309\, Корпус 6
-DESCRIPTION:ИСТ-АМО-303Б\n4 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:9d3c410e74e4c4e6@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261021T151000
@@ -1466,16 +1446,6 @@ UID:2d9badbe5aa186b2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261202T151000
 DTEND;TZID=Asia/Yekaterinburg:20261202T163000
-SUMMARY:Теоретические основы нейронных сете
- й и машинного обучения (лаб.)
-LOCATION:6-309\, Корпус 6
-DESCRIPTION:ИСТ-АМО-303Б\n5 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:90e70e5a2365e8ec@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261209T151000
-DTEND;TZID=Asia/Yekaterinburg:20261209T163000
 SUMMARY:Теоретические основы нейронных сете
  й и машинного обучения (лаб.)
 LOCATION:6-309\, Корпус 6
@@ -1506,16 +1476,6 @@ UID:bb1507966006641c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261202T164500
 DTEND;TZID=Asia/Yekaterinburg:20261202T180500
-SUMMARY:Теоретические основы нейронных сете
- й и машинного обучения (лаб.)
-LOCATION:6-309\, Корпус 6
-DESCRIPTION:ИСТ-АМО-303Б\n6 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:8d7433dafdbe6f0d@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261209T164500
-DTEND;TZID=Asia/Yekaterinburg:20261209T180500
 SUMMARY:Теоретические основы нейронных сете
  й и машинного обучения (лаб.)
 LOCATION:6-309\, Корпус 6
@@ -2253,6 +2213,16 @@ LOCATION:6-309\, Корпус 6
 DESCRIPTION:ПИ-403Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:c76098fd088a3eab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T080000
+DTEND;TZID=Asia/Yekaterinburg:20261211T092000
+SUMMARY:Имитационное моделирование процесс
+ ов и систем (практика)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:ПИ-401Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:50277b2bc7b61f67@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261218T093500
@@ -2261,6 +2231,16 @@ SUMMARY:Имитационное моделирование процесс
  ов и систем (лаб.)
 LOCATION:6-309\, Корпус 6
 DESCRIPTION:ПИ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b87ddd330b2536eb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T093500
+DTEND;TZID=Asia/Yekaterinburg:20261211T105500
+SUMMARY:Информационные системы и технологии
+  (лаб.)
+LOCATION:6-303\, Корпус 6
+DESCRIPTION:ИСТ-АМО-204Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:beff747ade822d53@uust-schedule
@@ -2300,6 +2280,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261009T105500
 SUMMARY:Методы и технологии статистического
   анализа (лекция)
 LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-АМО-204Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:df0ee187350ff4fc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T093500
+DTEND;TZID=Asia/Yekaterinburg:20261225T105500
+SUMMARY:Методы и технологии статистического
+  анализа (лаб.)
+LOCATION:6-303\, Корпус 6
 DESCRIPTION:ИСТ-АМО-204Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2373,16 +2363,6 @@ LOCATION:6-305\, Корпус 6
 DESCRIPTION:ПИ-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:b09d7e89971560b3@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261211T113500
-DTEND;TZID=Asia/Yekaterinburg:20261211T125500
-SUMMARY:Имитационное моделирование процесс
- ов и систем (практика)
-LOCATION:6-304\, Корпус 6
-DESCRIPTION:ПИ-401Б\n3 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:791dc28252c0909b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261204T113500
@@ -2393,12 +2373,32 @@ LOCATION:6-304\, Корпус 6
 DESCRIPTION:ПИ-401Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:91177f7509603729@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T113500
+DTEND;TZID=Asia/Yekaterinburg:20261211T125500
+SUMMARY:Информационные системы и технологии
+  (лаб.)
+LOCATION:6-303\, Корпус 6
+DESCRIPTION:ИСТ-АМО-204Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:b8b3b34a19ec2c30@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261016T113500
 DTEND;TZID=Asia/Yekaterinburg:20261016T125500
 SUMMARY:Методы и технологии статистического
   анализа (лекция)
+LOCATION:6-303\, Корпус 6
+DESCRIPTION:ИСТ-АМО-204Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7ec1727497ee4b94@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T113500
+DTEND;TZID=Asia/Yekaterinburg:20261225T125500
+SUMMARY:Методы и технологии статистического
+  анализа (лаб.)
 LOCATION:6-303\, Корпус 6
 DESCRIPTION:ИСТ-АМО-204Б\n3 пара
 END:VEVENT

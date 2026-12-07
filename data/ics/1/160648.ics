@@ -739,6 +739,16 @@ LOCATION:4-119\, Корпус 4
 DESCRIPTION:ПИШ-ЭСиС-203Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:0e74ba73928ef51a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270127T113500
+DTEND;TZID=Asia/Yekaterinburg:20270127T125500
+SUMMARY:Логика и аргументация (консультация 
+ экзамена)
+LOCATION:Дистанционно
+DESCRIPTION:К-ЦТК-101Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:9fd5f7c75c0ac37a@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260930T131000
@@ -1062,6 +1072,16 @@ SUMMARY:Философские проблемы естествознани
 LOCATION:307\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:ФС-ОП-301Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:642b953376ab04aa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270128T113500
+DTEND;TZID=Asia/Yekaterinburg:20270128T125500
+SUMMARY:Логика и аргументация (экзамен)
+LOCATION:327\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:К-ЦТК-101Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:de6156d723fe20ec@uust-schedule

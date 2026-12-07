@@ -1429,6 +1429,17 @@ LOCATION:6-106\, Корпус 6
 DESCRIPTION:БИБ-401Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:f72e0893a2630b66@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T131000
+DTEND;TZID=Asia/Yekaterinburg:20270120T143000
+SUMMARY:Цифровые инновации и бизнес (консуль
+ тация экзамена)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара\nНачало консультации
+  в 13:00
+END:VEVENT
+BEGIN:VEVENT
 UID:2aadb9cffb9b8403@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261209T151000
@@ -2292,6 +2303,16 @@ LOCATION:6-106\, Корпус 6
 DESCRIPTION:ПРО-112Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:df215a3d03abd041@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T080000
+DTEND;TZID=Asia/Yekaterinburg:20270122T092000
+SUMMARY:Цифровые инновации и бизнес (экзамен
+ )
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:БИБ-401Б\n1 пара\nНачало экзамена в 9:00
+END:VEVENT
+BEGIN:VEVENT
 UID:fee906644f7305a9@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261030T080000
@@ -2358,6 +2379,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261211T105500
 SUMMARY:Карьерная адаптивность (практика)
 LOCATION:6-204\, Корпус 6
 DESCRIPTION:МО-109Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c9984acb0772e71c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T093500
+DTEND;TZID=Asia/Yekaterinburg:20270122T105500
+SUMMARY:Цифровые инновации и бизнес (экзамен
+ )
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:БИБ-401Б\n2 пара\nНачало экзамена в 9:00
 END:VEVENT
 BEGIN:VEVENT
 UID:aca66a085bd9acc2@uust-schedule

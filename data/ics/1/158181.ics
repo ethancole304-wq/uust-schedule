@@ -317,6 +317,15 @@ LOCATION:7-301\, Корпус 7
 DESCRIPTION:ПРО-209Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:e3d217826c0d69c7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T151000
+DTEND;TZID=Asia/Yekaterinburg:20270118T163000
+SUMMARY:Начальный этап обучения РКИ (лекция)
+LOCATION:417\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-302Бз\n5 пара\nауд. 412
+END:VEVENT
+BEGIN:VEVENT
 UID:98848728309e9aa5@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260907T151000
@@ -465,6 +474,16 @@ SUMMARY:Технологии эффективной коммуникаци
  и (практика)
 LOCATION:7-301\, Корпус 7
 DESCRIPTION:ФИИТ-202Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5fcc996a46dfe44b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T164500
+DTEND;TZID=Asia/Yekaterinburg:20270125T180500
+SUMMARY:Начальный этап обучения РКИ (экзамен
+ )
+LOCATION:408\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-302Бз\n6 пара\nауд. 412
 END:VEVENT
 BEGIN:VEVENT
 UID:607e984990f1f1fc@uust-schedule
@@ -1207,6 +1226,16 @@ LOCATION:7-404\, Корпус 7
 DESCRIPTION:ИБ-208Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:f3d8ee5c0dfab108@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T151000
+DTEND;TZID=Asia/Yekaterinburg:20270120T163000
+SUMMARY:Начальный этап обучения РКИ (практик
+ а)
+LOCATION:415\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-302Бз\n5 пара\nауд. 412
+END:VEVENT
+BEGIN:VEVENT
 UID:4cc2c3cc85cf396e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260909T151000
@@ -1355,6 +1384,16 @@ SUMMARY:Технологии эффективной коммуникаци
  и (практика)
 LOCATION:7-404\, Корпус 7
 DESCRIPTION:МО-206Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c0a7415e7ac1b9c4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T164500
+DTEND;TZID=Asia/Yekaterinburg:20270120T180500
+SUMMARY:Начальный этап обучения РКИ (практик
+ а)
+LOCATION:415\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-302Бз\n6 пара\nауд. 412
 END:VEVENT
 BEGIN:VEVENT
 UID:fb93c99e59f822ac@uust-schedule
