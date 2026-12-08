@@ -749,6 +749,16 @@ LOCATION:Дистанционно
 DESCRIPTION:К-ЦТК-101Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:0bfb3a2fbb5de442@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T113500
+DTEND;TZID=Asia/Yekaterinburg:20270120T125500
+SUMMARY:Философские проблемы естествознани
+ я (консультация экзамена)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ОП-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:9fd5f7c75c0ac37a@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260930T131000
@@ -1101,6 +1111,17 @@ DTEND;TZID=Asia/Yekaterinburg:20261105T125500
 SUMMARY:Философские проблемы естествознани
  я (практика)
 LOCATION:Асинхронно
+DESCRIPTION:ФС-ОП-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb25c5a1483b1be@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T113500
+DTEND;TZID=Asia/Yekaterinburg:20270121T125500
+SUMMARY:Философские проблемы естествознани
+ я (консультация экзамена)
+LOCATION:327\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
 DESCRIPTION:ФС-ОП-301Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
