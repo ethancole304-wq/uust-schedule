@@ -448,6 +448,17 @@ DESCRIPTION:Верхотурова Галина Николаевна\n1 п
  ара
 END:VEVENT
 BEGIN:VEVENT
+UID:c470ffe09f71e7c7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T080000
+DTEND;TZID=Asia/Yekaterinburg:20261222T092000
+SUMMARY:Объектно-ориентированное программи
+ рование (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:6ea8e1224336fcce@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260929T093500
@@ -546,6 +557,17 @@ SUMMARY:Алгоритмы и структуры данных (лаб.)
 LOCATION:6-417а\, Корпус 6
 DESCRIPTION:Верхотурова Галина Николаевна\n2 п
  ара
+END:VEVENT
+BEGIN:VEVENT
+UID:f6777c40930df1ce@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T093500
+DTEND;TZID=Asia/Yekaterinburg:20261222T105500
+SUMMARY:Объектно-ориентированное программи
+ рование (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:2566003da92958dd@uust-schedule
@@ -1742,17 +1764,6 @@ DESCRIPTION:Котельников Виталий Александрови
  ч\n5 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:ba487e812b5aaf31@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261230T151000
-DTEND;TZID=Asia/Yekaterinburg:20261230T163000
-SUMMARY:Объектно-ориентированное программи
- рование (лаб.)
-LOCATION:6-419\, Корпус 6
-DESCRIPTION:Котельников Виталий Александрови
- ч\n5 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:bbcadcfece43cf11@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260916T151000
@@ -1889,17 +1900,6 @@ UID:0819c21b741ae520@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261223T164500
 DTEND;TZID=Asia/Yekaterinburg:20261223T180500
-SUMMARY:Объектно-ориентированное программи
- рование (лаб.)
-LOCATION:6-419\, Корпус 6
-DESCRIPTION:Котельников Виталий Александрови
- ч\n6 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:84fe3cd76ef809be@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261230T164500
-DTEND;TZID=Asia/Yekaterinburg:20261230T180500
 SUMMARY:Объектно-ориентированное программи
  рование (лаб.)
 LOCATION:6-419\, Корпус 6

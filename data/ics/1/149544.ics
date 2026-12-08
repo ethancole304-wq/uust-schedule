@@ -143,6 +143,15 @@ LOCATION:6-413\, Корпус 6
 DESCRIPTION:ПРО-210Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:829ba9c22afc3364@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T113500
+DTEND;TZID=Asia/Yekaterinburg:20261228T125500
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-414\, Корпус 6
+DESCRIPTION:ПРО-306Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:125ccd599628d2a0@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261221T113500
@@ -231,6 +240,15 @@ SUMMARY:Технология разработки программного
  обеспечения и оценка качества (лаб.)
 LOCATION:6-414
 DESCRIPTION:МО-402Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:87c9a9a92fe43671@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T131000
+DTEND;TZID=Asia/Yekaterinburg:20261228T143000
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-414\, Корпус 6
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:5ca0df0713c056a0@uust-schedule
@@ -469,6 +487,16 @@ LOCATION:6-101а\, Корпус 6
 DESCRIPTION:ПРО-209Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:495f90f7a9b2281b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T080000
+DTEND;TZID=Asia/Yekaterinburg:20261222T092000
+SUMMARY:Объектно-ориентированное программи
+ рование (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:ПРО-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f9221cc1412363de@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261020T080000
@@ -507,6 +535,16 @@ SUMMARY:Технология разработки программного
  обеспечения и оценка качества (лаб.)
 LOCATION:6-413
 DESCRIPTION:МО-403Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9fc23453abc8dfc1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T093500
+DTEND;TZID=Asia/Yekaterinburg:20261222T105500
+SUMMARY:Объектно-ориентированное программи
+ рование (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:ПРО-209Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:cf255c8e0cade9f3@uust-schedule
@@ -549,6 +587,15 @@ LOCATION:6-413
 DESCRIPTION:МО-403Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d81e63fc526f6985@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T113500
+DTEND;TZID=Asia/Yekaterinburg:20261222T125500
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-413
+DESCRIPTION:ПРО-306Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:026a8ad33c6c7ea9@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261229T113500
@@ -557,6 +604,15 @@ SUMMARY:Объектно-ориентированное программи
  рование (лаб.)
 LOCATION:6-101а\, Корпус 6
 DESCRIPTION:ПРО-209Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:57b11b89c4faeac6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T131000
+DTEND;TZID=Asia/Yekaterinburg:20261222T143000
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-413
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:b8a82b78d91e862c@uust-schedule
@@ -901,6 +957,15 @@ LOCATION:6-419\, Корпус 6
 DESCRIPTION:МО-403Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:03cdcfd3f8f8c57b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T113500
+DTEND;TZID=Asia/Yekaterinburg:20261216T125500
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-413
+DESCRIPTION:ПРО-306Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:b4dcb587fb2e9610@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261209T113500
@@ -964,6 +1029,15 @@ SUMMARY:Технология разработки программного
  обеспечения и оценка качества (лаб.)
 LOCATION:6-417а\, Корпус 6
 DESCRIPTION:МО-403Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:356d274b15c021b1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T131000
+DTEND;TZID=Asia/Yekaterinburg:20261216T143000
+SUMMARY:Модели хранения данных (лаб.)
+LOCATION:6-413
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:4efaf13381e8645e@uust-schedule
@@ -1055,16 +1129,6 @@ UID:d53a0ddf06eb58a1@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261223T151000
 DTEND;TZID=Asia/Yekaterinburg:20261223T163000
-SUMMARY:Объектно-ориентированное программи
- рование (лаб.)
-LOCATION:6-419\, Корпус 6
-DESCRIPTION:ПРО-209Б\n5 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:07c5d1fe043e152e@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261230T151000
-DTEND;TZID=Asia/Yekaterinburg:20261230T163000
 SUMMARY:Объектно-ориентированное программи
  рование (лаб.)
 LOCATION:6-419\, Корпус 6
@@ -1195,16 +1259,6 @@ UID:1ef74d84c1d59774@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261223T164500
 DTEND;TZID=Asia/Yekaterinburg:20261223T180500
-SUMMARY:Объектно-ориентированное программи
- рование (лаб.)
-LOCATION:6-419\, Корпус 6
-DESCRIPTION:ПРО-209Б\n6 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:5b5a3fa0cde75fbe@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261230T164500
-DTEND;TZID=Asia/Yekaterinburg:20261230T180500
 SUMMARY:Объектно-ориентированное программи
  рование (лаб.)
 LOCATION:6-419\, Корпус 6
@@ -2033,33 +2087,6 @@ LOCATION:6-417\, Корпус 6
 DESCRIPTION:ПРО-306Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:7f505707ef10aabb@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261212T080000
-DTEND;TZID=Asia/Yekaterinburg:20261212T092000
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-417\, Корпус 6
-DESCRIPTION:ПРО-306Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:9883b259d2a210e6@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261219T080000
-DTEND;TZID=Asia/Yekaterinburg:20261219T092000
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-417\, Корпус 6
-DESCRIPTION:ПРО-306Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:2a13fb4eeea8c177@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261226T080000
-DTEND;TZID=Asia/Yekaterinburg:20261226T092000
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-417\, Корпус 6
-DESCRIPTION:ПРО-306Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:21425bdd6a2fbb9e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261121T080000
@@ -2084,33 +2111,6 @@ UID:c5743aaf0d64a3bd@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261205T093500
 DTEND;TZID=Asia/Yekaterinburg:20261205T105500
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-417\, Корпус 6
-DESCRIPTION:ПРО-306Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:a86042e0df6fadb6@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261212T093500
-DTEND;TZID=Asia/Yekaterinburg:20261212T105500
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-417\, Корпус 6
-DESCRIPTION:ПРО-306Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:64fd697c7dcedf74@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261219T093500
-DTEND;TZID=Asia/Yekaterinburg:20261219T105500
-SUMMARY:Модели хранения данных (лаб.)
-LOCATION:6-417\, Корпус 6
-DESCRIPTION:ПРО-306Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:e2e37185edffae93@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261226T093500
-DTEND;TZID=Asia/Yekaterinburg:20261226T105500
 SUMMARY:Модели хранения данных (лаб.)
 LOCATION:6-417\, Корпус 6
 DESCRIPTION:ПРО-306Б\n2 пара

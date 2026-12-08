@@ -242,7 +242,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260914T143000
 SUMMARY:Теория вероятностей и математическа
  я статистика (лекция)
 LOCATION:7-206\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:e0da678b89e3d695@uust-schedule
@@ -252,7 +252,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260921T143000
 SUMMARY:Теория вероятностей и математическа
  я статистика (лекция)
 LOCATION:7-206\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:007d1437805c732b@uust-schedule
@@ -262,7 +262,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260928T143000
 SUMMARY:Теория вероятностей и математическа
  я статистика (лекция)
 LOCATION:7-206\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a71661ecb1d6998b@uust-schedule
@@ -1266,7 +1266,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260930T092000
 SUMMARY:Теория вероятностей и математическа
  я статистика (лекция)
 LOCATION:7-301\, Корпус 7
-DESCRIPTION:ПРО-308Б\n1 пара
+DESCRIPTION:ПРО-306Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:4d94a6866e6a74c6@uust-schedule
@@ -1276,7 +1276,7 @@ DTEND;TZID=Asia/Yekaterinburg:20261007T092000
 SUMMARY:Теория вероятностей и математическа
  я статистика (лекция)
 LOCATION:7-301\, Корпус 7
-DESCRIPTION:ПРО-308Б\n1 пара
+DESCRIPTION:ПРО-306Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:2b91129fa2559ebb@uust-schedule
@@ -1286,7 +1286,7 @@ DTEND;TZID=Asia/Yekaterinburg:20261014T092000
 SUMMARY:Теория вероятностей и математическа
  я статистика (лекция)
 LOCATION:7-301\, Корпус 7
-DESCRIPTION:ПРО-308Б\n1 пара
+DESCRIPTION:ПРО-306Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:41c8404f5f38f720@uust-schedule
@@ -2633,7 +2633,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260904T125500
 SUMMARY:Теория вероятностей и математическа
  я статистика (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-308Б\n3 пара
+DESCRIPTION:ПРО-306Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:7944170ba3739ef7@uust-schedule
@@ -2643,7 +2643,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260911T125500
 SUMMARY:Теория вероятностей и математическа
  я статистика (лекция)
 LOCATION:101\, Корпус 9
-DESCRIPTION:ПРО-308Б\n3 пара
+DESCRIPTION:ПРО-306Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:4045633435e39fd4@uust-schedule
@@ -2741,7 +2741,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260904T143000
 SUMMARY:Теория вероятностей и математическа
  я статистика (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:089045c41ba828e4@uust-schedule
@@ -2751,7 +2751,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260911T143000
 SUMMARY:Теория вероятностей и математическа
  я статистика (лекция)
 LOCATION:101\, Корпус 9
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:f10a90c8918f1021@uust-schedule

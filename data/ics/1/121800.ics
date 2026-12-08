@@ -1658,7 +1658,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260911T180500
 SUMMARY:Технология подготовки текста и през
  ентации научной работы (лекция)
 LOCATION:7-206\, Корпус 7
-DESCRIPTION:ПРО-ИТ-203М\n6 пара
+DESCRIPTION:ИСТ-ИСТ-203М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1728f0894812ca6a@uust-schedule
@@ -1668,7 +1668,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260918T180500
 SUMMARY:Технология подготовки текста и през
  ентации научной работы (лекция)
 LOCATION:7-206\, Корпус 7
-DESCRIPTION:ПРО-ИТ-203М\n6 пара
+DESCRIPTION:ИСТ-ИСТ-203М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a41cdf883cc2a67c@uust-schedule
@@ -1678,7 +1678,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260925T180500
 SUMMARY:Технология подготовки текста и през
  ентации научной работы (лекция)
 LOCATION:7-206\, Корпус 7
-DESCRIPTION:ПРО-ИТ-203М\n6 пара
+DESCRIPTION:ИСТ-ИСТ-203М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3d619f63355604a6@uust-schedule
@@ -1784,6 +1784,6 @@ DTEND;TZID=Asia/Yekaterinburg:20261017T143000
 SUMMARY:Технология подготовки текста и през
  ентации научной работы (лекция)
 LOCATION:7-204\, Корпус 7
-DESCRIPTION:ПРО-ИТ-203М\n4 пара
+DESCRIPTION:ИСТ-ИСТ-203М\n4 пара
 END:VEVENT
 END:VCALENDAR

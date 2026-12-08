@@ -113,7 +113,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260907T113500
 DTEND;TZID=Asia/Yekaterinburg:20260907T125500
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-201\, Корпус 7
-DESCRIPTION:ПРО-308Б\n3 пара
+DESCRIPTION:ПРО-306Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3813115ea85181e7@uust-schedule
@@ -122,7 +122,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260914T113500
 DTEND;TZID=Asia/Yekaterinburg:20260914T125500
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-201\, Корпус 7
-DESCRIPTION:ПРО-308Б\n3 пара
+DESCRIPTION:ПРО-306Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:2acca2038f87e54e@uust-schedule
@@ -131,7 +131,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260921T113500
 DTEND;TZID=Asia/Yekaterinburg:20260921T125500
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-201\, Корпус 7
-DESCRIPTION:ПРО-308Б\n3 пара
+DESCRIPTION:ПРО-306Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:abfbf7b015f124c1@uust-schedule
@@ -140,7 +140,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260928T113500
 DTEND;TZID=Asia/Yekaterinburg:20260928T125500
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-201\, Корпус 7
-DESCRIPTION:ПРО-308Б\n3 пара
+DESCRIPTION:ПРО-306Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:d5060e948df9f729@uust-schedule
@@ -733,7 +733,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260909T131000
 DTEND;TZID=Asia/Yekaterinburg:20260909T143000
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-401\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:ac92191b181da45f@uust-schedule
@@ -742,7 +742,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260916T131000
 DTEND;TZID=Asia/Yekaterinburg:20260916T143000
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-401\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:9cf1409aa2a1e0d7@uust-schedule
@@ -751,7 +751,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260923T131000
 DTEND;TZID=Asia/Yekaterinburg:20260923T143000
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-401\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:f858b2af9c917ac4@uust-schedule
@@ -760,7 +760,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261007T131000
 DTEND;TZID=Asia/Yekaterinburg:20261007T143000
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-401\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:5e66b714e3fc1eaa@uust-schedule
@@ -769,7 +769,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261014T131000
 DTEND;TZID=Asia/Yekaterinburg:20261014T143000
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-401\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:919c99e80e021f39@uust-schedule
@@ -778,7 +778,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261021T131000
 DTEND;TZID=Asia/Yekaterinburg:20261021T143000
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-401\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:fa3ba0228a12345e@uust-schedule
@@ -787,7 +787,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261028T131000
 DTEND;TZID=Asia/Yekaterinburg:20261028T143000
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-401\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:cdd2eba64e23f0b5@uust-schedule
@@ -796,7 +796,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260930T131000
 DTEND;TZID=Asia/Yekaterinburg:20260930T143000
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-206\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:77b549c26ee24b4c@uust-schedule

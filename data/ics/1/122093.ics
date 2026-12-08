@@ -1492,7 +1492,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260909T163000
 SUMMARY:Экономика программной инженерии (ле
  кция)
 LOCATION:7-201\, Корпус 7
-DESCRIPTION:ПРО-308Б\n5 пара
+DESCRIPTION:ПРО-306Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:7cacc95d96e13213@uust-schedule
@@ -1502,7 +1502,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260916T163000
 SUMMARY:Экономика программной инженерии (ле
  кция)
 LOCATION:7-201\, Корпус 7
-DESCRIPTION:ПРО-308Б\n5 пара
+DESCRIPTION:ПРО-306Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:67a0949e3cb3db87@uust-schedule
@@ -1512,7 +1512,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260923T163000
 SUMMARY:Экономика программной инженерии (ле
  кция)
 LOCATION:7-201\, Корпус 7
-DESCRIPTION:ПРО-308Б\n5 пара
+DESCRIPTION:ПРО-306Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:435e2fe9cbf9816e@uust-schedule
@@ -2398,7 +2398,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260904T105500
 SUMMARY:Экономика программной инженерии (ле
  кция)
 LOCATION:7-201\, Корпус 7
-DESCRIPTION:ПРО-308Б\n2 пара
+DESCRIPTION:ПРО-306Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3a0acbc9cec5c0f0@uust-schedule
@@ -2408,7 +2408,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260911T105500
 SUMMARY:Экономика программной инженерии (ле
  кция)
 LOCATION:7-201\, Корпус 7
-DESCRIPTION:ПРО-308Б\n2 пара
+DESCRIPTION:ПРО-306Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:2287e46a46670d9f@uust-schedule

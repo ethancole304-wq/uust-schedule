@@ -32,7 +32,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261207T080000
 DTEND;TZID=Asia/Yekaterinburg:20261207T092000
 SUMMARY:Модели хранения данных (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-308Б\n1 пара
+DESCRIPTION:ПРО-306Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a48dc778794ef508@uust-schedule
@@ -41,7 +41,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261102T080000
 DTEND;TZID=Asia/Yekaterinburg:20261102T092000
 SUMMARY:Модели хранения данных (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-308Б\n1 пара
+DESCRIPTION:ПРО-306Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1dcb178ac9bbfd0f@uust-schedule
@@ -119,7 +119,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261207T093500
 DTEND;TZID=Asia/Yekaterinburg:20261207T105500
 SUMMARY:Модели хранения данных (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-308Б\n2 пара
+DESCRIPTION:ПРО-306Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:861d56886cb9caae@uust-schedule
@@ -198,7 +198,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261116T131000
 DTEND;TZID=Asia/Yekaterinburg:20261116T143000
 SUMMARY:Модели хранения данных (лекция)
 LOCATION:7-404\, Корпус 7
-DESCRIPTION:ПРО-308Б\n4 пара
+DESCRIPTION:ПРО-306Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:f2e3411b44d328be@uust-schedule
@@ -1128,7 +1128,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261021T080000
 DTEND;TZID=Asia/Yekaterinburg:20261021T092000
 SUMMARY:Модели хранения данных (лекция)
 LOCATION:7-206\, Корпус 7
-DESCRIPTION:ПРО-308Б\n1 пара
+DESCRIPTION:ПРО-306Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:94ed1bdfc66ac89c@uust-schedule
@@ -1137,7 +1137,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261028T080000
 DTEND;TZID=Asia/Yekaterinburg:20261028T092000
 SUMMARY:Модели хранения данных (лекция)
 LOCATION:7-206\, Корпус 7
-DESCRIPTION:ПРО-308Б\n1 пара
+DESCRIPTION:ПРО-306Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:b0f3de2396688c64@uust-schedule
