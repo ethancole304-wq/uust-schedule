@@ -1114,6 +1114,17 @@ LOCATION:406\, Корпус 9
 DESCRIPTION:ТБ-203Мз\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:2b9876d31f8182ae@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T113500
+DTEND;TZID=Asia/Yekaterinburg:20270121T125500
+SUMMARY:Философские проблемы естествознани
+ я (экзамен)
+LOCATION:327\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:23d5f0ebc8b79cfc@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261105T113500
@@ -1121,17 +1132,6 @@ DTEND;TZID=Asia/Yekaterinburg:20261105T125500
 SUMMARY:Философские проблемы естествознани
  я (практика)
 LOCATION:Асинхронно
-DESCRIPTION:ФС-ОП-301Б\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:2fb25c5a1483b1be@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270121T113500
-DTEND;TZID=Asia/Yekaterinburg:20270121T125500
-SUMMARY:Философские проблемы естествознани
- я (консультация экзамена)
-LOCATION:327\, Гуманитарный корпус (Карла Маркс
- а 3/4)
 DESCRIPTION:ФС-ОП-301Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
