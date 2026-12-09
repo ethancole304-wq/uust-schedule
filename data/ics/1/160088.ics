@@ -466,6 +466,17 @@ LOCATION:Дистанционно
 DESCRIPTION:МО-МБ-203М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d0dfe57994bcc148@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T164500
+DTEND;TZID=Asia/Yekaterinburg:20270111T180500
+SUMMARY:Научно-исследовательская работа (по
+ лучение навыков научно-исследовательск
+ ой работы) (зачёт с оценкой)
+LOCATION:403\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-МБ-104М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:991be491e1f651f0@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261214T164500
@@ -3121,5 +3132,15 @@ SUMMARY:Международная деятельность ЕАЭС: пр
 LOCATION:613\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-МБ-104М\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:29f00d97a335b6e7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261226T131000
+DTEND;TZID=Asia/Yekaterinburg:20261226T143000
+SUMMARY:Педагогическая практика (зачёт с оце
+ нкой)
+LOCATION:416\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-МБ-203М\n4 пара
 END:VEVENT
 END:VCALENDAR
