@@ -188,6 +188,16 @@ LOCATION:4-119\, Корпус 4
 DESCRIPTION:ПИШ-ЭСиС-203Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:454b413a4ca2186e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T113500
+DTEND;TZID=Asia/Yekaterinburg:20270125T125500
+SUMMARY:Культура информационного общества (
+ экзамен)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИАСП-201М\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:4c09cb4c4d3cdfee@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261116T113500
@@ -2289,6 +2299,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261211T211500
 SUMMARY:Философия науки и техники (практика)
 LOCATION:Уточняется
 DESCRIPTION:ПИШ-ЭС-103М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5411c7bb65c850f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270123T113500
+DTEND;TZID=Asia/Yekaterinburg:20270123T125500
+SUMMARY:Культура информационного общества (
+ консультация экзамена)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИАСП-201М\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:027dc61bb17b2ced@uust-schedule
