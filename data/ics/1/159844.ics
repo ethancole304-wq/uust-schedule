@@ -558,6 +558,36 @@ LOCATION:105\, Корпус 9
 DESCRIPTION:ПИ-РБП-104М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:a1d2fd8e2c0b3219@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T131000
+DTEND;TZID=Asia/Yekaterinburg:20270120T143000
+SUMMARY:Межкультурное взаимодействие (практ
+ ика)
+LOCATION:414\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ФИЛ-РЯЛ-102Бз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0e79ee9e71bcb0c0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T151000
+DTEND;TZID=Asia/Yekaterinburg:20270120T163000
+SUMMARY:Межкультурное взаимодействие (практ
+ ика)
+LOCATION:414\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ФИЛ-РЯЛ-102Бз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:52c86fb22d6130fe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T164500
+DTEND;TZID=Asia/Yekaterinburg:20270120T180500
+SUMMARY:Межкультурное взаимодействие (зачёт
+ )
+LOCATION:414\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ФИЛ-РЯЛ-102Бз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:abc057a541839fcf@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261021T164500
