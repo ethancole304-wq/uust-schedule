@@ -477,6 +477,15 @@ LOCATION:6-414
 DESCRIPTION:БИБ-401Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d4830242c7cbb1ba@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T113500
+DTEND;TZID=Asia/Yekaterinburg:20270126T125500
+SUMMARY:Управление IT проектами (зачёт)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-203Мз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a0cba4a2a77ab216@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261208T131000
@@ -551,6 +560,16 @@ LOCATION:6-414
 DESCRIPTION:БИБ-401Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:074542d855da8d98@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T131000
+DTEND;TZID=Asia/Yekaterinburg:20270126T143000
+SUMMARY:Теоретические основы информационны
+ х процессов (зачёт)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-203Мз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:d4f660dfb5f72896@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261222T151000
@@ -569,6 +588,17 @@ SUMMARY:Дискретная математика и математичес
  кая логика (практика)
 LOCATION:6-202\, Корпус 6
 DESCRIPTION:ПРО-111Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8d3e2bc627cff0ad@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T151000
+DTEND;TZID=Asia/Yekaterinburg:20270126T163000
+SUMMARY:Методология и технология проектиров
+ ания информационных систем (консультаци
+ я экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-104Мз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:22b5c5574e43e8c0@uust-schedule
@@ -685,6 +715,15 @@ LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-104Мз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:f3fe2e693953f8f1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T164500
+DTEND;TZID=Asia/Yekaterinburg:20270126T180500
+SUMMARY:Системная инженерия (зачёт)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-104Мз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:d6f726aa4d22c7e6@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260915T182000
@@ -748,6 +787,15 @@ LOCATION:Асинхронно
 DESCRIPTION:ФС-ИИ-201М\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:a8b7c1a9d91af200@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T182000
+DTEND;TZID=Asia/Yekaterinburg:20270126T194000
+SUMMARY:Научный семинар (зачёт)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-104Мз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:15079a01c51154d0@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261110T182000
@@ -773,6 +821,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261124T211500
 SUMMARY:Научный семинар (лекция)
 LOCATION:Асинхронно
 DESCRIPTION:ФС-ИИ-201М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:27eaeff90db0a4a2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270127T093500
+DTEND;TZID=Asia/Yekaterinburg:20270127T105500
+SUMMARY:Методология и технология проектиров
+ ания информационных систем (экзамен)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-104Мз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:209d3ac823f4d842@uust-schedule

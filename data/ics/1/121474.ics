@@ -1748,7 +1748,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261217T113500
 DTEND;TZID=Asia/Yekaterinburg:20261217T125500
 SUMMARY:Дискретная математика и математичес
  кая логика (практика)
-LOCATION:6-203\, Корпус 6
+LOCATION:6-313\, Корпус 6
 DESCRIPTION:ИВТ-ИВС-104Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -1758,7 +1758,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261224T113500
 DTEND;TZID=Asia/Yekaterinburg:20261224T125500
 SUMMARY:Дискретная математика и математичес
  кая логика (практика)
-LOCATION:6-203\, Корпус 6
+LOCATION:6-313\, Корпус 6
 DESCRIPTION:ИВТ-ИВС-104Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT

@@ -17,6 +17,16 @@ TZNAME:+05
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:28875affd1cafc09@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T093500
+DTEND;TZID=Asia/Yekaterinburg:20270125T105500
+SUMMARY:Теория принятия решений (консультац
+ ия экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-203Мз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:6ddbaf01d1aca4db@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260928T113500
@@ -785,6 +795,15 @@ LOCATION:6-416\, Корпус 6
 DESCRIPTION:МО-305Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d4848979dc2d2ad9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270127T093500
+DTEND;TZID=Asia/Yekaterinburg:20270127T105500
+SUMMARY:Теория принятия решений (экзамен)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-203Мз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:09ddf5aa68924b17@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261028T113500
@@ -1417,6 +1436,16 @@ DTEND;TZID=Asia/Yekaterinburg:20270115T092000
 SUMMARY:Теория принятия решений (экзамен)
 LOCATION:6-415\, Корпус 6
 DESCRIPTION:МО-304Б\n1 пара\nНачало экзамена в 9:00
+END:VEVENT
+BEGIN:VEVENT
+UID:b72e6441a642127e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270129T093500
+DTEND;TZID=Asia/Yekaterinburg:20270129T105500
+SUMMARY:Корпоративные информационные систе
+ мы (зачёт с оценкой)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-203Мз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:26278ed995f45ce6@uust-schedule
