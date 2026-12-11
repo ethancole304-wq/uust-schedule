@@ -1776,15 +1776,6 @@ LOCATION:6-403а\, Корпус 6
 DESCRIPTION:Мешков Иван Константинович\n1 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:5efc15f8dd8b5c7b@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261216T080000
-DTEND;TZID=Asia/Yekaterinburg:20261216T092000
-SUMMARY:Сети и телекоммуникации (лаб.)
-LOCATION:6-403а\, Корпус 6
-DESCRIPTION:Мешков Иван Константинович\n1 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:c7f9e02c26b77742@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260902T093500
@@ -1921,15 +1912,6 @@ UID:2c20d7002b7f9ae5@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261209T093500
 DTEND;TZID=Asia/Yekaterinburg:20261209T105500
-SUMMARY:Сети и телекоммуникации (лаб.)
-LOCATION:6-403а\, Корпус 6
-DESCRIPTION:Мешков Иван Константинович\n2 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:192a30319e4d9d4c@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261216T093500
-DTEND;TZID=Asia/Yekaterinburg:20261216T105500
 SUMMARY:Сети и телекоммуникации (лаб.)
 LOCATION:6-403а\, Корпус 6
 DESCRIPTION:Мешков Иван Константинович\n2 пара
@@ -3075,6 +3057,15 @@ LOCATION:501\, Корпус 9
 DESCRIPTION:Щербаков Сергей Витальевич\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:70619f7bdbcd6abb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T113500
+DTEND;TZID=Asia/Yekaterinburg:20261211T125500
+SUMMARY:Сети и телекоммуникации (лаб.)
+LOCATION:6-403а
+DESCRIPTION:Мешков Иван Константинович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:445767f50c942ae6@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270122T131000
@@ -3125,6 +3116,15 @@ SUMMARY:Основы микропрограммирования (лаб.)
 LOCATION:6-414
 DESCRIPTION:Котельников Виталий Александрови
  ч\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f330bd52ed0b0f64@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T131000
+DTEND;TZID=Asia/Yekaterinburg:20261211T143000
+SUMMARY:Сети и телекоммуникации (лаб.)
+LOCATION:6-403а
+DESCRIPTION:Мешков Иван Константинович\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c6cc6217be559958@uust-schedule
