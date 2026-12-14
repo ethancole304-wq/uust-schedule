@@ -2901,6 +2901,24 @@ LOCATION:6-419\, Корпус 6
 DESCRIPTION:Павлов Сергей Владимирович\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:afd56d78fd7c152c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261218T182000
+DTEND;TZID=Asia/Yekaterinburg:20261218T194000
+SUMMARY:Проектная деятельность (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Нагимова Ирина Альбертовна\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c3212a25a7a21c09@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261218T195500
+DTEND;TZID=Asia/Yekaterinburg:20261218T211500
+SUMMARY:Проектная деятельность (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Нагимова Ирина Альбертовна\n8 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:4ee7afb0e798de31@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261205T080000

@@ -37,6 +37,15 @@ LOCATION:414\, Главный корпус (Заки Валиди 32)
 DESCRIPTION:ПО-5РКИ222Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:5b484437919cda83@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T093500
+DTEND;TZID=Asia/Yekaterinburg:20270125T105500
+SUMMARY:Риторика (практика)
+LOCATION:413\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-401Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f7562d757f3e4ad9@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260907T113500
@@ -115,6 +124,15 @@ SUMMARY:Актуальные направления современной
  лингвистики (экзамен)
 LOCATION:414\, Главный корпус (Заки Валиди 32)
 DESCRIPTION:ПО-5РКИ223Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ca65c22e61758ec1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T113500
+DTEND;TZID=Asia/Yekaterinburg:20270125T125500
+SUMMARY:Риторика (зачёт)
+LOCATION:413\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-401Бз\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:861a3ccb5f0b801a@uust-schedule

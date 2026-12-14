@@ -1732,6 +1732,24 @@ LOCATION:307\, УК-3-4
 DESCRIPTION:Ахмеров Вильмир Венерович\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d3640dcf7e038b9c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T182000
+DTEND;TZID=Asia/Yekaterinburg:20261216T194000
+SUMMARY:Проектная деятельность (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Нагимова Ирина Альбертовна\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ac396a694b7fa7f0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T195500
+DTEND;TZID=Asia/Yekaterinburg:20261216T211500
+SUMMARY:Проектная деятельность (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Нагимова Ирина Альбертовна\n8 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:791bfd1feca9aac5@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260903T080000
