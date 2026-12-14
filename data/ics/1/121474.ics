@@ -92,6 +92,16 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:ПРО-АН-302Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:90519cb0ac453b1c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T113500
+DTEND;TZID=Asia/Yekaterinburg:20261228T125500
+SUMMARY:Основы информационных технологий (л
+ аб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ТОП-108Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:0dd5acb9766f46ad@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261019T113500
@@ -173,6 +183,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261116T125500
 SUMMARY:Распознавание образов (практика)
 LOCATION:6-313\, Корпус 6
 DESCRIPTION:ПРО-403Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:02e3a8d4e94c6e0b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T131000
+DTEND;TZID=Asia/Yekaterinburg:20261228T143000
+SUMMARY:Основы информационных технологий (л
+ аб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:944589ea481aeaf5@uust-schedule
@@ -1375,16 +1395,6 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:ПРО-АН-203Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:703beb1a322f59f4@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261216T151000
-DTEND;TZID=Asia/Yekaterinburg:20261216T163000
-SUMMARY:Основы информационных технологий (л
- аб.)
-LOCATION:6-313\, Корпус 6
-DESCRIPTION:ТОП-108Б\n5 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:b10de3191fe8d909@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260923T151000
@@ -1482,16 +1492,6 @@ DTEND;TZID=Asia/Yekaterinburg:20261209T180500
 SUMMARY:Методы анализа данных (практика)
 LOCATION:Асинхронно
 DESCRIPTION:ПРО-ТРСИИ-103Моз\n6 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:58da68a53027a03e@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261216T164500
-DTEND;TZID=Asia/Yekaterinburg:20261216T180500
-SUMMARY:Основы информационных технологий (л
- аб.)
-LOCATION:6-313\, Корпус 6
-DESCRIPTION:ТОП-108Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:21f64a4f23436737@uust-schedule

@@ -460,6 +460,96 @@ DESCRIPTION:Габдулхаков Рамзиль Борисович\n4 п
  ара
 END:VEVENT
 BEGIN:VEVENT
+UID:e3cf05b51ac0e244@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T131000
+DTEND;TZID=Asia/Yekaterinburg:20270215T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:180d7ac122bee347@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T131000
+DTEND;TZID=Asia/Yekaterinburg:20270301T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cb804c59607d362c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T131000
+DTEND;TZID=Asia/Yekaterinburg:20270315T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:42408efb1e35c3aa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T131000
+DTEND;TZID=Asia/Yekaterinburg:20270322T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1fe16e516be52937@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T131000
+DTEND;TZID=Asia/Yekaterinburg:20270329T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7d49bdd3eaeb397d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T131000
+DTEND;TZID=Asia/Yekaterinburg:20270405T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:680592d995754d82@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T131000
+DTEND;TZID=Asia/Yekaterinburg:20270412T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8a02ac7baca9afa2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270419T131000
+DTEND;TZID=Asia/Yekaterinburg:20270419T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8e2c641c769dfaa4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270426T131000
+DTEND;TZID=Asia/Yekaterinburg:20270426T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:e6a751f085911883@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261102T131000
@@ -2635,6 +2725,116 @@ DTEND;TZID=Asia/Yekaterinburg:20261029T143000
 SUMMARY:Карьерная адаптивность (практика)
 LOCATION:7-405\, Корпус 7
 DESCRIPTION:Богданова Диана Радиковна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a130e8fe042e1c7d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T131000
+DTEND;TZID=Asia/Yekaterinburg:20270218T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:06c0591a7667fc6c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T131000
+DTEND;TZID=Asia/Yekaterinburg:20270225T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f1067b37bf1d827c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T131000
+DTEND;TZID=Asia/Yekaterinburg:20270304T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:338e01a722f4b74f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T131000
+DTEND;TZID=Asia/Yekaterinburg:20270311T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d4e08b4171b440d0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T131000
+DTEND;TZID=Asia/Yekaterinburg:20270318T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:df276f0342fb0054@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T131000
+DTEND;TZID=Asia/Yekaterinburg:20270325T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8a5a2791b6e9d898@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T131000
+DTEND;TZID=Asia/Yekaterinburg:20270401T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d73b03c611031d04@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T131000
+DTEND;TZID=Asia/Yekaterinburg:20270408T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d3495e07f41571@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T131000
+DTEND;TZID=Asia/Yekaterinburg:20270415T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1cc447243acbbcbb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270422T131000
+DTEND;TZID=Asia/Yekaterinburg:20270422T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:242456ab2db52fe5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270429T131000
+DTEND;TZID=Asia/Yekaterinburg:20270429T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:b61f1b618ad326b4@uust-schedule

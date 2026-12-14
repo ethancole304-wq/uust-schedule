@@ -115,6 +115,26 @@ LOCATION:Асинхронно
 DESCRIPTION:Сазонова Екатерина Юрьевна\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:f67e3127ea51fa6b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T164500
+DTEND;TZID=Asia/Yekaterinburg:20261221T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:Хазиев Зия Анварович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ad6160a7baed59c3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T164500
+DTEND;TZID=Asia/Yekaterinburg:20261228T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:Хазиев Зия Анварович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:3fadc6059dde6be2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261130T182000
@@ -131,6 +151,26 @@ DTEND;TZID=Asia/Yekaterinburg:20261207T194000
 SUMMARY:Методы анализа данных (практика)
 LOCATION:Асинхронно
 DESCRIPTION:Сазонова Екатерина Юрьевна\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6c2a6b36af557769@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T182000
+DTEND;TZID=Asia/Yekaterinburg:20261228T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:Хазиев Зия Анварович\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2904fbf983d3c13d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T195500
+DTEND;TZID=Asia/Yekaterinburg:20261228T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:Хазиев Зия Анварович\n8 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:d6967354b9e7d1e0@uust-schedule
@@ -350,6 +390,16 @@ LOCATION:Асинхронно
 DESCRIPTION:Сазонова Екатерина Юрьевна\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:a902cf93becfb5dd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T164500
+DTEND;TZID=Asia/Yekaterinburg:20261217T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:Хазиев Зия Анварович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:ea65a213ae64148b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261119T182000
@@ -379,6 +429,26 @@ DTEND;TZID=Asia/Yekaterinburg:20261224T194000
 SUMMARY:Методы анализа данных (лаб.)
 LOCATION:Асинхронно
 DESCRIPTION:Сазонова Екатерина Юрьевна\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a12f4a3122482959@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T182000
+DTEND;TZID=Asia/Yekaterinburg:20261217T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ba9cefd91d8998@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T195500
+DTEND;TZID=Asia/Yekaterinburg:20261217T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:Хазиев Зия Анварович\n8 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:e21fa47143020520@uust-schedule

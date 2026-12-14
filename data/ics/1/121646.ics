@@ -1,0 +1,992 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//uust-schedule//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Хазиев Зия Анварович — УУНиТ
+X-WR-TIMEZONE:Asia/Yekaterinburg
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Yekaterinburg
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0500
+TZOFFSETTO:+0500
+TZNAME:+05
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3db777f127c225ff@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261116T093500
+DTEND;TZID=Asia/Yekaterinburg:20261116T105500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-104Мз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:722368fd30d1b9cc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T093500
+DTEND;TZID=Asia/Yekaterinburg:20270125T105500
+SUMMARY:Философия\, логика и методология нау
+ ки (зачёт)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-104Мз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:eab6712320a30fe4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261116T113500
+DTEND;TZID=Asia/Yekaterinburg:20261116T125500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-104Мз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c70ab49240f15d1e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261116T131000
+DTEND;TZID=Asia/Yekaterinburg:20261116T143000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-104Мз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ae5bf97348149343@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261109T151000
+DTEND;TZID=Asia/Yekaterinburg:20261109T163000
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-104Мз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:75b1a80f7a5d57bd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260907T164500
+DTEND;TZID=Asia/Yekaterinburg:20260907T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:02d867593d59224b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T164500
+DTEND;TZID=Asia/Yekaterinburg:20260914T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:403710b9cbb4ca44@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260921T164500
+DTEND;TZID=Asia/Yekaterinburg:20260921T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ef1c28d38f481157@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260928T164500
+DTEND;TZID=Asia/Yekaterinburg:20260928T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1557447e41b37a7b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T164500
+DTEND;TZID=Asia/Yekaterinburg:20261005T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:78c16510b141292c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261019T164500
+DTEND;TZID=Asia/Yekaterinburg:20261019T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9140ec1edfa24afb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261109T164500
+DTEND;TZID=Asia/Yekaterinburg:20261109T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:ИВТ-ИТБ-104Мз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:be9b4b250410dc21@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T164500
+DTEND;TZID=Asia/Yekaterinburg:20261221T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a4557bb131e1c8f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T164500
+DTEND;TZID=Asia/Yekaterinburg:20261228T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:26c0be9b538631f6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261109T182000
+DTEND;TZID=Asia/Yekaterinburg:20261109T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:СМ-101М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7e428d86197f9f21@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261116T182000
+DTEND;TZID=Asia/Yekaterinburg:20261116T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:СМ-101М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:48ec49da90882b9e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261123T182000
+DTEND;TZID=Asia/Yekaterinburg:20261123T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:СМ-101М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6abc2a4a29c0a52c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261130T182000
+DTEND;TZID=Asia/Yekaterinburg:20261130T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:СМ-101М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ae84e16612cd94fa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261207T182000
+DTEND;TZID=Asia/Yekaterinburg:20261207T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:СМ-101М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:52be853a816759d8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261214T182000
+DTEND;TZID=Asia/Yekaterinburg:20261214T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:СМ-101М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2d62ee9e85c339c4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T182000
+DTEND;TZID=Asia/Yekaterinburg:20261221T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:СМ-101М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:26713c8b188ac00b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T182000
+DTEND;TZID=Asia/Yekaterinburg:20260914T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6aa49d0fb400155d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260921T182000
+DTEND;TZID=Asia/Yekaterinburg:20260921T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8bc23628b732f9a1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260928T182000
+DTEND;TZID=Asia/Yekaterinburg:20260928T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4f27d8b6f2bf08a2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T182000
+DTEND;TZID=Asia/Yekaterinburg:20261005T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f54823287a7d93b6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261019T182000
+DTEND;TZID=Asia/Yekaterinburg:20261019T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:599cebf4886200ad@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261026T182000
+DTEND;TZID=Asia/Yekaterinburg:20261026T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:40df761d6c4322bf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261102T182000
+DTEND;TZID=Asia/Yekaterinburg:20261102T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ЭП-105М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8cfc81614bdbe35b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T182000
+DTEND;TZID=Asia/Yekaterinburg:20261228T194000
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9a224a3d45cc3142@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T195500
+DTEND;TZID=Asia/Yekaterinburg:20260914T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ТБ-104М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bc53cb6962638012@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260921T195500
+DTEND;TZID=Asia/Yekaterinburg:20260921T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ТБ-104М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:11102732442bdc5c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260928T195500
+DTEND;TZID=Asia/Yekaterinburg:20260928T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ТБ-104М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bf85ef05ddb86a21@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T195500
+DTEND;TZID=Asia/Yekaterinburg:20261005T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ТБ-104М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:390e0b973dacca5c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261019T195500
+DTEND;TZID=Asia/Yekaterinburg:20261019T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ТБ-104М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:98e6e3ecce863aee@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261026T195500
+DTEND;TZID=Asia/Yekaterinburg:20261026T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ТБ-104М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:33731ac5a48196d4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261102T195500
+DTEND;TZID=Asia/Yekaterinburg:20261102T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ТБ-104М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:28fd392c641ef3d0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261109T195500
+DTEND;TZID=Asia/Yekaterinburg:20261109T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПМИ-СТМ-102М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6e4cd467b886ae67@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261116T195500
+DTEND;TZID=Asia/Yekaterinburg:20261116T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПМИ-СТМ-102М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:017724983052108d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261123T195500
+DTEND;TZID=Asia/Yekaterinburg:20261123T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПМИ-СТМ-102М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c5e44312c8ea4d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261130T195500
+DTEND;TZID=Asia/Yekaterinburg:20261130T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПМИ-СТМ-102М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e46a7bf4821e9cb9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261207T195500
+DTEND;TZID=Asia/Yekaterinburg:20261207T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПМИ-СТМ-102М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5c547a0e284257ad@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261214T195500
+DTEND;TZID=Asia/Yekaterinburg:20261214T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПМИ-СТМ-102М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1903f9a8d2ff8b7e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T195500
+DTEND;TZID=Asia/Yekaterinburg:20261221T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПМИ-СТМ-102М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3406778bb7a8ee30@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T195500
+DTEND;TZID=Asia/Yekaterinburg:20261228T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c05f3158400a1838@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260908T080000
+DTEND;TZID=Asia/Yekaterinburg:20260908T092000
+SUMMARY:Философия и методология науки (лекци
+ я)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3f8baf7e4d1b32d5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260915T080000
+DTEND;TZID=Asia/Yekaterinburg:20260915T092000
+SUMMARY:Философия и методология науки (лекци
+ я)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8914d51bbaf3622e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260922T080000
+DTEND;TZID=Asia/Yekaterinburg:20260922T092000
+SUMMARY:Философия и методология науки (лекци
+ я)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:88b97b1c1369a0da@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260929T080000
+DTEND;TZID=Asia/Yekaterinburg:20260929T092000
+SUMMARY:Философия и методология науки (лекци
+ я)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:83f03ff9be536266@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261006T080000
+DTEND;TZID=Asia/Yekaterinburg:20261006T092000
+SUMMARY:Философия и методология науки (лекци
+ я)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6b5f13031352bce8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261013T080000
+DTEND;TZID=Asia/Yekaterinburg:20261013T092000
+SUMMARY:Философия и методология науки (практ
+ ика)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0da40e6b9509b2d5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261020T080000
+DTEND;TZID=Asia/Yekaterinburg:20261020T092000
+SUMMARY:Философия и методология науки (практ
+ ика)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:605d041faaff7c09@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261027T080000
+DTEND;TZID=Asia/Yekaterinburg:20261027T092000
+SUMMARY:Философия и методология науки (практ
+ ика)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:371ae067ca3c57f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261103T080000
+DTEND;TZID=Asia/Yekaterinburg:20261103T092000
+SUMMARY:Философия и методология науки (практ
+ ика)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5bd0c9a9211b0716@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261006T093500
+DTEND;TZID=Asia/Yekaterinburg:20261006T105500
+SUMMARY:Философия и методология науки (практ
+ ика)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6f221bb608287fb1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261013T093500
+DTEND;TZID=Asia/Yekaterinburg:20261013T105500
+SUMMARY:Философия и методология науки (практ
+ ика)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7e2cd239e76015c6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261020T093500
+DTEND;TZID=Asia/Yekaterinburg:20261020T105500
+SUMMARY:Философия и методология науки (практ
+ ика)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:092dc7bce1e87f89@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261027T093500
+DTEND;TZID=Asia/Yekaterinburg:20261027T105500
+SUMMARY:Философия и методология науки (практ
+ ика)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e14ca56d81a1be86@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261103T093500
+DTEND;TZID=Asia/Yekaterinburg:20261103T105500
+SUMMARY:Философия и методология науки (практ
+ ика)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4bfca516141393fc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260908T093500
+DTEND;TZID=Asia/Yekaterinburg:20260908T105500
+SUMMARY:Философия и методология науки (лекци
+ я)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:855728c9da834a24@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260915T093500
+DTEND;TZID=Asia/Yekaterinburg:20260915T105500
+SUMMARY:Философия и методология науки (лекци
+ я)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6175f8235d094d31@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260922T093500
+DTEND;TZID=Asia/Yekaterinburg:20260922T105500
+SUMMARY:Философия и методология науки (лекци
+ я)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7abea6a0d585515d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260929T093500
+DTEND;TZID=Asia/Yekaterinburg:20260929T105500
+SUMMARY:Философия и методология науки (лекци
+ я)
+LOCATION:308\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ФС-ОП-301Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:144b67b9997b9d48@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270127T182000
+DTEND;TZID=Asia/Yekaterinburg:20270127T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (консультация экзамен
+ а)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d21e4166f8f7f617@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261022T093500
+DTEND;TZID=Asia/Yekaterinburg:20261022T105500
+SUMMARY:Философия техники (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ОП-401Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ecdf884b7631cead@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T093500
+DTEND;TZID=Asia/Yekaterinburg:20261015T105500
+SUMMARY:Философия техники (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ОП-401Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ae9208421d2952@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T113500
+DTEND;TZID=Asia/Yekaterinburg:20261015T125500
+SUMMARY:Философия техники (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ОП-401Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f9adcc58ce3fcbd6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261022T113500
+DTEND;TZID=Asia/Yekaterinburg:20261022T125500
+SUMMARY:Философия техники (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ОП-401Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ddc0b91bf8f2f807@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T164500
+DTEND;TZID=Asia/Yekaterinburg:20261217T180500
+SUMMARY:Философия\, логика и методология нау
+ ки (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:09bac925b00492ba@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261022T164500
+DTEND;TZID=Asia/Yekaterinburg:20261022T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6a2c1a1ebe1958da@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261029T164500
+DTEND;TZID=Asia/Yekaterinburg:20261029T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a0d9bdb260301a2d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261105T164500
+DTEND;TZID=Asia/Yekaterinburg:20261105T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0fada8053596b89f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261112T164500
+DTEND;TZID=Asia/Yekaterinburg:20261112T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ac22f869c557c5a1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260924T164500
+DTEND;TZID=Asia/Yekaterinburg:20260924T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fc281f7f7d194af6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261001T164500
+DTEND;TZID=Asia/Yekaterinburg:20261001T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:48dfe7047c4c9d18@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261008T164500
+DTEND;TZID=Asia/Yekaterinburg:20261008T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:db88128de1de674f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T164500
+DTEND;TZID=Asia/Yekaterinburg:20261015T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:435485c262fd449f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261119T164500
+DTEND;TZID=Asia/Yekaterinburg:20261119T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-104Моз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5b21c40592579d32@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261126T164500
+DTEND;TZID=Asia/Yekaterinburg:20261126T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-104Моз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ea878097581b8e2c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T164500
+DTEND;TZID=Asia/Yekaterinburg:20261203T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-104Моз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:64554d5c78547341@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T164500
+DTEND;TZID=Asia/Yekaterinburg:20261210T180500
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-104Моз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a2ee538e1815275e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T182000
+DTEND;TZID=Asia/Yekaterinburg:20261217T194000
+SUMMARY:Философия и методология науки (лекци
+ я)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ОП-302Бз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8a034c4cf0bc8004@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261022T182000
+DTEND;TZID=Asia/Yekaterinburg:20261022T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8f630666627d0d41@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261029T182000
+DTEND;TZID=Asia/Yekaterinburg:20261029T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b47d3db9735c9b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261105T182000
+DTEND;TZID=Asia/Yekaterinburg:20261105T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1018c46769bcea1a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261112T182000
+DTEND;TZID=Asia/Yekaterinburg:20261112T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-104Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a34ec0fb9c6db111@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261119T182000
+DTEND;TZID=Asia/Yekaterinburg:20261119T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-104Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:46af04975f68047a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260924T182000
+DTEND;TZID=Asia/Yekaterinburg:20260924T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5a365019fb52f170@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261001T182000
+DTEND;TZID=Asia/Yekaterinburg:20261001T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:044d0098bb583394@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261008T182000
+DTEND;TZID=Asia/Yekaterinburg:20261008T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:209642c8f354d1ac@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T182000
+DTEND;TZID=Asia/Yekaterinburg:20261015T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:be69e925aaaf2b45@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261126T182000
+DTEND;TZID=Asia/Yekaterinburg:20261126T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-104Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4fa57169085b702d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T182000
+DTEND;TZID=Asia/Yekaterinburg:20261203T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-104Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:80d59cab94a52e52@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270128T182000
+DTEND;TZID=Asia/Yekaterinburg:20270128T194000
+SUMMARY:Философско-методологические основы 
+ современной науки (экзамен)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-102М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:99fb20af7b6be342@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T195500
+DTEND;TZID=Asia/Yekaterinburg:20261217T211500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:077920dde849b968@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T093500
+DTEND;TZID=Asia/Yekaterinburg:20261023T105500
+SUMMARY:Философия техники (практика)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ОП-401Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cbacaad9472d260a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T113500
+DTEND;TZID=Asia/Yekaterinburg:20261023T125500
+SUMMARY:Философия техники (зачёт)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ОП-401Бз\n3 пара
+END:VEVENT
+END:VCALENDAR

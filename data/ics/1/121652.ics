@@ -390,6 +390,26 @@ LOCATION:6-309\, Корпус 6
 DESCRIPTION:ИСТ-ОДБС-203Мс\n8 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:0e1f71f1f96efd10@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
+DTEND;TZID=Asia/Yekaterinburg:20261223T125500
+SUMMARY:Обработка данных дистанционного зон
+ дирования Земли (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:be0ea4c356cb2136@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T131000
+DTEND;TZID=Asia/Yekaterinburg:20261223T143000
+SUMMARY:Обработка данных дистанционного зон
+ дирования Земли (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:e35fa69c4a91d2c6@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260902T164500

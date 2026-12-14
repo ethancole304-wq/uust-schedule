@@ -2332,6 +2332,15 @@ DESCRIPTION:Шерыхалина Наталия Михайловна\n3 п
  ара
 END:VEVENT
 BEGIN:VEVENT
+UID:26ec4b8203b02607@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T113500
+DTEND;TZID=Asia/Yekaterinburg:20261225T125500
+SUMMARY:Иностранный язык (зачёт)
+LOCATION:202\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:c6c699d25fbeac98@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261016T113500

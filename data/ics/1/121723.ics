@@ -1233,6 +1233,16 @@ LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-203Мз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:f157296e95afe672@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T113500
+DTEND;TZID=Asia/Yekaterinburg:20270121T125500
+SUMMARY:Научный семинар (консультация экзам
+ ена)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-201М\n3 пара\nАзнабаев А.Р.
+END:VEVENT
+BEGIN:VEVENT
 UID:4690ffa04a006d84@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261126T113500
@@ -1856,6 +1866,15 @@ SUMMARY:Научно-исследовательский семинар &quo
  екция)
 LOCATION:6-415\, Корпус 6
 DESCRIPTION:БИБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c8bc75ed024675fa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T113500
+DTEND;TZID=Asia/Yekaterinburg:20270122T125500
+SUMMARY:Научный семинар (экзамен)
+LOCATION:Дистанционно
+DESCRIPTION:ФС-ИИ-201М\n3 пара\nАзнабаев А.Р.
 END:VEVENT
 BEGIN:VEVENT
 UID:91dfeeb3236bcb8a@uust-schedule
