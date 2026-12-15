@@ -827,7 +827,7 @@ DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261222T080000
 DTEND;TZID=Asia/Yekaterinburg:20261222T092000
 SUMMARY:Алгебра и геометрия (практика)
-LOCATION:7-405\, Корпус 7
+LOCATION:6-106\, Корпус 6
 DESCRIPTION:Гаянова Майя Марсовна\n1 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2053,7 +2053,7 @@ DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261216T113500
 DTEND;TZID=Asia/Yekaterinburg:20261216T125500
 SUMMARY:Алгебра и геометрия (практика)
-LOCATION:7-401\, Корпус 7
+LOCATION:6-207\, Корпус 6
 DESCRIPTION:Гаянова Майя Марсовна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2062,7 +2062,7 @@ DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
 DTEND;TZID=Asia/Yekaterinburg:20261223T125500
 SUMMARY:Алгебра и геометрия (практика)
-LOCATION:7-401\, Корпус 7
+LOCATION:6-207\, Корпус 6
 DESCRIPTION:Гаянова Майя Марсовна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2195,7 +2195,7 @@ DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261216T131000
 DTEND;TZID=Asia/Yekaterinburg:20261216T143000
 SUMMARY:Алгебра и геометрия (практика)
-LOCATION:7-401\, Корпус 7
+LOCATION:6-207\, Корпус 6
 DESCRIPTION:Гаянова Майя Марсовна\n4 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2204,7 +2204,7 @@ DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261223T131000
 DTEND;TZID=Asia/Yekaterinburg:20261223T143000
 SUMMARY:Алгебра и геометрия (практика)
-LOCATION:7-401\, Корпус 7
+LOCATION:6-207\, Корпус 6
 DESCRIPTION:Гаянова Майя Марсовна\n4 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2831,6 +2831,16 @@ UID:242456ab2db52fe5@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270429T131000
 DTEND;TZID=Asia/Yekaterinburg:20270429T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2638b9082e2032b4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270506T131000
+DTEND;TZID=Asia/Yekaterinburg:20270506T143000
 SUMMARY:Элективные дисциплины по физической
   культуре и спорту (практика)
 LOCATION:Спортивный зал\, Корпус 3 - Спортзал

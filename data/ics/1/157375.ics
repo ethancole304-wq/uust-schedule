@@ -831,7 +831,7 @@ DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
 DTEND;TZID=Asia/Yekaterinburg:20261223T125500
 SUMMARY:Математика (практика)
-LOCATION:517\, Физмат (Заки Валиди 32/1)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:БИТ-202С\n3 пара
 END:VEVENT
 BEGIN:VEVENT

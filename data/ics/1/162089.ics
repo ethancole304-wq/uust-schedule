@@ -28,6 +28,24 @@ LOCATION:101\, Корпус 9
 DESCRIPTION:ПРО-209Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:f7b5f4774a910d73@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T113500
+DTEND;TZID=Asia/Yekaterinburg:20270118T125500
+SUMMARY:Социальная психология (лекция)
+LOCATION:410\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-302Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e8a64f21bb7c44d1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T131000
+DTEND;TZID=Asia/Yekaterinburg:20270118T143000
+SUMMARY:Социальная психология (лекция)
+LOCATION:410\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-302Бз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:59d73700196fed0d@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261207T151000
@@ -451,6 +469,33 @@ SUMMARY:Психология межличностной коммуника
  ве (практика)
 LOCATION:501\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:ПМИ-ПАД-206Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:85f865a7a2eb8db3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T131000
+DTEND;TZID=Asia/Yekaterinburg:20270122T143000
+SUMMARY:Социальная психология (практика)
+LOCATION:408\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-302Бз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8c9d36e09d4239bd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T151000
+DTEND;TZID=Asia/Yekaterinburg:20270122T163000
+SUMMARY:Социальная психология (практика)
+LOCATION:408\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-302Бз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:507f1bec26df3711@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T164500
+DTEND;TZID=Asia/Yekaterinburg:20270122T180500
+SUMMARY:Социальная психология (зачёт)
+LOCATION:408\, Главный корпус (Заки Валиди 32)
+DESCRIPTION:ПО-РКИ-302Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:b4c02a0556940506@uust-schedule

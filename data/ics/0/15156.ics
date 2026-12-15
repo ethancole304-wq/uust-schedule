@@ -431,24 +431,24 @@ LOCATION:Асинхронно
 DESCRIPTION:Сазонова Екатерина Юрьевна\n7 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:a12f4a3122482959@uust-schedule
+UID:74155dbf8a59e4cf@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261217T182000
-DTEND;TZID=Asia/Yekaterinburg:20261217T194000
-SUMMARY:Философия\, логика и методология нау
- ки (практика)
-LOCATION:Асинхронно
-DESCRIPTION:7 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:b3ba9cefd91d8998@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261217T195500
-DTEND;TZID=Asia/Yekaterinburg:20261217T211500
+DTSTART;TZID=Asia/Yekaterinburg:20261224T195500
+DTEND;TZID=Asia/Yekaterinburg:20261224T211500
 SUMMARY:Философия\, логика и методология нау
  ки (практика)
 LOCATION:Асинхронно
 DESCRIPTION:Хазиев Зия Анварович\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:adad4295219df0e0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261224T212500
+DTEND;TZID=Asia/Yekaterinburg:20261224T224500
+SUMMARY:Философия\, логика и методология нау
+ ки (практика)
+LOCATION:Асинхронно
+DESCRIPTION:Хазиев Зия Анварович\n9 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:e21fa47143020520@uust-schedule

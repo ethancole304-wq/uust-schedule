@@ -922,6 +922,15 @@ LOCATION:6-202\, Корпус 6
 DESCRIPTION:Сметанина Ольга Николаевна\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:58939cc32c019aa3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261229T093500
+DTEND;TZID=Asia/Yekaterinburg:20261229T105500
+SUMMARY:Алгебра и геометрия (практика)
+LOCATION:6-106\, Корпус 6
+DESCRIPTION:Гаянова Майя Марсовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:bcfad9cd799742cf@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260908T093500
@@ -1082,42 +1091,6 @@ DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
  а
 END:VEVENT
 BEGIN:VEVENT
-UID:1270419ca0b37eff@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261201T113500
-DTEND;TZID=Asia/Yekaterinburg:20261201T125500
-SUMMARY:Алгебра и геометрия (практика)
-LOCATION:7-405\, Корпус 7
-DESCRIPTION:Гаянова Майя Марсовна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:6c102794123d7149@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261208T113500
-DTEND;TZID=Asia/Yekaterinburg:20261208T125500
-SUMMARY:Алгебра и геометрия (практика)
-LOCATION:7-405\, Корпус 7
-DESCRIPTION:Гаянова Майя Марсовна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:32b97927d816b833@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261215T113500
-DTEND;TZID=Asia/Yekaterinburg:20261215T125500
-SUMMARY:Алгебра и геометрия (практика)
-LOCATION:7-405\, Корпус 7
-DESCRIPTION:Гаянова Майя Марсовна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:fb162d4f28300a2f@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261222T113500
-DTEND;TZID=Asia/Yekaterinburg:20261222T125500
-SUMMARY:Алгебра и геометрия (практика)
-LOCATION:7-405\, Корпус 7
-DESCRIPTION:Гаянова Майя Марсовна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:b326b58b111b806e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260922T113500
@@ -1142,42 +1115,6 @@ DTSTART;TZID=Asia/Yekaterinburg:20261006T113500
 DTEND;TZID=Asia/Yekaterinburg:20261006T125500
 SUMMARY:Алгебра и геометрия (практика)
 LOCATION:405\, Корпус 9
-DESCRIPTION:Гаянова Майя Марсовна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:6695bd2db9da14ac@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20260915T113500
-DTEND;TZID=Asia/Yekaterinburg:20260915T125500
-SUMMARY:Алгебра и геометрия (практика)
-LOCATION:305\, Корпус 9
-DESCRIPTION:Гаянова Майя Марсовна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:d73d0e0575103799@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261117T113500
-DTEND;TZID=Asia/Yekaterinburg:20261117T125500
-SUMMARY:Алгебра и геометрия (практика)
-LOCATION:305\, Корпус 9
-DESCRIPTION:Гаянова Майя Марсовна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:0807665a13721370@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261124T113500
-DTEND;TZID=Asia/Yekaterinburg:20261124T125500
-SUMMARY:Алгебра и геометрия (практика)
-LOCATION:305\, Корпус 9
-DESCRIPTION:Гаянова Майя Марсовна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:31b3f689634bddec@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261229T113500
-DTEND;TZID=Asia/Yekaterinburg:20261229T125500
-SUMMARY:Алгебра и геометрия (практика)
-LOCATION:305\, Корпус 9
 DESCRIPTION:Гаянова Майя Марсовна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -1223,6 +1160,78 @@ DTSTART;TZID=Asia/Yekaterinburg:20261027T113500
 DTEND;TZID=Asia/Yekaterinburg:20261027T125500
 SUMMARY:Алгебра и геометрия (практика)
 LOCATION:7-205\, Корпус 7
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6695bd2db9da14ac@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260915T113500
+DTEND;TZID=Asia/Yekaterinburg:20260915T125500
+SUMMARY:Алгебра и геометрия (практика)
+LOCATION:305\, Корпус 9
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d73d0e0575103799@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261117T113500
+DTEND;TZID=Asia/Yekaterinburg:20261117T125500
+SUMMARY:Алгебра и геометрия (практика)
+LOCATION:305\, Корпус 9
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0807665a13721370@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261124T113500
+DTEND;TZID=Asia/Yekaterinburg:20261124T125500
+SUMMARY:Алгебра и геометрия (практика)
+LOCATION:305\, Корпус 9
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1270419ca0b37eff@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261201T113500
+DTEND;TZID=Asia/Yekaterinburg:20261201T125500
+SUMMARY:Алгебра и геометрия (практика)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6c102794123d7149@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261208T113500
+DTEND;TZID=Asia/Yekaterinburg:20261208T125500
+SUMMARY:Алгебра и геометрия (практика)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:32b97927d816b833@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261215T113500
+DTEND;TZID=Asia/Yekaterinburg:20261215T125500
+SUMMARY:Алгебра и геометрия (практика)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:31b3f689634bddec@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261229T113500
+DTEND;TZID=Asia/Yekaterinburg:20261229T125500
+SUMMARY:Алгебра и геометрия (практика)
+LOCATION:6-106\, Корпус 6
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fb162d4f28300a2f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T113500
+DTEND;TZID=Asia/Yekaterinburg:20261222T125500
+SUMMARY:Алгебра и геометрия (практика)
+LOCATION:6-106\, Корпус 6
 DESCRIPTION:Гаянова Майя Марсовна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2926,6 +2935,16 @@ LOCATION:Спортивный зал\, Корпус 3 - Спортзал
 DESCRIPTION:4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:674eae68ae09415b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270506T131000
+DTEND;TZID=Asia/Yekaterinburg:20270506T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:52c7777f5f403194@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260903T151000
@@ -3283,15 +3302,6 @@ SUMMARY:Программно-аппаратные комплексы (ла
 LOCATION:6-311\, Корпус 6
 DESCRIPTION:Костюкова Анастасия Петровна\n6 па
  ра
-END:VEVENT
-BEGIN:VEVENT
-UID:e16dcbcdacce6f17@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261225T080000
-DTEND;TZID=Asia/Yekaterinburg:20261225T092000
-SUMMARY:Алгебра и геометрия (практика)
-LOCATION:7-305\, Корпус 7
-DESCRIPTION:Гаянова Майя Марсовна\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:75ee3b0a3481c95f@uust-schedule

@@ -661,15 +661,6 @@ LOCATION:6-202\, Корпус 6
 DESCRIPTION:ИВТ-КАИД-104М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:2b299be4dcc323d5@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261215T164500
-DTEND;TZID=Asia/Yekaterinburg:20261215T180500
-SUMMARY:Научный семинар (практика)
-LOCATION:Асинхронно
-DESCRIPTION:ФС-ИИ-201М\n6 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:13ed1d6930f8e611@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261027T164500
@@ -722,6 +713,16 @@ DTEND;TZID=Asia/Yekaterinburg:20270126T180500
 SUMMARY:Системная инженерия (зачёт)
 LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-104Мз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7576d4bf17e787a4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T164500
+DTEND;TZID=Asia/Yekaterinburg:20261222T180500
+SUMMARY:Теоретические основы информационны
+ х процессов (лаб.)
+LOCATION:6-414\, Корпус 6
+DESCRIPTION:ПРО-ИТ-104М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:d6f726aa4d22c7e6@uust-schedule
@@ -805,6 +806,16 @@ LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-104Мз\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:c19bb070d66c56e2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T182000
+DTEND;TZID=Asia/Yekaterinburg:20261222T194000
+SUMMARY:Теоретические основы информационны
+ х процессов (лаб.)
+LOCATION:6-414\, Корпус 6
+DESCRIPTION:ПРО-ИТ-104М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:c2b675390cc1341c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261110T195500
@@ -812,6 +823,15 @@ DTEND;TZID=Asia/Yekaterinburg:20261110T211500
 SUMMARY:Научный семинар (практика)
 LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-104Мз\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fdb2ee2e3abe5ca3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261215T195500
+DTEND;TZID=Asia/Yekaterinburg:20261215T211500
+SUMMARY:Научный семинар (практика)
+LOCATION:Асинхронно
+DESCRIPTION:ФС-ИИ-201М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:2f3e6a597bc821d4@uust-schedule
@@ -1106,16 +1126,6 @@ LOCATION:6-204\, Корпус 6
 DESCRIPTION:ПРО-ИТ-104М\n7 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:436ed9fb3d46409a@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261223T182000
-DTEND;TZID=Asia/Yekaterinburg:20261223T194000
-SUMMARY:Теоретические основы информационны
- х процессов (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:ПРО-ИТ-104М\n7 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:eba38a65f8ebb2d8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261111T195500
@@ -1172,16 +1182,6 @@ DTEND;TZID=Asia/Yekaterinburg:20261007T211500
 SUMMARY:Теоретические основы информационны
  х процессов (практика)
 LOCATION:6-204\, Корпус 6
-DESCRIPTION:ПРО-ИТ-104М\n8 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:b6d8b0f96aacd6ff@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261223T195500
-DTEND;TZID=Asia/Yekaterinburg:20261223T211500
-SUMMARY:Теоретические основы информационны
- х процессов (лаб.)
-LOCATION:6-414\, Корпус 6
 DESCRIPTION:ПРО-ИТ-104М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -1302,46 +1302,6 @@ LOCATION:Уточняется
 DESCRIPTION:Б-ГБ-203М\n4 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:73e20f3143dde082@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261203T151000
-DTEND;TZID=Asia/Yekaterinburg:20261203T163000
-SUMMARY:Основы информационных технологий (л
- аб.)
-LOCATION:6-414
-DESCRIPTION:ТОП-105Б\n5 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:e92183a1dafcf5f9@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261210T151000
-DTEND;TZID=Asia/Yekaterinburg:20261210T163000
-SUMMARY:Основы информационных технологий (л
- аб.)
-LOCATION:6-414
-DESCRIPTION:ТОП-105Б\n5 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:bcd9474cf2eabdf8@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261217T151000
-DTEND;TZID=Asia/Yekaterinburg:20261217T163000
-SUMMARY:Основы информационных технологий (л
- аб.)
-LOCATION:6-414
-DESCRIPTION:ТОП-105Б\n5 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:b00404023dae5cad@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261224T151000
-DTEND;TZID=Asia/Yekaterinburg:20261224T163000
-SUMMARY:Основы информационных технологий (л
- аб.)
-LOCATION:6-414
-DESCRIPTION:ТОП-105Б\n5 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:8dffed30b80220b1@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261105T151000
@@ -1382,44 +1342,44 @@ LOCATION:6-414\, Корпус 6
 DESCRIPTION:ТОП-105Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:9649c6fe778b60ff@uust-schedule
+UID:73e20f3143dde082@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261203T164500
-DTEND;TZID=Asia/Yekaterinburg:20261203T180500
+DTSTART;TZID=Asia/Yekaterinburg:20261203T151000
+DTEND;TZID=Asia/Yekaterinburg:20261203T163000
 SUMMARY:Основы информационных технологий (л
  аб.)
 LOCATION:6-414
-DESCRIPTION:ТОП-105Б\n6 пара
+DESCRIPTION:ТОП-105Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:4411a77a068a8e34@uust-schedule
+UID:e92183a1dafcf5f9@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261210T164500
-DTEND;TZID=Asia/Yekaterinburg:20261210T180500
+DTSTART;TZID=Asia/Yekaterinburg:20261210T151000
+DTEND;TZID=Asia/Yekaterinburg:20261210T163000
 SUMMARY:Основы информационных технологий (л
  аб.)
 LOCATION:6-414
-DESCRIPTION:ТОП-105Б\n6 пара
+DESCRIPTION:ТОП-105Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:d5d69e28f6681b43@uust-schedule
+UID:bcd9474cf2eabdf8@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261217T164500
-DTEND;TZID=Asia/Yekaterinburg:20261217T180500
+DTSTART;TZID=Asia/Yekaterinburg:20261217T151000
+DTEND;TZID=Asia/Yekaterinburg:20261217T163000
 SUMMARY:Основы информационных технологий (л
  аб.)
 LOCATION:6-414
-DESCRIPTION:ТОП-105Б\n6 пара
+DESCRIPTION:ТОП-105Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:40b9987316631ddb@uust-schedule
+UID:b00404023dae5cad@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261224T164500
-DTEND;TZID=Asia/Yekaterinburg:20261224T180500
+DTSTART;TZID=Asia/Yekaterinburg:20261224T151000
+DTEND;TZID=Asia/Yekaterinburg:20261224T163000
 SUMMARY:Основы информационных технологий (л
  аб.)
 LOCATION:6-414
-DESCRIPTION:ТОП-105Б\n6 пара
+DESCRIPTION:ТОП-105Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:84b6289caf772d4e@uust-schedule
@@ -1459,6 +1419,46 @@ DTEND;TZID=Asia/Yekaterinburg:20261126T180500
 SUMMARY:Основы информационных технологий (л
  аб.)
 LOCATION:6-414\, Корпус 6
+DESCRIPTION:ТОП-105Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9649c6fe778b60ff@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T164500
+DTEND;TZID=Asia/Yekaterinburg:20261203T180500
+SUMMARY:Основы информационных технологий (л
+ аб.)
+LOCATION:6-414
+DESCRIPTION:ТОП-105Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4411a77a068a8e34@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T164500
+DTEND;TZID=Asia/Yekaterinburg:20261210T180500
+SUMMARY:Основы информационных технологий (л
+ аб.)
+LOCATION:6-414
+DESCRIPTION:ТОП-105Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d69e28f6681b43@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T164500
+DTEND;TZID=Asia/Yekaterinburg:20261217T180500
+SUMMARY:Основы информационных технологий (л
+ аб.)
+LOCATION:6-414
+DESCRIPTION:ТОП-105Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:40b9987316631ddb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261224T164500
+DTEND;TZID=Asia/Yekaterinburg:20261224T180500
+SUMMARY:Основы информационных технологий (л
+ аб.)
+LOCATION:6-414
 DESCRIPTION:ТОП-105Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT

@@ -508,6 +508,306 @@ LOCATION:6-204\, Корпус 6
 DESCRIPTION:ТОП-204Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:adca392e9f88f379@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T151000
+DTEND;TZID=Asia/Yekaterinburg:20270302T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1046ae3d47c7cb6f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270309T151000
+DTEND;TZID=Asia/Yekaterinburg:20270309T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:852205bd0bbbd084@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T151000
+DTEND;TZID=Asia/Yekaterinburg:20270316T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9fbfe60cca8d9717@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T151000
+DTEND;TZID=Asia/Yekaterinburg:20270323T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b5e253bb3c696537@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T151000
+DTEND;TZID=Asia/Yekaterinburg:20270330T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2f3e6c7163571389@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T151000
+DTEND;TZID=Asia/Yekaterinburg:20270406T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:339b0cbb3bc99115@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T151000
+DTEND;TZID=Asia/Yekaterinburg:20270413T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7ee731e3a2d39b09@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T151000
+DTEND;TZID=Asia/Yekaterinburg:20270420T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:53d707a38e98e856@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270427T151000
+DTEND;TZID=Asia/Yekaterinburg:20270427T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:14b0f7534ceec67e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270504T151000
+DTEND;TZID=Asia/Yekaterinburg:20270504T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:16fb624a7c8e95bd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270511T151000
+DTEND;TZID=Asia/Yekaterinburg:20270511T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:792fa4d6f7af6830@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270518T151000
+DTEND;TZID=Asia/Yekaterinburg:20270518T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:90c3c3f148325294@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270525T151000
+DTEND;TZID=Asia/Yekaterinburg:20270525T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:47a79e631cf35eb1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270601T151000
+DTEND;TZID=Asia/Yekaterinburg:20270601T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ec892d5e039db4e6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270608T151000
+DTEND;TZID=Asia/Yekaterinburg:20270608T163000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb728b4f4893eb7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T164500
+DTEND;TZID=Asia/Yekaterinburg:20270302T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:95a2e087037ff617@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270309T164500
+DTEND;TZID=Asia/Yekaterinburg:20270309T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:95ec6c68d6f2a583@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T164500
+DTEND;TZID=Asia/Yekaterinburg:20270316T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8d500e317e9c5431@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T164500
+DTEND;TZID=Asia/Yekaterinburg:20270323T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:32276f488d6a3963@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T164500
+DTEND;TZID=Asia/Yekaterinburg:20270330T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1b0be9f7a5a81793@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T164500
+DTEND;TZID=Asia/Yekaterinburg:20270406T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dc7e33523a86d23a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T164500
+DTEND;TZID=Asia/Yekaterinburg:20270413T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:60bea9652f014c36@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T164500
+DTEND;TZID=Asia/Yekaterinburg:20270420T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c89ba08d98e48dfd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270427T164500
+DTEND;TZID=Asia/Yekaterinburg:20270427T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fedc4ff00831febc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270504T164500
+DTEND;TZID=Asia/Yekaterinburg:20270504T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9ca8844ab495af7b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270511T164500
+DTEND;TZID=Asia/Yekaterinburg:20270511T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:17b1aa50bbd6624d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270518T164500
+DTEND;TZID=Asia/Yekaterinburg:20270518T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cd26e53598a070c9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270525T164500
+DTEND;TZID=Asia/Yekaterinburg:20270525T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:13172d71fb19a0b0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270601T164500
+DTEND;TZID=Asia/Yekaterinburg:20270601T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9bc5a06c2320c318@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270608T164500
+DTEND;TZID=Asia/Yekaterinburg:20270608T180500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ЭАС-104С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:05e62333900716bd@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261021T080000
@@ -768,6 +1068,166 @@ LOCATION:6-314\, Корпус 6
 DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:39e8f888e599cc96@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T113500
+DTEND;TZID=Asia/Yekaterinburg:20270224T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:decd3d7cf51ef379@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T113500
+DTEND;TZID=Asia/Yekaterinburg:20270303T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:44aa16205b5b30bb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T113500
+DTEND;TZID=Asia/Yekaterinburg:20270310T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7e47885fdd00ab25@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T113500
+DTEND;TZID=Asia/Yekaterinburg:20270317T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:67d38a11ccc2c722@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T113500
+DTEND;TZID=Asia/Yekaterinburg:20270324T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:162ac22ca1dfc2a6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T113500
+DTEND;TZID=Asia/Yekaterinburg:20270331T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:64a8a3eff2c31548@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T113500
+DTEND;TZID=Asia/Yekaterinburg:20270407T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f3bc62a95ec93a00@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270414T113500
+DTEND;TZID=Asia/Yekaterinburg:20270414T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9e2f457a39156aaf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270421T113500
+DTEND;TZID=Asia/Yekaterinburg:20270421T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:69d00eee68ceb80d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270428T113500
+DTEND;TZID=Asia/Yekaterinburg:20270428T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c7dd7db3b786737f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270505T113500
+DTEND;TZID=Asia/Yekaterinburg:20270505T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fddb39e2482e24f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270512T113500
+DTEND;TZID=Asia/Yekaterinburg:20270512T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca85f7f19d05652@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270519T113500
+DTEND;TZID=Asia/Yekaterinburg:20270519T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7dfe0ba64b622376@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270526T113500
+DTEND;TZID=Asia/Yekaterinburg:20270526T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ea6f7bcc8e630461@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270602T113500
+DTEND;TZID=Asia/Yekaterinburg:20270602T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5263342147a9c4e7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270609T113500
+DTEND;TZID=Asia/Yekaterinburg:20270609T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:e045d00b9b6a6166@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260923T131000
@@ -882,6 +1342,166 @@ UID:4c76e15480d8b369@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270120T131000
 DTEND;TZID=Asia/Yekaterinburg:20270120T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:03b8114f427da368@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T131000
+DTEND;TZID=Asia/Yekaterinburg:20270224T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b88b569b181e0be9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T131000
+DTEND;TZID=Asia/Yekaterinburg:20270303T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:06cd4193c5637ae8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T131000
+DTEND;TZID=Asia/Yekaterinburg:20270310T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:87c298c5a1b59f04@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T131000
+DTEND;TZID=Asia/Yekaterinburg:20270317T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bda2c016210f6c5e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T131000
+DTEND;TZID=Asia/Yekaterinburg:20270324T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:08f6b9f055f9cbd1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T131000
+DTEND;TZID=Asia/Yekaterinburg:20270331T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ecb8a234c49ed241@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T131000
+DTEND;TZID=Asia/Yekaterinburg:20270407T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a11d0b6bc4d2b866@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270414T131000
+DTEND;TZID=Asia/Yekaterinburg:20270414T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:adb6aab9bccfdd89@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270421T131000
+DTEND;TZID=Asia/Yekaterinburg:20270421T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:578b8c8021ecb11e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270428T131000
+DTEND;TZID=Asia/Yekaterinburg:20270428T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aca29f0e738ce88d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270505T131000
+DTEND;TZID=Asia/Yekaterinburg:20270505T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dc832a9f6e27f95e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270512T131000
+DTEND;TZID=Asia/Yekaterinburg:20270512T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:24dfd87471fc7a52@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270519T131000
+DTEND;TZID=Asia/Yekaterinburg:20270519T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:346957322e24e904@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270526T131000
+DTEND;TZID=Asia/Yekaterinburg:20270526T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b386f86be96c08ad@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270602T131000
+DTEND;TZID=Asia/Yekaterinburg:20270602T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a28345c89ee529b5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270609T131000
+DTEND;TZID=Asia/Yekaterinburg:20270609T143000
 SUMMARY:Языки и методы программирования (лаб
  .)
 LOCATION:6-314\, Корпус 6
