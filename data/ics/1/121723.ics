@@ -715,16 +715,6 @@ LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-104Мз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:7576d4bf17e787a4@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261222T164500
-DTEND;TZID=Asia/Yekaterinburg:20261222T180500
-SUMMARY:Теоретические основы информационны
- х процессов (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:ПРО-ИТ-104М\n6 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:d6f726aa4d22c7e6@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260915T182000
@@ -841,6 +831,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261124T211500
 SUMMARY:Научный семинар (лекция)
 LOCATION:Асинхронно
 DESCRIPTION:ФС-ИИ-201М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f18dc4eb35cd5605@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T195500
+DTEND;TZID=Asia/Yekaterinburg:20261222T211500
+SUMMARY:Теоретические основы информационны
+ х процессов (лаб.)
+LOCATION:6-414\, Корпус 6
+DESCRIPTION:ПРО-ИТ-104М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:27eaeff90db0a4a2@uust-schedule

@@ -389,6 +389,46 @@ LOCATION:607\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:И-ИКП-402Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:e15f3a8196212b3c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261026T164500
+DTEND;TZID=Asia/Yekaterinburg:20261026T180500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0df2574f321a32b2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261102T164500
+DTEND;TZID=Asia/Yekaterinburg:20261102T180500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8798904f064dd2b2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261109T164500
+DTEND;TZID=Asia/Yekaterinburg:20261109T180500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1fa79db388fab50c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261116T164500
+DTEND;TZID=Asia/Yekaterinburg:20261116T180500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f92ee734f445c97d@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260907T164500
@@ -487,6 +527,96 @@ SUMMARY:Научно-исследовательская работа (по
 LOCATION:613\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-МБ-104М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c989287749c596e3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T182000
+DTEND;TZID=Asia/Yekaterinburg:20260914T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (лекция)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fb107bb706143667@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260921T182000
+DTEND;TZID=Asia/Yekaterinburg:20260921T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (лекция)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9fcfc929f97f7521@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260928T182000
+DTEND;TZID=Asia/Yekaterinburg:20260928T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (лекция)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a5317e3cf80fa78e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T182000
+DTEND;TZID=Asia/Yekaterinburg:20261005T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (лекция)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:49416723720a0d12@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261019T182000
+DTEND;TZID=Asia/Yekaterinburg:20261019T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (лекция)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4060ed34f64f9031@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261026T182000
+DTEND;TZID=Asia/Yekaterinburg:20261026T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (лекция)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:924cd3e6b8a23fbe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261102T182000
+DTEND;TZID=Asia/Yekaterinburg:20261102T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (лекция)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:df46f1e8ff9947e1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261109T182000
+DTEND;TZID=Asia/Yekaterinburg:20261109T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (лекция)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc8d96a5b3cb50b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261116T182000
+DTEND;TZID=Asia/Yekaterinburg:20261116T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (лекция)
+LOCATION:404\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:57f0a939e5fa6983@uust-schedule
@@ -2157,6 +2287,16 @@ LOCATION:Дистанционно
 DESCRIPTION:МО-МБ-203М\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:ea4d2c7e4ad0aabc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T195500
+DTEND;TZID=Asia/Yekaterinburg:20261223T211500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (зачёт)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n8 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f9f94077b51442b8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261125T195500
@@ -2175,6 +2315,86 @@ LOCATION:Дистанционно
 DESCRIPTION:МО-МБ-203М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:672a9bf697667e98@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T182000
+DTEND;TZID=Asia/Yekaterinburg:20261015T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9e8c9264418c97d8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261022T182000
+DTEND;TZID=Asia/Yekaterinburg:20261022T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8032c2b1680456d2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261029T182000
+DTEND;TZID=Asia/Yekaterinburg:20261029T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e3cc784286a003f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261105T182000
+DTEND;TZID=Asia/Yekaterinburg:20261105T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:70ed6c151b722638@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261112T182000
+DTEND;TZID=Asia/Yekaterinburg:20261112T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3252e4fc1be8a8e2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261119T182000
+DTEND;TZID=Asia/Yekaterinburg:20261119T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9cc3e9eba67219a0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261126T182000
+DTEND;TZID=Asia/Yekaterinburg:20261126T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7c39054047ecab1f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T182000
+DTEND;TZID=Asia/Yekaterinburg:20261203T194000
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:b8df02d0d8c18864@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261224T182000
@@ -2182,6 +2402,66 @@ DTEND;TZID=Asia/Yekaterinburg:20261224T194000
 SUMMARY:Глобальные финансы (практика)
 LOCATION:Дистанционно
 DESCRIPTION:МО-МБ-203М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:558a3b9f5c307057@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T195500
+DTEND;TZID=Asia/Yekaterinburg:20261015T211500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2c0af8e1a710eddb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261022T195500
+DTEND;TZID=Asia/Yekaterinburg:20261022T211500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:901e63c57b2b3035@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261029T195500
+DTEND;TZID=Asia/Yekaterinburg:20261029T211500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:320d37da2ef412b5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261105T195500
+DTEND;TZID=Asia/Yekaterinburg:20261105T211500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4ee29a8095f13609@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261112T195500
+DTEND;TZID=Asia/Yekaterinburg:20261112T211500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fbc49736895ffb1c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261119T195500
+DTEND;TZID=Asia/Yekaterinburg:20261119T211500
+SUMMARY:Внешнеэкономическая деятельность с
+ овременного государства (практика)
+LOCATION:417\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВПан-403Б\n8 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:78969e615e01b6b3@uust-schedule

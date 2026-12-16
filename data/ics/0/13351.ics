@@ -320,16 +320,6 @@ DESCRIPTION:Воробьева Гульнара Равилевна\n6 па
  ра
 END:VEVENT
 BEGIN:VEVENT
-UID:5f6380460b305187@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261222T164500
-DTEND;TZID=Asia/Yekaterinburg:20261222T180500
-SUMMARY:Теоретические основы информационны
- х процессов (лаб.)
-LOCATION:6-414\, Корпус 6
-DESCRIPTION:Сметанина Ольга Николаевна\n6 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:1ee3faa70d5106a4@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260915T164500
@@ -490,6 +480,16 @@ SUMMARY:Веб-дизайн (лаб.)
 LOCATION:Уточняется
 DESCRIPTION:Воробьева Гульнара Равилевна\n8 па
  ра
+END:VEVENT
+BEGIN:VEVENT
+UID:0a320eba6023159b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T195500
+DTEND;TZID=Asia/Yekaterinburg:20261222T211500
+SUMMARY:Теоретические основы информационны
+ х процессов (лаб.)
+LOCATION:6-414\, Корпус 6
+DESCRIPTION:Сметанина Ольга Николаевна\n8 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3eaf7420cb59a7f6@uust-schedule

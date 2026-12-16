@@ -406,6 +406,28 @@ LOCATION:6-403в\, Корпус 6
 DESCRIPTION:ИКТ-401Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:c07eecc2df515c6f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T151000
+DTEND;TZID=Asia/Yekaterinburg:20270111T163000
+SUMMARY:Системы цифрового телерадиовещания 
+ и спутникового позиционирования (практи
+ ка)
+LOCATION:6-406\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n5 пара\n2 подгруппа
+END:VEVENT
+BEGIN:VEVENT
+UID:0470e17c05fa7c8f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T164500
+DTEND;TZID=Asia/Yekaterinburg:20270111T180500
+SUMMARY:Системы цифрового телерадиовещания 
+ и спутникового позиционирования (практи
+ ка)
+LOCATION:6-406\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n6 пара\n2 подгруппа
+END:VEVENT
+BEGIN:VEVENT
 UID:3e81cab416f45645@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261117T080000
@@ -839,6 +861,17 @@ LOCATION:6-403а\, Корпус 6
 DESCRIPTION:ПРО-210Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:ac88469e431e4115@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T151000
+DTEND;TZID=Asia/Yekaterinburg:20270113T163000
+SUMMARY:Системы цифрового телерадиовещания 
+ и спутникового позиционирования (практи
+ ка)
+LOCATION:6-406\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n5 пара\n2 подгруппа
+END:VEVENT
+BEGIN:VEVENT
 UID:54c64e43dc479d80@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261007T151000
@@ -849,6 +882,17 @@ LOCATION:6-517\, Корпус 6
 DESCRIPTION:ИКТ-402Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:4309743bb9e4976f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T164500
+DTEND;TZID=Asia/Yekaterinburg:20270113T180500
+SUMMARY:Системы цифрового телерадиовещания 
+ и спутникового позиционирования (практи
+ ка)
+LOCATION:6-406\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n6 пара\n2 подгруппа
+END:VEVENT
+BEGIN:VEVENT
 UID:d03c9ae127f2fb1c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261007T164500
@@ -857,6 +901,17 @@ SUMMARY:Технологии обработки мультимедийны
  х данных (лекция)
 LOCATION:6-517\, Корпус 6
 DESCRIPTION:ИКТ-402Бз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3af69bfebb95dbd8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T182000
+DTEND;TZID=Asia/Yekaterinburg:20270113T194000
+SUMMARY:Системы цифрового телерадиовещания 
+ и спутникового позиционирования (консул
+ ьтация экзамена)
+LOCATION:6-406\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n7 пара\n2 подгруппа
 END:VEVENT
 BEGIN:VEVENT
 UID:ffff5210a8ee0a99@uust-schedule
@@ -1213,6 +1268,17 @@ SUMMARY:Электромагнитная совместимость и ча
  стотное планирование (практика)
 LOCATION:6-513\, Корпус 6
 DESCRIPTION:ИКТ-534С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1ebcda64b6c52185@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270115T093500
+DTEND;TZID=Asia/Yekaterinburg:20270115T105500
+SUMMARY:Системы цифрового телерадиовещания 
+ и спутникового позиционирования (экзаме
+ н)
+LOCATION:6-406\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n2 пара\n2 подгруппа
 END:VEVENT
 BEGIN:VEVENT
 UID:67bc3ed41336aa6d@uust-schedule

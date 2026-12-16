@@ -169,6 +169,18 @@ LOCATION:6-512\, Корпус 6
 DESCRIPTION:ИКТС-401С\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:96398f0dbfd31f4b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T151000
+DTEND;TZID=Asia/Yekaterinburg:20270118T163000
+SUMMARY:Защита информации в информационно-т
+ елекоммуникационных системах и сетях с 
+ использованием программных и аппаратно-
+ программных средств защиты (лаб.)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:fdb911aba5fa9d08@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260921T151000
@@ -224,6 +236,18 @@ SUMMARY:Системы многоканальной связи специа
  льного назначения (лаб.)
 LOCATION:6-403б\, Корпус 6
 DESCRIPTION:ИКТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0d2df83b574b401c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T164500
+DTEND;TZID=Asia/Yekaterinburg:20270118T180500
+SUMMARY:Защита информации в информационно-т
+ елекоммуникационных системах и сетях с 
+ использованием программных и аппаратно-
+ программных средств защиты (лаб.)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:5320bca68d7282f3@uust-schedule
@@ -435,6 +459,18 @@ LOCATION:6-403б\, Корпус 6
 DESCRIPTION:ИКТС-401С\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:4ef4d0a113a549cd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T151000
+DTEND;TZID=Asia/Yekaterinburg:20270119T163000
+SUMMARY:Защита информации в информационно-т
+ елекоммуникационных системах и сетях с 
+ использованием программных и аппаратно-
+ программных средств защиты (практика)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:08dc3df2c8b93f29@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260929T151000
@@ -547,6 +583,18 @@ SUMMARY:Системы многоканальной связи специа
  льного назначения (лекция)
 LOCATION:6-512\, Корпус 6
 DESCRIPTION:ИКТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1459afaef6d14f48@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T164500
+DTEND;TZID=Asia/Yekaterinburg:20270119T180500
+SUMMARY:Защита информации в информационно-т
+ елекоммуникационных системах и сетях с 
+ использованием программных и аппаратно-
+ программных средств защиты (практика)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:62c69784572a7f97@uust-schedule
@@ -736,6 +784,16 @@ LOCATION:6-403б\, Корпус 6
 DESCRIPTION:ИКТ-203М\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:59454074d2db0d03@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T080000
+DTEND;TZID=Asia/Yekaterinburg:20270113T092000
+SUMMARY:Многоканальные телекоммуникационны
+ е системы (лаб.)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:1be85c2265d1b256@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261021T080000
@@ -817,6 +875,16 @@ LOCATION:6-403б\, Корпус 6
 DESCRIPTION:ПИ-208Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:148d6289e9c047fe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T093500
+DTEND;TZID=Asia/Yekaterinburg:20270113T105500
+SUMMARY:Многоканальные телекоммуникационны
+ е системы (лаб.)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:d9dec9047f2c62d1@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261021T093500
@@ -896,6 +964,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261223T105500
 SUMMARY:Сети и телекоммуникации (лаб.)
 LOCATION:6-403б\, Корпус 6
 DESCRIPTION:ПИ-208Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:58b6f2b1bcfc4d68@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T113500
+DTEND;TZID=Asia/Yekaterinburg:20270113T125500
+SUMMARY:Многоканальные телекоммуникационны
+ е системы (практика)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:e4f6d9525f5567de@uust-schedule
@@ -1154,6 +1232,18 @@ LOCATION:6-512\, Корпус 6
 DESCRIPTION:ИКТС-401С\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:19095af720e2d3c6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T093500
+DTEND;TZID=Asia/Yekaterinburg:20270121T105500
+SUMMARY:Защита информации в информационно-т
+ елекоммуникационных системах и сетях с 
+ использованием программных и аппаратно-
+ программных средств защиты (зачёт)
+LOCATION:6-406\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a9e0900c24147603@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260910T093500
@@ -1302,6 +1392,18 @@ LOCATION:6-513\, Корпус 6
 DESCRIPTION:ИКТ-533Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d6c25c4780caa41a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270114T151000
+DTEND;TZID=Asia/Yekaterinburg:20270114T163000
+SUMMARY:Защита информации в информационно-т
+ елекоммуникационных системах и сетях с 
+ использованием программных и аппаратно-
+ программных средств защиты (лекция)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a6c68d5acac59c01@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261015T151000
@@ -1310,6 +1412,18 @@ SUMMARY:Оптические системы передачи (практи
  ка)
 LOCATION:6-513\, Корпус 6
 DESCRIPTION:ИКТ-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:17f756cccfe73c14@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270114T164500
+DTEND;TZID=Asia/Yekaterinburg:20270114T180500
+SUMMARY:Защита информации в информационно-т
+ елекоммуникационных системах и сетях с 
+ использованием программных и аппаратно-
+ программных средств защиты (практика)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:18e3f3b9eea5758d@uust-schedule
@@ -1467,6 +1581,18 @@ LOCATION:6-407\, Корпус 6
 DESCRIPTION:ИКТ-401Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:aa56b8515520e57a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270115T113500
+DTEND;TZID=Asia/Yekaterinburg:20270115T125500
+SUMMARY:Защита информации в информационно-т
+ елекоммуникационных системах и сетях с 
+ использованием программных и аппаратно-
+ программных средств защиты (лаб.)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:add60ef0b5d86a44@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261023T113500
@@ -1501,6 +1627,18 @@ DTEND;TZID=Asia/Yekaterinburg:20261204T125500
 SUMMARY:Сети и телекоммуникации (лаб.)
 LOCATION:6-403а\, Корпус 6
 DESCRIPTION:ПИ-209Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d15ed84d020449f0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270115T131000
+DTEND;TZID=Asia/Yekaterinburg:20270115T143000
+SUMMARY:Защита информации в информационно-т
+ елекоммуникационных системах и сетях с 
+ использованием программных и аппаратно-
+ программных средств защиты (лаб.)
+LOCATION:6-403в\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:27008e2f8a23e9da@uust-schedule
