@@ -2508,17 +2508,6 @@ DESCRIPTION:Верхотуров Михаил Александрович\n1
   пара
 END:VEVENT
 BEGIN:VEVENT
-UID:2d1b26333b328b50@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261218T080000
-DTEND;TZID=Asia/Yekaterinburg:20261218T092000
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:Верхотуров Михаил Александрович\n1
-  пара
-END:VEVENT
-BEGIN:VEVENT
 UID:318c0743c94cd1f4@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261225T080000
@@ -2578,17 +2567,6 @@ UID:10743e4fbe45108e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261211T093500
 DTEND;TZID=Asia/Yekaterinburg:20261211T105500
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:Верхотуров Михаил Александрович\n2
-  пара
-END:VEVENT
-BEGIN:VEVENT
-UID:f0f7f57bde6179c9@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261218T093500
-DTEND;TZID=Asia/Yekaterinburg:20261218T105500
 SUMMARY:Администрирование информационных с
  истем (лаб.)
 LOCATION:6-413\, Корпус 6
@@ -2903,6 +2881,17 @@ DESCRIPTION:Шахмаметова Гюзель Радиковна\n4 па
  ра
 END:VEVENT
 BEGIN:VEVENT
+UID:4ee10328f9ffe16d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T151000
+DTEND;TZID=Asia/Yekaterinburg:20261225T163000
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-414\, Корпус 6
+DESCRIPTION:Верхотуров Михаил Александрович\n5
+  пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f0e0453c073b70bc@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261120T151000
@@ -2954,6 +2943,17 @@ SUMMARY:Программирование мобильных приложе
 LOCATION:6-417а\, Корпус 6
 DESCRIPTION:Воробьева Гульнара Равилевна\n5 па
  ра
+END:VEVENT
+BEGIN:VEVENT
+UID:1f15a941facb6985@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T164500
+DTEND;TZID=Asia/Yekaterinburg:20261225T180500
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-414\, Корпус 6
+DESCRIPTION:Верхотуров Михаил Александрович\n6
+  пара
 END:VEVENT
 BEGIN:VEVENT
 UID:f768f6194ae630df@uust-schedule
