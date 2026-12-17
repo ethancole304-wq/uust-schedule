@@ -719,7 +719,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261026T182000
 DTEND;TZID=Asia/Yekaterinburg:20261026T194000
 SUMMARY:Базы данных (лекция)
 LOCATION:Асинхронно
-DESCRIPTION:ПИ-112Бзу\n7 пара\nРасписание может м
+DESCRIPTION:ПИ-114Бзу\n7 пара\nРасписание может м
  еняться
 END:VEVENT
 BEGIN:VEVENT
@@ -729,7 +729,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261019T182000
 DTEND;TZID=Asia/Yekaterinburg:20261019T194000
 SUMMARY:Базы данных (лекция)
 LOCATION:Асинхронно
-DESCRIPTION:ПИ-112Бзу\n7 пара\nРасписание может м
+DESCRIPTION:ПИ-114Бзу\n7 пара\nРасписание может м
  еняться
 END:VEVENT
 BEGIN:VEVENT

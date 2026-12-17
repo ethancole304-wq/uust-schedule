@@ -1436,6 +1436,17 @@ DESCRIPTION:Усманова Анжелика Рашитовна\n3 пар
  а
 END:VEVENT
 BEGIN:VEVENT
+UID:812ca5d6825b86dc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T131000
+DTEND;TZID=Asia/Yekaterinburg:20261225T143000
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Верхотуров Михаил Александрович\n4
+  пара
+END:VEVENT
+BEGIN:VEVENT
 UID:5927974e3ecd3f12@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261002T131000
@@ -1489,17 +1500,6 @@ SUMMARY:Обеспечение качества и тестирование
 LOCATION:Асинхронно
 DESCRIPTION:Усманова Анжелика Рашитовна\n4 пар
  а
-END:VEVENT
-BEGIN:VEVENT
-UID:41fbd5b44edb9aa8@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261218T151000
-DTEND;TZID=Asia/Yekaterinburg:20261218T163000
-SUMMARY:Администрирование информационных с
- истем (лекция)
-LOCATION:6-204\, Корпус 6
-DESCRIPTION:Верхотуров Михаил Александрович\n5
-  пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a66ab0e47a8f1e39@uust-schedule

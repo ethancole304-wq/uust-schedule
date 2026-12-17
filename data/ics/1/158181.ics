@@ -323,7 +323,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270118T151000
 DTEND;TZID=Asia/Yekaterinburg:20270118T163000
 SUMMARY:Начальный этап обучения РКИ (лекция)
 LOCATION:417\, Главный корпус (Заки Валиди 32)
-DESCRIPTION:ПО-РКИ-302Бз\n5 пара\nауд. 412
+DESCRIPTION:ПО-РКИ-302Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:98848728309e9aa5@uust-schedule
@@ -483,7 +483,7 @@ DTEND;TZID=Asia/Yekaterinburg:20270125T180500
 SUMMARY:Начальный этап обучения РКИ (экзамен
  )
 LOCATION:408\, Главный корпус (Заки Валиди 32)
-DESCRIPTION:ПО-РКИ-302Бз\n6 пара\nауд. 412
+DESCRIPTION:ПО-РКИ-302Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:607e984990f1f1fc@uust-schedule
@@ -1233,7 +1233,7 @@ DTEND;TZID=Asia/Yekaterinburg:20270120T163000
 SUMMARY:Начальный этап обучения РКИ (практик
  а)
 LOCATION:415\, Главный корпус (Заки Валиди 32)
-DESCRIPTION:ПО-РКИ-302Бз\n5 пара\nауд. 412
+DESCRIPTION:ПО-РКИ-302Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:4cc2c3cc85cf396e@uust-schedule
@@ -1393,7 +1393,7 @@ DTEND;TZID=Asia/Yekaterinburg:20270120T180500
 SUMMARY:Начальный этап обучения РКИ (практик
  а)
 LOCATION:415\, Главный корпус (Заки Валиди 32)
-DESCRIPTION:ПО-РКИ-302Бз\n6 пара\nауд. 412
+DESCRIPTION:ПО-РКИ-302Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:fb93c99e59f822ac@uust-schedule

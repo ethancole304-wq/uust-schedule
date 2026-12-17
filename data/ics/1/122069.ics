@@ -17,6 +17,16 @@ TZNAME:+05
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2ff4bca53e33c5cc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T080000
+DTEND;TZID=Asia/Yekaterinburg:20261228T092000
+SUMMARY:Системы обработки данных в организа
+ ционно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-302С\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:594fa1f055e3201c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261019T093500
@@ -115,6 +125,16 @@ SUMMARY:Администрирование информационных с
  истем (лекция)
 LOCATION:6-111\, Корпус 6
 DESCRIPTION:ПРО-АН-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0edfc7e557b3e69c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T093500
+DTEND;TZID=Asia/Yekaterinburg:20261228T105500
+SUMMARY:Системы обработки данных в организа
+ ционно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-302С\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c82e46224d1946e8@uust-schedule
@@ -784,6 +804,16 @@ LOCATION:6-416\, Корпус 6
 DESCRIPTION:ПРО-401Б\n1 пара\nНачало экзамена в 9:00
 END:VEVENT
 BEGIN:VEVENT
+UID:afb4611e669ba613@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T080000
+DTEND;TZID=Asia/Yekaterinburg:20261222T092000
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:МО-402Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:5e2b719b91a99b45@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270126T080000
@@ -903,6 +933,16 @@ SUMMARY:Администрирование информационных с
  истем (экзамен)
 LOCATION:6-416\, Корпус 6
 DESCRIPTION:ПРО-401Б\n2 пара\nНачало экзамена в 9:00
+END:VEVENT
+BEGIN:VEVENT
+UID:b4702d8002bbe32b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T093500
+DTEND;TZID=Asia/Yekaterinburg:20261222T105500
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:МО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:e8c89ce1c146d705@uust-schedule
@@ -3353,76 +3393,6 @@ LOCATION:1-108\, Корпус 1
 DESCRIPTION:ФИИТ-301Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:90e62165d0750e97@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261113T080000
-DTEND;TZID=Asia/Yekaterinburg:20261113T092000
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ПРО-402Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:699dda38c60d57d9@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261120T080000
-DTEND;TZID=Asia/Yekaterinburg:20261120T092000
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ПРО-402Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:b64cdf14bf3625f7@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261127T080000
-DTEND;TZID=Asia/Yekaterinburg:20261127T092000
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ПРО-402Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:72908dc50d94baaf@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261204T080000
-DTEND;TZID=Asia/Yekaterinburg:20261204T092000
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ПРО-402Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:e792bdde1bee746d@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261211T080000
-DTEND;TZID=Asia/Yekaterinburg:20261211T092000
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ПРО-402Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:bda48a53aeb50634@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261218T080000
-DTEND;TZID=Asia/Yekaterinburg:20261218T092000
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ПРО-402Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:73cda731dbe1a4da@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261225T080000
-DTEND;TZID=Asia/Yekaterinburg:20261225T092000
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ПРО-402Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:3064c045c1bb653f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260918T080000
@@ -3504,6 +3474,66 @@ DESCRIPTION:ПРО-АН-401Б\n1 пара\nНачало экзамена в
   9:00
 END:VEVENT
 BEGIN:VEVENT
+UID:90e62165d0750e97@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261113T080000
+DTEND;TZID=Asia/Yekaterinburg:20261113T092000
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:ПРО-402Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:699dda38c60d57d9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261120T080000
+DTEND;TZID=Asia/Yekaterinburg:20261120T092000
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:ПРО-402Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b64cdf14bf3625f7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261127T080000
+DTEND;TZID=Asia/Yekaterinburg:20261127T092000
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:ПРО-402Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:72908dc50d94baaf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261204T080000
+DTEND;TZID=Asia/Yekaterinburg:20261204T092000
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:ПРО-402Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e792bdde1bee746d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T080000
+DTEND;TZID=Asia/Yekaterinburg:20261211T092000
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:ПРО-402Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:73cda731dbe1a4da@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T080000
+DTEND;TZID=Asia/Yekaterinburg:20261225T092000
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:ПРО-402Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:cabc0189aedd741f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270115T080000
@@ -3513,6 +3543,17 @@ SUMMARY:Модели и методы исследования эффект
  тем (экзамен)
 LOCATION:304\, Корпус 9
 DESCRIPTION:СТС-512С\n1 пара\nНачало экзамена в 9:00
+END:VEVENT
+BEGIN:VEVENT
+UID:e52fff280d043349@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T093500
+DTEND;TZID=Asia/Yekaterinburg:20270122T105500
+SUMMARY:Администрирование информационных с
+ истем (экзамен)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n2 пара\nНачало экзамена в
+  9:00
 END:VEVENT
 BEGIN:VEVENT
 UID:8c79093f4288b3d8@uust-schedule
@@ -3565,16 +3606,6 @@ LOCATION:6-413\, Корпус 6
 DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:4aea3dd0785589c9@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261218T093500
-DTEND;TZID=Asia/Yekaterinburg:20261218T105500
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ПРО-402Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:087a473936d4e6db@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261225T093500
@@ -3583,17 +3614,6 @@ SUMMARY:Администрирование информационных с
  истем (лаб.)
 LOCATION:6-413\, Корпус 6
 DESCRIPTION:ПРО-402Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:e52fff280d043349@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270122T093500
-DTEND;TZID=Asia/Yekaterinburg:20270122T105500
-SUMMARY:Администрирование информационных с
- истем (экзамен)
-LOCATION:6-207\, Корпус 6
-DESCRIPTION:ПРО-АН-401Б\n2 пара\nНачало экзамена в
-  9:00
 END:VEVENT
 BEGIN:VEVENT
 UID:37009788cac8d248@uust-schedule
@@ -3778,16 +3798,6 @@ LOCATION:1-112\, Корпус 1
 DESCRIPTION:СТС-302С\n3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:3427300da67702aa@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261218T113500
-DTEND;TZID=Asia/Yekaterinburg:20261218T125500
-SUMMARY:Системы обработки данных в организа
- ционно-технических системах (лаб.)
-LOCATION:1-112\, Корпус 1
-DESCRIPTION:СТС-302С\n3 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:3ae877e175095775@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261030T131000
@@ -3816,6 +3826,27 @@ SUMMARY:Администрирование информационных с
  истем (лаб.)
 LOCATION:6-413\, Корпус 6
 DESCRIPTION:ПРО-402Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8761382de986cf24@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T131000
+DTEND;TZID=Asia/Yekaterinburg:20261225T143000
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ccf72eef5ece8c7e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T131000
+DTEND;TZID=Asia/Yekaterinburg:20270122T143000
+SUMMARY:Системы обработки данных в организа
+ ционно-технических системах (экзамен)
+LOCATION:304\, Корпус 9
+DESCRIPTION:СТС-302С\n4 пара\nНачало экзамена в 13:0
+ 0
 END:VEVENT
 BEGIN:VEVENT
 UID:834e764ca4ebeb21@uust-schedule
@@ -3876,27 +3907,6 @@ SUMMARY:Системы обработки данных в организа
  ционно-технических системах (лаб.)
 LOCATION:1-112\, Корпус 1
 DESCRIPTION:СТС-302С\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:91c079419e91eb9f@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261218T131000
-DTEND;TZID=Asia/Yekaterinburg:20261218T143000
-SUMMARY:Системы обработки данных в организа
- ционно-технических системах (лаб.)
-LOCATION:1-112\, Корпус 1
-DESCRIPTION:СТС-302С\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:ccf72eef5ece8c7e@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270122T131000
-DTEND;TZID=Asia/Yekaterinburg:20270122T143000
-SUMMARY:Системы обработки данных в организа
- ционно-технических системах (экзамен)
-LOCATION:304\, Корпус 9
-DESCRIPTION:СТС-302С\n4 пара\nНачало экзамена в 13:0
- 0
 END:VEVENT
 BEGIN:VEVENT
 UID:80b67ad367621715@uust-schedule
@@ -3999,14 +4009,14 @@ LOCATION:6-414\, Корпус 6
 DESCRIPTION:ПРО-403Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:7485b8708122d562@uust-schedule
+UID:eb8a6f391ee22ca4@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261218T151000
-DTEND;TZID=Asia/Yekaterinburg:20261218T163000
+DTSTART;TZID=Asia/Yekaterinburg:20261225T151000
+DTEND;TZID=Asia/Yekaterinburg:20261225T163000
 SUMMARY:Администрирование информационных с
- истем (лекция)
-LOCATION:6-204\, Корпус 6
-DESCRIPTION:ПРО-АН-401Б\n5 пара
+ истем (лаб.)
+LOCATION:6-414\, Корпус 6
+DESCRIPTION:ПРО-402Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:5c5563ccc861b03f@uust-schedule
@@ -4109,6 +4119,16 @@ LOCATION:6-414\, Корпус 6
 DESCRIPTION:ПРО-403Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:5cd56963e127efe0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T164500
+DTEND;TZID=Asia/Yekaterinburg:20261225T180500
+SUMMARY:Администрирование информационных с
+ истем (лаб.)
+LOCATION:6-414\, Корпус 6
+DESCRIPTION:ПРО-402Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f47a966301cd2f43@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261024T080000
@@ -4143,16 +4163,6 @@ UID:bdf30d50fcd1382d@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261205T080000
 DTEND;TZID=Asia/Yekaterinburg:20261205T092000
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:МО-402Б\n1 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:27823bc25a1646c5@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261219T080000
-DTEND;TZID=Asia/Yekaterinburg:20261219T092000
 SUMMARY:Администрирование информационных с
  истем (лаб.)
 LOCATION:6-413\, Корпус 6
@@ -4243,16 +4253,6 @@ UID:9b07b3adcca81e0f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261205T093500
 DTEND;TZID=Asia/Yekaterinburg:20261205T105500
-SUMMARY:Администрирование информационных с
- истем (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:МО-402Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:82a7898714b59806@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261219T093500
-DTEND;TZID=Asia/Yekaterinburg:20261219T105500
 SUMMARY:Администрирование информационных с
  истем (лаб.)
 LOCATION:6-413\, Корпус 6
