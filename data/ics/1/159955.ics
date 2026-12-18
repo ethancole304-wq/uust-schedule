@@ -17,6 +17,17 @@ TZNAME:+05
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:54e60f23500cfb07@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T093500
+DTEND;TZID=Asia/Yekaterinburg:20270111T105500
+SUMMARY:Россия в глобальной политике (консул
+ ьтация экзамена)
+LOCATION:521\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:9d6ae9c64bcb4ba3@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260907T131000
@@ -584,6 +595,17 @@ LOCATION:521\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:МО-ВПан-403Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:90787e23668e5550@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270112T151000
+DTEND;TZID=Asia/Yekaterinburg:20270112T163000
+SUMMARY:Россия в глобальной политике (экзаме
+ н)
+LOCATION:507\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:555b28a27beffa3b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270112T164500
@@ -658,6 +680,50 @@ DTEND;TZID=Asia/Yekaterinburg:20261222T180500
 SUMMARY:Международные интеграционные проце
  ссы (практика)
 LOCATION:507\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9f46b3fb235204b7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261020T164500
+DTEND;TZID=Asia/Yekaterinburg:20261020T180500
+SUMMARY:Международные интеграционные проце
+ ссы (практика)
+LOCATION:509\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0c3a9f8fcae530d7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261027T164500
+DTEND;TZID=Asia/Yekaterinburg:20261027T180500
+SUMMARY:Международные интеграционные проце
+ ссы (практика)
+LOCATION:509\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6f162dc50df3010a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261103T164500
+DTEND;TZID=Asia/Yekaterinburg:20261103T180500
+SUMMARY:Международные интеграционные проце
+ ссы (практика)
+LOCATION:509\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a322e08a56652155@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261110T164500
+DTEND;TZID=Asia/Yekaterinburg:20261110T180500
+SUMMARY:Международные интеграционные проце
+ ссы (практика)
+LOCATION:509\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-ВПан-403Б\n6 пара
 END:VEVENT
@@ -737,10 +803,43 @@ LOCATION:509\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:МО-ВПан-403Б\n7 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:fa1e25a095b6bc76@uust-schedule
+UID:d9aac53281417cfe@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261222T182000
 DTEND;TZID=Asia/Yekaterinburg:20261222T194000
+SUMMARY:Международные интеграционные проце
+ ссы (зачёт)
+LOCATION:509\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d45480eb9bc02200@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261020T182000
+DTEND;TZID=Asia/Yekaterinburg:20261020T194000
+SUMMARY:Международные интеграционные проце
+ ссы (практика)
+LOCATION:509\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6fb4bb05751fef81@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261027T182000
+DTEND;TZID=Asia/Yekaterinburg:20261027T194000
+SUMMARY:Международные интеграционные проце
+ ссы (практика)
+LOCATION:509\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e3e1d46122dec310@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261110T182000
+DTEND;TZID=Asia/Yekaterinburg:20261110T194000
 SUMMARY:Международные интеграционные проце
  ссы (практика)
 LOCATION:509\, Гуманитарный корпус (Карла Маркс
@@ -1859,5 +1958,93 @@ DTEND;TZID=Asia/Yekaterinburg:20261031T163000
 SUMMARY:История России (практика)
 LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
 DESCRIPTION:ПРО-АН-104Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1c2c2fa41ad56eb4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261107T151000
+DTEND;TZID=Asia/Yekaterinburg:20261107T163000
+SUMMARY:Международные интеграционные проце
+ ссы (лекция)
+LOCATION:508\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cd03dc397bcc157e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261114T151000
+DTEND;TZID=Asia/Yekaterinburg:20261114T163000
+SUMMARY:Международные интеграционные проце
+ ссы (лекция)
+LOCATION:508\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:31f211a5a0a0aaf0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261121T151000
+DTEND;TZID=Asia/Yekaterinburg:20261121T163000
+SUMMARY:Международные интеграционные проце
+ ссы (лекция)
+LOCATION:508\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c562f02ebc9769db@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261031T164500
+DTEND;TZID=Asia/Yekaterinburg:20261031T180500
+SUMMARY:Международные интеграционные проце
+ ссы (лекция)
+LOCATION:508\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:729f78a4c15783f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261107T164500
+DTEND;TZID=Asia/Yekaterinburg:20261107T180500
+SUMMARY:Международные интеграционные проце
+ ссы (лекция)
+LOCATION:508\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:eadb9efaf243c18a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261114T164500
+DTEND;TZID=Asia/Yekaterinburg:20261114T180500
+SUMMARY:Международные интеграционные проце
+ ссы (лекция)
+LOCATION:508\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4ebc14203e1cab66@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261121T164500
+DTEND;TZID=Asia/Yekaterinburg:20261121T180500
+SUMMARY:Международные интеграционные проце
+ ссы (лекция)
+LOCATION:508\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e942ded4f0a27abe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261031T182000
+DTEND;TZID=Asia/Yekaterinburg:20261031T194000
+SUMMARY:Международные интеграционные проце
+ ссы (лекция)
+LOCATION:508\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВПан-403Б\n7 пара
 END:VEVENT
 END:VCALENDAR

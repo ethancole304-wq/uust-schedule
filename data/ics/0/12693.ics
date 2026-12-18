@@ -326,6 +326,16 @@ LOCATION:7-201\, Корпус 7
 DESCRIPTION:Валеева Аида Фаритовна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:39edb5cd752aa50d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T113500
+DTEND;TZID=Asia/Yekaterinburg:20261221T125500
+SUMMARY:Проектная деятельность (лаб.)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Шахмаметова Гюзель Радиковна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
 UID:c3297b52f1095b21@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270125T131000
@@ -356,6 +366,16 @@ SUMMARY:Модели хранения данных (лекция)
 LOCATION:7-404\, Корпус 7
 DESCRIPTION:Макеев Григорий Анатольевич\n4 пар
  а
+END:VEVENT
+BEGIN:VEVENT
+UID:9aecf2a38d1c0feb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T131000
+DTEND;TZID=Asia/Yekaterinburg:20261221T143000
+SUMMARY:Проектная деятельность (лаб.)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Шахмаметова Гюзель Радиковна\n4 па
+ ра
 END:VEVENT
 BEGIN:VEVENT
 UID:8d13f0714441eca5@uust-schedule
