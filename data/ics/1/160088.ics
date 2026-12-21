@@ -17,6 +17,16 @@ TZNAME:+05
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:48307fe3bf9222e7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T080000
+DTEND;TZID=Asia/Yekaterinburg:20270118T092000
+SUMMARY:Основы международной безопасности (
+ экзамен)
+LOCATION:403\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-303Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:8c0d55b14c500fee@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261221T113500
@@ -25,6 +35,16 @@ SUMMARY:Международные организации (зачёт)
 LOCATION:515\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-ВП-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0722cb60a42e3a6d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T113500
+DTEND;TZID=Asia/Yekaterinburg:20270118T125500
+SUMMARY:Основы международной безопасности (
+ экзамен)
+LOCATION:413\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-304Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:252f3111a1e0cb40@uust-schedule
@@ -2898,6 +2918,16 @@ SUMMARY:Кросс-культурная коммуникация (прак
 LOCATION:608\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-ВП-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1f990bade32f8227@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T093500
+DTEND;TZID=Asia/Yekaterinburg:20270122T105500
+SUMMARY:Основы международной безопасности (
+ консультация экзамена)
+LOCATION:403\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-304Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:e269d64468ee523f@uust-schedule

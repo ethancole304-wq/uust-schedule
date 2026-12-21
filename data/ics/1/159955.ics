@@ -28,6 +28,16 @@ LOCATION:521\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:МО-ВПан-403Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:378bd0be914a7891@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T113500
+DTEND;TZID=Asia/Yekaterinburg:20270111T125500
+SUMMARY:Современные международные отношени
+ я (консультация экзамена)
+LOCATION:413\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-304Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:9d6ae9c64bcb4ba3@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260907T131000
@@ -265,6 +275,16 @@ LOCATION:516\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:МО-ВП-207Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:0bfb2602a9e091c4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270112T093500
+DTEND;TZID=Asia/Yekaterinburg:20270112T105500
+SUMMARY:Современные международные отношени
+ я (экзамен)
+LOCATION:413\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-303Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:d286813fb7ae98f8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260901T113500
@@ -307,6 +327,16 @@ SUMMARY:Европейская интеграция во второй по
 LOCATION:521\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:И-ИКП-402Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:658f75a28b11097d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270112T113500
+DTEND;TZID=Asia/Yekaterinburg:20270112T125500
+SUMMARY:Современные международные отношени
+ я (экзамен)
+LOCATION:413\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-304Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:bb903733d4174c8e@uust-schedule

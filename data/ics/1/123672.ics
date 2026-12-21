@@ -498,6 +498,16 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:ПРО-307Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:6d156ebac554ec9d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T131000
+DTEND;TZID=Asia/Yekaterinburg:20261222T143000
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-104а\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:8a550b46b88c6979@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261103T151000
@@ -1038,16 +1048,6 @@ LOCATION:6-314\, Корпус 6
 DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:978e08ba928feeb9@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
-DTEND;TZID=Asia/Yekaterinburg:20261223T125500
-SUMMARY:Языки и методы программирования (лаб
- .)
-LOCATION:6-314\, Корпус 6
-DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:79b878fd99a76220@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270113T113500
@@ -1062,6 +1062,16 @@ UID:417287d1c4cfe944@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270120T113500
 DTEND;TZID=Asia/Yekaterinburg:20270120T125500
+SUMMARY:Языки и методы программирования (лаб
+ .)
+LOCATION:6-314\, Корпус 6
+DESCRIPTION:ИВТ-ИСУ-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:978e08ba928feeb9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
+DTEND;TZID=Asia/Yekaterinburg:20261223T125500
 SUMMARY:Языки и методы программирования (лаб
  .)
 LOCATION:6-314\, Корпус 6
@@ -1312,16 +1322,6 @@ UID:311c8a199bdd37fd@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261209T131000
 DTEND;TZID=Asia/Yekaterinburg:20261209T143000
-SUMMARY:Языки и методы программирования (лаб
- .)
-LOCATION:6-314\, Корпус 6
-DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:a0c6a2a1e8854475@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261223T131000
-DTEND;TZID=Asia/Yekaterinburg:20261223T143000
 SUMMARY:Языки и методы программирования (лаб
  .)
 LOCATION:6-314\, Корпус 6
