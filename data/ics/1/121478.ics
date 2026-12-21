@@ -801,26 +801,6 @@ LOCATION:6-419\, Корпус 6
 DESCRIPTION:ПРО-210Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:14ca21b574e2f13f@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261215T113500
-DTEND;TZID=Asia/Yekaterinburg:20261215T125500
-SUMMARY:Объектно-ориентированное программи
- рование (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ТОП-203Б\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:7a73c399e2c6de32@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261222T113500
-DTEND;TZID=Asia/Yekaterinburg:20261222T125500
-SUMMARY:Объектно-ориентированное программи
- рование (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ТОП-203Б\n3 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:f2ccbe32538903c9@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261027T113500
@@ -891,6 +871,26 @@ LOCATION:6-204\, Корпус 6
 DESCRIPTION:ТОП-204Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:14ca21b574e2f13f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261215T113500
+DTEND;TZID=Asia/Yekaterinburg:20261215T125500
+SUMMARY:Объектно-ориентированное программи
+ рование (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:ТОП-203Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:36e92151282bb5d0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261229T113500
+DTEND;TZID=Asia/Yekaterinburg:20261229T125500
+SUMMARY:Объектно-ориентированное программи
+ рование (лаб.)
+LOCATION:6-413\, Корпус 6
+DESCRIPTION:ТОП-203Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:8fa6684c68624e3b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261215T131000
@@ -901,10 +901,10 @@ LOCATION:6-413\, Корпус 6
 DESCRIPTION:ТОП-203Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:cf6cad5619b30d83@uust-schedule
+UID:fc00ea23d112647b@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261222T131000
-DTEND;TZID=Asia/Yekaterinburg:20261222T143000
+DTSTART;TZID=Asia/Yekaterinburg:20261229T131000
+DTEND;TZID=Asia/Yekaterinburg:20261229T143000
 SUMMARY:Объектно-ориентированное программи
  рование (лаб.)
 LOCATION:6-413\, Корпус 6
@@ -1227,26 +1227,6 @@ LOCATION:6-413\, Корпус 6
 DESCRIPTION:ПРО-210Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:230709745f30d0ad@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
-DTEND;TZID=Asia/Yekaterinburg:20261223T125500
-SUMMARY:Объектно-ориентированное программи
- рование (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ТОП-203Б\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:495838059de01d1e@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261230T113500
-DTEND;TZID=Asia/Yekaterinburg:20261230T125500
-SUMMARY:Объектно-ориентированное программи
- рование (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ТОП-203Б\n3 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:1829ecf177121928@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261202T113500
@@ -1297,24 +1277,14 @@ LOCATION:6-414\, Корпус 6
 DESCRIPTION:ТОП-203Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:9668e30ba01019f1@uust-schedule
+UID:495838059de01d1e@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261223T131000
-DTEND;TZID=Asia/Yekaterinburg:20261223T143000
+DTSTART;TZID=Asia/Yekaterinburg:20261230T113500
+DTEND;TZID=Asia/Yekaterinburg:20261230T125500
 SUMMARY:Объектно-ориентированное программи
  рование (лаб.)
 LOCATION:6-413\, Корпус 6
-DESCRIPTION:ТОП-203Б\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:b1fdc55deaf35fec@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261230T131000
-DTEND;TZID=Asia/Yekaterinburg:20261230T143000
-SUMMARY:Объектно-ориентированное программи
- рование (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:ТОП-203Б\n4 пара
+DESCRIPTION:ТОП-203Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:384082dc9d4f1829@uust-schedule
@@ -1364,6 +1334,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261209T143000
 SUMMARY:Объектно-ориентированное программи
  рование (лаб.)
 LOCATION:6-414\, Корпус 6
+DESCRIPTION:ТОП-203Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fdc55deaf35fec@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261230T131000
+DTEND;TZID=Asia/Yekaterinburg:20261230T143000
+SUMMARY:Объектно-ориентированное программи
+ рование (лаб.)
+LOCATION:6-413\, Корпус 6
 DESCRIPTION:ТОП-203Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2063,6 +2043,26 @@ SUMMARY:Объектно-ориентированное программи
 LOCATION:6-202\, Корпус 6
 DESCRIPTION:ПРО-209Б\n2 пара\nНачало экзамена в 09:0
  0 ч
+END:VEVENT
+BEGIN:VEVENT
+UID:8a457881e1f8efce@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T113500
+DTEND;TZID=Asia/Yekaterinburg:20261225T125500
+SUMMARY:Объектно-ориентированное программи
+ рование (лаб.)
+LOCATION:6-417а\, Корпус 6
+DESCRIPTION:ТОП-203Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6bbcf9f7085727e3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T131000
+DTEND;TZID=Asia/Yekaterinburg:20261225T143000
+SUMMARY:Объектно-ориентированное программи
+ рование (лаб.)
+LOCATION:6-417а\, Корпус 6
+DESCRIPTION:ТОП-203Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:895157b139ae53f1@uust-schedule

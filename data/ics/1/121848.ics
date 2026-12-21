@@ -414,7 +414,7 @@ SUMMARY:Системы цифрового телерадиовещания
  и спутникового позиционирования (практи
  ка)
 LOCATION:6-406\, Корпус 6
-DESCRIPTION:ИКТ-533Бз\n5 пара\n2 подгруппа
+DESCRIPTION:ИКТ-533Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:0470e17c05fa7c8f@uust-schedule
@@ -425,7 +425,7 @@ SUMMARY:Системы цифрового телерадиовещания
  и спутникового позиционирования (практи
  ка)
 LOCATION:6-406\, Корпус 6
-DESCRIPTION:ИКТ-533Бз\n6 пара\n2 подгруппа
+DESCRIPTION:ИКТ-533Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3e81cab416f45645@uust-schedule
@@ -869,7 +869,7 @@ SUMMARY:Системы цифрового телерадиовещания
  и спутникового позиционирования (практи
  ка)
 LOCATION:6-406\, Корпус 6
-DESCRIPTION:ИКТ-533Бз\n5 пара\n2 подгруппа
+DESCRIPTION:ИКТ-533Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:54c64e43dc479d80@uust-schedule
@@ -890,7 +890,7 @@ SUMMARY:Системы цифрового телерадиовещания
  и спутникового позиционирования (практи
  ка)
 LOCATION:6-406\, Корпус 6
-DESCRIPTION:ИКТ-533Бз\n6 пара\n2 подгруппа
+DESCRIPTION:ИКТ-533Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:d03c9ae127f2fb1c@uust-schedule
@@ -911,7 +911,7 @@ SUMMARY:Системы цифрового телерадиовещания
  и спутникового позиционирования (консул
  ьтация экзамена)
 LOCATION:6-406\, Корпус 6
-DESCRIPTION:ИКТ-533Бз\n7 пара\n2 подгруппа
+DESCRIPTION:ИКТ-533Бз\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:ffff5210a8ee0a99@uust-schedule
@@ -1278,7 +1278,7 @@ SUMMARY:Системы цифрового телерадиовещания
  и спутникового позиционирования (экзаме
  н)
 LOCATION:6-406\, Корпус 6
-DESCRIPTION:ИКТ-533Бз\n2 пара\n2 подгруппа
+DESCRIPTION:ИКТ-533Бз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:67bc3ed41336aa6d@uust-schedule
