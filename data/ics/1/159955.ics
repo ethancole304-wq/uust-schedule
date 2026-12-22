@@ -1161,6 +1161,17 @@ LOCATION:Дистанционно
 DESCRIPTION:МО-МБ-104М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d14c9fc8ff6fcc58@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270114T093500
+DTEND;TZID=Asia/Yekaterinburg:20270114T105500
+SUMMARY:Массовое общество и тоталитарные ре
+ жимы в Европе в 1920-1940 гг. (консультация эк
+ замена)
+LOCATION:415\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:И-СИ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f39687cb27021108@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261217T113500
@@ -1195,6 +1206,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261224T143000
 SUMMARY:История России (практика)
 LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
 DESCRIPTION:ПРО-АН-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:443e8351a36b6826@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270115T093500
+DTEND;TZID=Asia/Yekaterinburg:20270115T105500
+SUMMARY:Массовое общество и тоталитарные ре
+ жимы в Европе в 1920-1940 гг. (экзамен)
+LOCATION:415\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:И-СИ-401Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a68ddf9c25d5e758@uust-schedule
@@ -1724,6 +1745,36 @@ SUMMARY:Европейская идея и Европейская инте
 LOCATION:516\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-МБ-203М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c423afb10d092e9c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T080000
+DTEND;TZID=Asia/Yekaterinburg:20261219T092000
+SUMMARY:Внешняя политика Европейского союза
+  (зачёт)
+LOCATION:415\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-206Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0a5e1b0580c09017@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T093500
+DTEND;TZID=Asia/Yekaterinburg:20261219T105500
+SUMMARY:Внешняя политика Европейского союза
+  (зачёт)
+LOCATION:403\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1d7474a694dbb183@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261226T093500
+DTEND;TZID=Asia/Yekaterinburg:20261226T105500
+SUMMARY:Внешняя политика Европейского союза
+  (зачёт)
+LOCATION:415\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-205Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c4ba352fd507c3e7@uust-schedule

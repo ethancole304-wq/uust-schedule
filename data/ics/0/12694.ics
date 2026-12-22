@@ -5106,6 +5106,15 @@ LOCATION:6-202\, Корпус 6
 DESCRIPTION:Сазонова Екатерина Юрьевна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:7bdb342cee77042a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T113500
+DTEND;TZID=Asia/Yekaterinburg:20261219T125500
+SUMMARY:Проектная деятельность (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Сазонова Екатерина Юрьевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:7b864d07c3691f70@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261024T131000
@@ -5249,6 +5258,15 @@ SUMMARY:Модели хранения данных (лаб.)
 LOCATION:6-414\, Корпус 6
 DESCRIPTION:Котельников Виталий Александрови
  ч\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:da97aa74dbbd2552@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T131000
+DTEND;TZID=Asia/Yekaterinburg:20261219T143000
+SUMMARY:Проектная деятельность (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Сазонова Екатерина Юрьевна\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:8fec4084a8c8b9c5@uust-schedule

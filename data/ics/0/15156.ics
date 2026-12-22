@@ -483,4 +483,22 @@ LOCATION:Асинхронно
 DESCRIPTION:Котельников Виталий Александрови
  ч\n3 пара
 END:VEVENT
+BEGIN:VEVENT
+UID:af51bea8e8f3f0f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T164500
+DTEND;TZID=Asia/Yekaterinburg:20261219T180500
+SUMMARY:Методы анализа данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Сазонова Екатерина Юрьевна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:71fbb3a0f2681dc8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T182000
+DTEND;TZID=Asia/Yekaterinburg:20261219T194000
+SUMMARY:Методы анализа данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Сазонова Екатерина Юрьевна\n7 пара
+END:VEVENT
 END:VCALENDAR

@@ -1187,16 +1187,6 @@ LOCATION:6-313
 DESCRIPTION:ТОП-107Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:235c55c7a3ba909c@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261223T093500
-DTEND;TZID=Asia/Yekaterinburg:20261223T105500
-SUMMARY:Дискретная математика и математичес
- кая логика (практика)
-LOCATION:6-202\, Корпус 6
-DESCRIPTION:ИВТ-ИВС-104Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:75b2d0062f035173@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261028T093500
@@ -2092,6 +2082,16 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:ТОП-108Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:84d6a74f1be7729c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T080000
+DTEND;TZID=Asia/Yekaterinburg:20261225T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-305Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:24adc35770ebc95b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261204T093500
@@ -2149,6 +2149,26 @@ SUMMARY:Основы машинного обучения и анализ д
  анных (лекция)
 LOCATION:6-101а\, Корпус 6
 DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cea1c24e33b40b59@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T093500
+DTEND;TZID=Asia/Yekaterinburg:20261225T105500
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-305Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:58ee8e19ae66c351@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T113500
+DTEND;TZID=Asia/Yekaterinburg:20261225T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ИВТ-ИВС-104Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c089a4819ea4f124@uust-schedule
@@ -2245,16 +2265,6 @@ UID:f75b62ca2b9bea76@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261218T113500
 DTEND;TZID=Asia/Yekaterinburg:20261218T125500
-SUMMARY:Основы машинного обучения и анализ д
- анных (лаб.)
-LOCATION:6-313\, Корпус 6
-DESCRIPTION:ПРО-305Б\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:9c1801089f392343@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261225T113500
-DTEND;TZID=Asia/Yekaterinburg:20261225T125500
 SUMMARY:Основы машинного обучения и анализ д
  анных (лаб.)
 LOCATION:6-313\, Корпус 6
@@ -2382,16 +2392,6 @@ UID:e4cc64a5391549eb@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261218T131000
 DTEND;TZID=Asia/Yekaterinburg:20261218T143000
-SUMMARY:Основы машинного обучения и анализ д
- анных (лаб.)
-LOCATION:6-313\, Корпус 6
-DESCRIPTION:ПРО-305Б\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:06815681083e6299@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261225T131000
-DTEND;TZID=Asia/Yekaterinburg:20261225T143000
 SUMMARY:Основы машинного обучения и анализ д
  анных (лаб.)
 LOCATION:6-313\, Корпус 6
@@ -2696,6 +2696,15 @@ LOCATION:6-202\, Корпус 6
 DESCRIPTION:ПРО-306Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:e63c8353af3a95c6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T113500
+DTEND;TZID=Asia/Yekaterinburg:20261219T125500
+SUMMARY:Проектная деятельность (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-306Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:c36c108122cf403f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261024T131000
@@ -2754,5 +2763,32 @@ SUMMARY:Основы информационных технологий (л
  аб.)
 LOCATION:6-313\, Корпус 6
 DESCRIPTION:ТОП-106Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:857fe7f9d0745f1d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T131000
+DTEND;TZID=Asia/Yekaterinburg:20261219T143000
+SUMMARY:Проектная деятельность (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-306Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8c66e67532fc3450@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T164500
+DTEND;TZID=Asia/Yekaterinburg:20261219T180500
+SUMMARY:Методы анализа данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:75b1ac2701640d80@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T182000
+DTEND;TZID=Asia/Yekaterinburg:20261219T194000
+SUMMARY:Методы анализа данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n7 пара
 END:VEVENT
 END:VCALENDAR

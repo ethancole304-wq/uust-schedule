@@ -493,6 +493,78 @@ DESCRIPTION:Воробьева Гульнара Равилевна\n6 па
  ра
 END:VEVENT
 BEGIN:VEVENT
+UID:7e0d5d1aba8f84b1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T164500
+DTEND;TZID=Asia/Yekaterinburg:20270310T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:19c62a21f01de770@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T164500
+DTEND;TZID=Asia/Yekaterinburg:20270317T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ce47a1c27f4b95da@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T164500
+DTEND;TZID=Asia/Yekaterinburg:20270324T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ee52562c436f9ebe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T164500
+DTEND;TZID=Asia/Yekaterinburg:20270331T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0c6c3aeb45b3483d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T164500
+DTEND;TZID=Asia/Yekaterinburg:20270407T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e742bc61e87b0ccf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270414T164500
+DTEND;TZID=Asia/Yekaterinburg:20270414T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:de4f7300898f0f5b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270421T164500
+DTEND;TZID=Asia/Yekaterinburg:20270421T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0d5af1c5ed504466@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270428T164500
+DTEND;TZID=Asia/Yekaterinburg:20270428T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f09703fd26c4db70@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261111T164500
@@ -725,6 +797,78 @@ SUMMARY:Управление качеством при разработке
   веб-приложений (лекция)
 LOCATION:6-415\, Корпус 6
 DESCRIPTION:Богданов Марат Робертович\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c896a32c7aca50b6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T164500
+DTEND;TZID=Asia/Yekaterinburg:20270311T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3955dfb05e183387@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T164500
+DTEND;TZID=Asia/Yekaterinburg:20270318T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:55b38ac1adea7a0f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T164500
+DTEND;TZID=Asia/Yekaterinburg:20270325T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9360200fa4520315@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T164500
+DTEND;TZID=Asia/Yekaterinburg:20270401T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5057cafa0d41c93d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T164500
+DTEND;TZID=Asia/Yekaterinburg:20270408T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:674f5ac0fa53550c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T164500
+DTEND;TZID=Asia/Yekaterinburg:20270415T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e08c0f19567e5c00@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270422T164500
+DTEND;TZID=Asia/Yekaterinburg:20270422T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ec16683cf11164c7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270429T164500
+DTEND;TZID=Asia/Yekaterinburg:20270429T180500
+SUMMARY:Иностранный язык (практика)
+LOCATION:105\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:ce97d771408cc113@uust-schedule

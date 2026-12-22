@@ -17,6 +17,16 @@ TZNAME:+05
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:151737b997016c88@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T080000
+DTEND;TZID=Asia/Yekaterinburg:20261228T092000
+SUMMARY:Кросс-культурная коммуникация (зачё
+ т)
+LOCATION:413\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-205Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:48307fe3bf9222e7@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270118T080000
@@ -25,6 +35,16 @@ SUMMARY:Основы международной безопасности (
  экзамен)
 LOCATION:403\, Гуманитарный (Карла Маркса 3/1)
 DESCRIPTION:МО-ВП-303Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:12c9ef4b84d73dbf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T093500
+DTEND;TZID=Asia/Yekaterinburg:20261228T105500
+SUMMARY:Кросс-культурная коммуникация (зачё
+ т)
+LOCATION:413\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-206Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:8c0d55b14c500fee@uust-schedule
@@ -387,6 +407,16 @@ SUMMARY:Иностранный язык (арабский\, турецки
 LOCATION:608\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-ВПан-403Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a9ae4c082268be69@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T151000
+DTEND;TZID=Asia/Yekaterinburg:20261228T163000
+SUMMARY:Кросс-культурная коммуникация (зачё
+ т)
+LOCATION:413\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:МО-ВП-207Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:29232f0e69fc59de@uust-schedule
@@ -1962,6 +1992,17 @@ LOCATION:610\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:МО-ВП-207Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:dab6803654519ce5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T113500
+DTEND;TZID=Asia/Yekaterinburg:20270120T125500
+SUMMARY:Международные организации (консульт
+ ация экзамена)
+LOCATION:516\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:И-ИКП-402Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:e0c99899991a7ee3@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270113T113500
@@ -2377,6 +2418,16 @@ LOCATION:Дистанционно
 DESCRIPTION:МО-МБ-203М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:ac05fc3202f07d39@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T093500
+DTEND;TZID=Asia/Yekaterinburg:20270121T105500
+SUMMARY:Международные организации (экзамен)
+LOCATION:509\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:И-ИКП-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:55ef67b3678d78d5@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270121T113500
@@ -2386,6 +2437,16 @@ SUMMARY:Иностранный язык (арабский\, турецки
 LOCATION:507\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-ВПан-403Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c3c2f323a2b36b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T131000
+DTEND;TZID=Asia/Yekaterinburg:20270121T143000
+SUMMARY:Международные организации (экзамен)
+LOCATION:516\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:И-ИКП-402Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:672a9bf697667e98@uust-schedule
