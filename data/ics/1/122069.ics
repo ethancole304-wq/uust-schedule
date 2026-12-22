@@ -2785,6 +2785,86 @@ LOCATION:6-415\, Корпус 6
 DESCRIPTION:ПРО-404Б\n2 пара\nНачало экзамена в 9:00
 END:VEVENT
 BEGIN:VEVENT
+UID:f1a420bf489d6e9d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T093500
+DTEND;TZID=Asia/Yekaterinburg:20270211T105500
+SUMMARY:Базы данных в компьютерных симулято
+ рах и играх (лекция)
+LOCATION:202\, Корпус 9
+DESCRIPTION:ФИИТ-202Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:07487daba641d112@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T093500
+DTEND;TZID=Asia/Yekaterinburg:20270218T105500
+SUMMARY:Базы данных в компьютерных симулято
+ рах и играх (лекция)
+LOCATION:202\, Корпус 9
+DESCRIPTION:ФИИТ-202Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ae7da08958a299ee@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T093500
+DTEND;TZID=Asia/Yekaterinburg:20270225T105500
+SUMMARY:Базы данных в компьютерных симулято
+ рах и играх (лекция)
+LOCATION:202\, Корпус 9
+DESCRIPTION:ФИИТ-202Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8cce2f03e25bfd47@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T093500
+DTEND;TZID=Asia/Yekaterinburg:20270304T105500
+SUMMARY:Базы данных в компьютерных симулято
+ рах и играх (лекция)
+LOCATION:202\, Корпус 9
+DESCRIPTION:ФИИТ-202Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:333c32b80f2389d0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T093500
+DTEND;TZID=Asia/Yekaterinburg:20270311T105500
+SUMMARY:Базы данных в компьютерных симулято
+ рах и играх (лекция)
+LOCATION:202\, Корпус 9
+DESCRIPTION:ФИИТ-202Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2966441f05e5aa1b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T093500
+DTEND;TZID=Asia/Yekaterinburg:20270318T105500
+SUMMARY:Базы данных в компьютерных симулято
+ рах и играх (лекция)
+LOCATION:202\, Корпус 9
+DESCRIPTION:ФИИТ-202Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c4c9c4a5cc2c44ea@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T093500
+DTEND;TZID=Asia/Yekaterinburg:20270325T105500
+SUMMARY:Базы данных в компьютерных симулято
+ рах и играх (лекция)
+LOCATION:202\, Корпус 9
+DESCRIPTION:ФИИТ-202Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0e43e512e099d5a2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T093500
+DTEND;TZID=Asia/Yekaterinburg:20270401T105500
+SUMMARY:Базы данных в компьютерных симулято
+ рах и играх (лекция)
+LOCATION:202\, Корпус 9
+DESCRIPTION:ФИИТ-202Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:008d2e7f78a7a43b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261022T113500

@@ -3820,6 +3820,16 @@ DESCRIPTION:Макеев Григорий Анатольевич\n1 пар
  а
 END:VEVENT
 BEGIN:VEVENT
+UID:9d1defeebcc60d66@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T080000
+DTEND;TZID=Asia/Yekaterinburg:20261225T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:37edd02461a86045@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270122T080000
@@ -3900,6 +3910,16 @@ SUMMARY:Модели хранения данных (лаб.)
 LOCATION:6-417а\, Корпус 6
 DESCRIPTION:Макеев Григорий Анатольевич\n2 пар
  а
+END:VEVENT
+BEGIN:VEVENT
+UID:10c30719d6649c15@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T093500
+DTEND;TZID=Asia/Yekaterinburg:20261225T105500
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:642c825d0822c138@uust-schedule
@@ -4047,16 +4067,6 @@ UID:e99522376d538bae@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261218T113500
 DTEND;TZID=Asia/Yekaterinburg:20261218T125500
-SUMMARY:Основы машинного обучения и анализ д
- анных (лаб.)
-LOCATION:6-313\, Корпус 6
-DESCRIPTION:Сазонова Екатерина Юрьевна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:d5e062fa11026b93@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261225T113500
-DTEND;TZID=Asia/Yekaterinburg:20261225T125500
 SUMMARY:Основы машинного обучения и анализ д
  анных (лаб.)
 LOCATION:6-313\, Корпус 6
@@ -4277,16 +4287,6 @@ UID:be29eb9af0bc3c9c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261218T131000
 DTEND;TZID=Asia/Yekaterinburg:20261218T143000
-SUMMARY:Основы машинного обучения и анализ д
- анных (лаб.)
-LOCATION:6-313\, Корпус 6
-DESCRIPTION:Сазонова Екатерина Юрьевна\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:39a7eb56600d210e@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261225T131000
-DTEND;TZID=Asia/Yekaterinburg:20261225T143000
 SUMMARY:Основы машинного обучения и анализ д
  анных (лаб.)
 LOCATION:6-313\, Корпус 6

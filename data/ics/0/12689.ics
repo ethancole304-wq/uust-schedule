@@ -991,6 +991,126 @@ DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
  а
 END:VEVENT
 BEGIN:VEVENT
+UID:77b899fac354abb2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T093500
+DTEND;TZID=Asia/Yekaterinburg:20270209T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:ed4c6700ec919186@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T093500
+DTEND;TZID=Asia/Yekaterinburg:20270216T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:835b95732e16463e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T093500
+DTEND;TZID=Asia/Yekaterinburg:20270302T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:6596b7e068b247fc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T093500
+DTEND;TZID=Asia/Yekaterinburg:20270316T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:06cbabfab25c362e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T093500
+DTEND;TZID=Asia/Yekaterinburg:20270323T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:bf14a296a7e1922a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T093500
+DTEND;TZID=Asia/Yekaterinburg:20270330T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:012d307774d61868@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T093500
+DTEND;TZID=Asia/Yekaterinburg:20270406T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:a09e44695f6febe8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T093500
+DTEND;TZID=Asia/Yekaterinburg:20270413T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:583bd2129e4530d2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T093500
+DTEND;TZID=Asia/Yekaterinburg:20270420T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:b6ec6a510e1b6f9f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270427T093500
+DTEND;TZID=Asia/Yekaterinburg:20270427T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:2b12c4c107fb1c19@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270504T093500
+DTEND;TZID=Asia/Yekaterinburg:20270504T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:ebabbc49260e7817@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270511T093500
+DTEND;TZID=Asia/Yekaterinburg:20270511T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
 UID:7d90db5bf14a8d43@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270112T093500
@@ -1871,6 +1991,46 @@ DTSTART;TZID=Asia/Yekaterinburg:20260916T093500
 DTEND;TZID=Asia/Yekaterinburg:20260916T105500
 SUMMARY:История России (лекция)
 LOCATION:402\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:59eb20210806e977@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T093500
+DTEND;TZID=Asia/Yekaterinburg:20270210T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:151c252171b6aa69@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T093500
+DTEND;TZID=Asia/Yekaterinburg:20270217T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:db80e31e556d40ff@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T093500
+DTEND;TZID=Asia/Yekaterinburg:20270224T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:5c8cf560a4b7eb2b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T093500
+DTEND;TZID=Asia/Yekaterinburg:20270303T105500
+SUMMARY:История России (лекция)
+LOCATION:404\, Корпус 9
 DESCRIPTION:Габбасова Ксения Рафаиловна\n2 пар
  а
 END:VEVENT
