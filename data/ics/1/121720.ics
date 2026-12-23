@@ -1551,6 +1551,66 @@ LOCATION:Асинхронно
 DESCRIPTION:Э-ЭФП-302Мз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:bb5ed96e9d1de689@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270206T113500
+DTEND;TZID=Asia/Yekaterinburg:20270206T125500
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b27b55a1c50622c4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T113500
+DTEND;TZID=Asia/Yekaterinburg:20270213T125500
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:30bed190adfd0a19@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T113500
+DTEND;TZID=Asia/Yekaterinburg:20270220T125500
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dc8d71c17b8ac4f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T113500
+DTEND;TZID=Asia/Yekaterinburg:20270227T125500
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4ef6d87527b55ed4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T113500
+DTEND;TZID=Asia/Yekaterinburg:20270306T125500
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3d20495d2ec0815e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T113500
+DTEND;TZID=Asia/Yekaterinburg:20270313T125500
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:ffef7082081f0f3e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261031T113500
@@ -1560,5 +1620,55 @@ SUMMARY:Производственная практика 2 (научно-
  ой)
 LOCATION:Асинхронно
 DESCRIPTION:Э-ЭФП-302Мз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dc1079c54c491874@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270206T131000
+DTEND;TZID=Asia/Yekaterinburg:20270206T143000
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:af07c0dbaa54362c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T131000
+DTEND;TZID=Asia/Yekaterinburg:20270213T143000
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0511f26061d1cfe1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T131000
+DTEND;TZID=Asia/Yekaterinburg:20270220T143000
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:77cff157bc7578ac@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T131000
+DTEND;TZID=Asia/Yekaterinburg:20270227T143000
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1389cfa0b6a79cb7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T131000
+DTEND;TZID=Asia/Yekaterinburg:20270306T143000
+SUMMARY:Основы проектной деятельности (лекц
+ ия)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ЭМД-124Б\n4 пара
 END:VEVENT
 END:VCALENDAR
