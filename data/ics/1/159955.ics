@@ -38,6 +38,17 @@ LOCATION:413\, Гуманитарный (Карла Маркса 3/1)
 DESCRIPTION:МО-ВП-304Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:cb6ce068870764bb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T131000
+DTEND;TZID=Asia/Yekaterinburg:20261221T143000
+SUMMARY:Новая и новейшая история стран Европ
+ ы и Америки (зачёт)
+LOCATION:517\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:И-ИКП-402Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:9d6ae9c64bcb4ba3@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260907T131000
@@ -69,6 +80,17 @@ SUMMARY:Современные международные отношени
 LOCATION:Коворкинг &quot\;Соты&quot\;\, Гуманитарны
  й корпус (Карла Маркса 3/4)
 DESCRIPTION:МО-ВП-304Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:67412d3ee1d6bd3d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T151000
+DTEND;TZID=Asia/Yekaterinburg:20261221T163000
+SUMMARY:Новая и новейшая история стран Европ
+ ы и Америки (зачёт)
+LOCATION:507\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:И-ИКП-401Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:d3dbdaa28895a4e4@uust-schedule
@@ -114,6 +136,17 @@ SUMMARY:Европейская идея и Европейская инте
 LOCATION:521\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-МБ-203М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:54c2168f9e5c8347@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261221T164500
+DTEND;TZID=Asia/Yekaterinburg:20261221T180500
+SUMMARY:Новая и новейшая история стран Европ
+ ы и Америки (зачёт)
+LOCATION:517\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:И-СИ-401Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:5e8f398decb8f0d9@uust-schedule
@@ -372,6 +405,16 @@ LOCATION:521\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:И-ИКП-402Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:6db7530b5ea6fd18@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T131000
+DTEND;TZID=Asia/Yekaterinburg:20261222T143000
+SUMMARY:Европейская интеграция во второй по
+ ловине XX- начале XXI вв. (зачёт)
+LOCATION:420\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:И-ИКП-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:ea7265b5bca1f0ca@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261117T131000
@@ -521,6 +564,17 @@ DTSTART;TZID=Asia/Yekaterinburg:20261110T151000
 DTEND;TZID=Asia/Yekaterinburg:20261110T163000
 SUMMARY:Европейская интеграция во второй по
  ловине XX- начале XXI вв. (лекция)
+LOCATION:521\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:И-ИКП-402Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e987cdeab4db333a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261222T151000
+DTEND;TZID=Asia/Yekaterinburg:20261222T163000
+SUMMARY:Европейская интеграция во второй по
+ ловине XX- начале XXI вв. (зачёт)
 LOCATION:521\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:И-ИКП-402Б\n5 пара
@@ -1357,6 +1411,17 @@ LOCATION:521\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:И-ИКП-402Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:8d02f2ec2954fc48@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T151000
+DTEND;TZID=Asia/Yekaterinburg:20261225T163000
+SUMMARY:Новая и новейшая история стран Европ
+ ы и Америки (зачёт)
+LOCATION:516\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:И-ИКП-303Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f0adf9adf0796766@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261002T151000
@@ -1454,6 +1519,17 @@ SUMMARY:Россия в глобальной политике (практи
 LOCATION:521\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-ВПан-403Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a23b71eb51a2e76b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T164500
+DTEND;TZID=Asia/Yekaterinburg:20261225T180500
+SUMMARY:Новая и новейшая история стран Европ
+ ы и Америки (зачёт)
+LOCATION:515\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:И-СИ-302Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:d096831cc57ce70e@uust-schedule

@@ -1187,6 +1187,16 @@ LOCATION:7-204\, Корпус 7
 DESCRIPTION:ПРО-ИТ-203М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:c1a33cda12d36ceb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270114T164500
+DTEND;TZID=Asia/Yekaterinburg:20270114T180500
+SUMMARY:Основы предпринимательства и коммер
+ циализация НИОКР (зачёт)
+LOCATION:Дистанционно
+DESCRIPTION:ПМИ-СТМ-201М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:75f9ff0e3badbbb6@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260903T182000

@@ -117,6 +117,46 @@ LOCATION:6-101а\, Корпус 6
 DESCRIPTION:ПРО-АН-302Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:27caa69317d94d47@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270201T093500
+DTEND;TZID=Asia/Yekaterinburg:20270201T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e26d1b063fc589ba@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T093500
+DTEND;TZID=Asia/Yekaterinburg:20270208T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ab1835d5ac8af977@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T093500
+DTEND;TZID=Asia/Yekaterinburg:20270215T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5fdd42bd4a005848@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T093500
+DTEND;TZID=Asia/Yekaterinburg:20270301T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:b78490d871d0d997@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261123T113500
@@ -1426,6 +1466,86 @@ SUMMARY:Компьютерная обработка эксперимент
  альных данных (лаб.)
 LOCATION:6-417а\, Корпус 6
 DESCRIPTION:ПРО-АН-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a2ce783ed8f8aa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T113500
+DTEND;TZID=Asia/Yekaterinburg:20270203T125500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c27adc2d7e8b964d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T113500
+DTEND;TZID=Asia/Yekaterinburg:20270210T125500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:47a4944d3295726b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T113500
+DTEND;TZID=Asia/Yekaterinburg:20270217T125500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:650b3978bfd65e4d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T113500
+DTEND;TZID=Asia/Yekaterinburg:20270224T125500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:733dd085450d16fc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T113500
+DTEND;TZID=Asia/Yekaterinburg:20270303T125500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6f9fa20e3b500f11@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T113500
+DTEND;TZID=Asia/Yekaterinburg:20270310T125500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a9ad3e0b0575e85c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T113500
+DTEND;TZID=Asia/Yekaterinburg:20270317T125500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4c216206af4cb8c6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T113500
+DTEND;TZID=Asia/Yekaterinburg:20270324T125500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:ПРО-404Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c9e3020ae8cded2d@uust-schedule

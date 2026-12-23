@@ -17,6 +17,16 @@ TZNAME:+05
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:0573f909298f6e59@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T080000
+DTEND;TZID=Asia/Yekaterinburg:20261228T092000
+SUMMARY:Логическое программирование (лаб.)
+LOCATION:6-205
+DESCRIPTION:Ризванов Константин Анварович\n1 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
 UID:2c3d75d8a274cd2c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260907T080000
@@ -194,6 +204,16 @@ SUMMARY:Компьютерная обработка эксперимент
 LOCATION:7-201\, Корпус 7
 DESCRIPTION:Абдрахманова Римма Петровна\n2 пар
  а
+END:VEVENT
+BEGIN:VEVENT
+UID:1baba339b27a03fd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261228T093500
+DTEND;TZID=Asia/Yekaterinburg:20261228T105500
+SUMMARY:Логическое программирование (лаб.)
+LOCATION:6-205
+DESCRIPTION:Ризванов Константин Анварович\n2 п
+ ара
 END:VEVENT
 BEGIN:VEVENT
 UID:62f28fa031bab333@uust-schedule
@@ -5091,16 +5111,6 @@ LOCATION:Уточняется
 DESCRIPTION:3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:d1f40a1ece051e7c@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261226T113500
-DTEND;TZID=Asia/Yekaterinburg:20261226T125500
-SUMMARY:Логическое программирование (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:Ризванов Константин Анварович\n3 п
- ара
-END:VEVENT
-BEGIN:VEVENT
 UID:c9f8bed70a4c0c10@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261017T113500
@@ -5164,16 +5174,6 @@ DTEND;TZID=Asia/Yekaterinburg:20270313T143000
 SUMMARY:Другое (военная подготовка)
 LOCATION:Уточняется
 DESCRIPTION:4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:d4195792ccba55c3@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261226T131000
-DTEND;TZID=Asia/Yekaterinburg:20261226T143000
-SUMMARY:Логическое программирование (лаб.)
-LOCATION:6-413\, Корпус 6
-DESCRIPTION:Ризванов Константин Анварович\n4 п
- ара
 END:VEVENT
 BEGIN:VEVENT
 UID:60a617c1b8503f16@uust-schedule

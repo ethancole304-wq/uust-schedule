@@ -2097,4 +2097,74 @@ LOCATION:6-202\, Корпус 6
 DESCRIPTION:ПРО-210Б\n4 пара\nНачало экзамена в 13:0
  0 ч
 END:VEVENT
+BEGIN:VEVENT
+UID:82b2a88cb5833779@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T131000
+DTEND;TZID=Asia/Yekaterinburg:20270205T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:26150399fe921ea7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T131000
+DTEND;TZID=Asia/Yekaterinburg:20270212T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3cecc49c947b5e3e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T131000
+DTEND;TZID=Asia/Yekaterinburg:20270219T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5c1304722a6abd6d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T131000
+DTEND;TZID=Asia/Yekaterinburg:20270226T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e2c7dbf01222154a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T131000
+DTEND;TZID=Asia/Yekaterinburg:20270305T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e15e9b7f98f4cc44@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T131000
+DTEND;TZID=Asia/Yekaterinburg:20270312T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a9ce241d7d2f3d6b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T131000
+DTEND;TZID=Asia/Yekaterinburg:20270319T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
 END:VCALENDAR

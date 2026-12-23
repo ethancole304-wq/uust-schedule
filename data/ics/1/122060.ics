@@ -240,6 +240,16 @@ DESCRIPTION:ИКТ-205Б\n4 пара\nНачало консультации
   в 13:00 ч
 END:VEVENT
 BEGIN:VEVENT
+UID:ea4bf5cfdad4516a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T182000
+DTEND;TZID=Asia/Yekaterinburg:20270120T194000
+SUMMARY:Иностранный язык в профессиональной
+  деятельности (консультация экзамена)
+LOCATION:Дистанционно
+DESCRIPTION:ПМИ-ТП-201М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:049a74ed195ac015@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260924T131000
@@ -525,6 +535,16 @@ LOCATION:Уточняется
 DESCRIPTION:ПМИ-ТП-201М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:af2dd60c3dec4369@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T164500
+DTEND;TZID=Asia/Yekaterinburg:20270122T180500
+SUMMARY:Иностранный язык в профессиональной
+  деятельности (экзамен)
+LOCATION:в 17:00\, Карла Маркса 12\, корпус 1
+DESCRIPTION:ПМИ-ТП-201М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:eaa7500e2930c7ad@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260925T182000
@@ -652,6 +672,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261218T194000
 SUMMARY:Иностранный язык в профессиональной
   деятельности (практика)
 LOCATION:Уточняется
+DESCRIPTION:ПМИ-ТП-201М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:688b9d521f07cb46@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T182000
+DTEND;TZID=Asia/Yekaterinburg:20270122T194000
+SUMMARY:Иностранный язык в профессиональной
+  деятельности (экзамен)
+LOCATION:в 17:00\, Карла Маркса 12\, корпус 1
 DESCRIPTION:ПМИ-ТП-201М\n7 пара
 END:VEVENT
 BEGIN:VEVENT

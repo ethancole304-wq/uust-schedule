@@ -107,6 +107,26 @@ LOCATION:608\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:ДИА-301Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:7ed427c48af3b4e1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261130T113500
+DTEND;TZID=Asia/Yekaterinburg:20261130T125500
+SUMMARY:Старотюркский язык (практика)
+LOCATION:608\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ДИА-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3b701281b814d61d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261207T113500
+DTEND;TZID=Asia/Yekaterinburg:20261207T125500
+SUMMARY:Старотюркский язык (практика)
+LOCATION:608\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:ДИА-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:0e6be78349df5096@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261228T131000
@@ -267,11 +287,11 @@ LOCATION:608\, Гуманитарный корпус (Карла Маркс
 DESCRIPTION:ДИА-301Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:c3d5d848e8f62061@uust-schedule
+UID:054f9d9c925529a2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261221T131000
 DTEND;TZID=Asia/Yekaterinburg:20261221T143000
-SUMMARY:Старотюркский язык (практика)
+SUMMARY:Старотюркский язык (зачёт)
 LOCATION:608\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:ДИА-301Б\n4 пара
@@ -1990,6 +2010,16 @@ SUMMARY:Лингвистическое измерение междунар
 LOCATION:610\, Гуманитарный корпус (Карла Маркс
  а 3/4)
 DESCRIPTION:МО-ВП-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2e38b5c190b0cf03@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
+DTEND;TZID=Asia/Yekaterinburg:20261223T125500
+SUMMARY:Международные организации (зачёт)
+LOCATION:609\, Гуманитарный корпус (Карла Маркс
+ а 3/4)
+DESCRIPTION:МО-ВП-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:dab6803654519ce5@uust-schedule

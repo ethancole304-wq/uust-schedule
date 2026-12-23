@@ -986,6 +986,166 @@ LOCATION:6-415\, Корпус 6
 DESCRIPTION:ПРО-АН-401Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:e064121442c1893f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T113500
+DTEND;TZID=Asia/Yekaterinburg:20270216T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8c7ed1e410dcdb32@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T113500
+DTEND;TZID=Asia/Yekaterinburg:20270302T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ea987d4a20c58608@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T113500
+DTEND;TZID=Asia/Yekaterinburg:20270316T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9153f530762a5df7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T113500
+DTEND;TZID=Asia/Yekaterinburg:20270323T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c4aa5bd16e702a47@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T113500
+DTEND;TZID=Asia/Yekaterinburg:20270330T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d9e24f26da9754a9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T113500
+DTEND;TZID=Asia/Yekaterinburg:20270406T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:de5719c9ef35cd45@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T113500
+DTEND;TZID=Asia/Yekaterinburg:20270413T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7238703b976f8c36@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T113500
+DTEND;TZID=Asia/Yekaterinburg:20270420T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cb8b027f4560839c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270427T113500
+DTEND;TZID=Asia/Yekaterinburg:20270427T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:59928255e2d0f5d1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270504T113500
+DTEND;TZID=Asia/Yekaterinburg:20270504T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9f28b75517d7fd63@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270511T113500
+DTEND;TZID=Asia/Yekaterinburg:20270511T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7017ba7205bd1a71@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270518T113500
+DTEND;TZID=Asia/Yekaterinburg:20270518T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9296024bc1595201@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270525T113500
+DTEND;TZID=Asia/Yekaterinburg:20270525T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f710fe75c4a1cc6d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270601T113500
+DTEND;TZID=Asia/Yekaterinburg:20270601T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c8783f4bc574fb6a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270608T113500
+DTEND;TZID=Asia/Yekaterinburg:20270608T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:00aea6d307dbd680@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270615T113500
+DTEND;TZID=Asia/Yekaterinburg:20270615T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f287ed034201efdc@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261124T113500
@@ -1167,6 +1327,166 @@ SUMMARY:Архитектура вычислительных систем\,
  компьютерные системы и сети (лекция)
 LOCATION:106\, Корпус 9
 DESCRIPTION:ФИИТ-301Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d73d114893221061@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T131000
+DTEND;TZID=Asia/Yekaterinburg:20270216T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1aaf1b99bf6bcad8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T131000
+DTEND;TZID=Asia/Yekaterinburg:20270302T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3c787862119e3bc5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T131000
+DTEND;TZID=Asia/Yekaterinburg:20270316T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6ebfc7caa755e7c8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T131000
+DTEND;TZID=Asia/Yekaterinburg:20270323T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0e0ab6423b0ee246@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T131000
+DTEND;TZID=Asia/Yekaterinburg:20270330T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d1b1efd421ac5895@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T131000
+DTEND;TZID=Asia/Yekaterinburg:20270406T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ffb37696b4432883@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T131000
+DTEND;TZID=Asia/Yekaterinburg:20270413T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:66fd826fb3d1f2d9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T131000
+DTEND;TZID=Asia/Yekaterinburg:20270420T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cbd65e0c0c255531@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270427T131000
+DTEND;TZID=Asia/Yekaterinburg:20270427T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:07a4d365063a26db@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270504T131000
+DTEND;TZID=Asia/Yekaterinburg:20270504T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ed333fc3993cbc47@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270511T131000
+DTEND;TZID=Asia/Yekaterinburg:20270511T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:afd0b2ae0a10c809@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270518T131000
+DTEND;TZID=Asia/Yekaterinburg:20270518T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d1c2b61927fdf522@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270525T131000
+DTEND;TZID=Asia/Yekaterinburg:20270525T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7b8c8349e171a26d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270601T131000
+DTEND;TZID=Asia/Yekaterinburg:20270601T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bb568e5184bd5239@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270608T131000
+DTEND;TZID=Asia/Yekaterinburg:20270608T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f0c5f744574bfabf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270615T131000
+DTEND;TZID=Asia/Yekaterinburg:20270615T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c049abac66bc0bf6@uust-schedule

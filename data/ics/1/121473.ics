@@ -1730,6 +1730,66 @@ LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-203Мз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:5b1145c499c25e9c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270204T093500
+DTEND;TZID=Asia/Yekaterinburg:20270204T105500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:da1892f58fcdbd2c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T093500
+DTEND;TZID=Asia/Yekaterinburg:20270211T105500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:11f20c667e52723e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T093500
+DTEND;TZID=Asia/Yekaterinburg:20270218T105500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:09a0e6662092916e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T093500
+DTEND;TZID=Asia/Yekaterinburg:20270225T105500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c1198df989e39174@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T093500
+DTEND;TZID=Asia/Yekaterinburg:20270304T105500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f8b8b5a13dd0d311@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T093500
+DTEND;TZID=Asia/Yekaterinburg:20270311T105500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:f4ecc0ad5525669e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260924T113500

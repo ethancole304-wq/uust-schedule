@@ -244,6 +244,51 @@ DESCRIPTION:ПРО-305Б\n4 пара\nНачало консультации
   в 13:00
 END:VEVENT
 BEGIN:VEVENT
+UID:5f87c0e229ba8b71@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270201T131000
+DTEND;TZID=Asia/Yekaterinburg:20270201T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:953e25fbe753bd92@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T131000
+DTEND;TZID=Asia/Yekaterinburg:20270208T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ccbcf9c7594b0772@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T131000
+DTEND;TZID=Asia/Yekaterinburg:20270215T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:66a0331f71697fab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T131000
+DTEND;TZID=Asia/Yekaterinburg:20270301T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:378bd37e215750f9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T131000
+DTEND;TZID=Asia/Yekaterinburg:20270315T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:75416e0fd2a6d0cd@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270111T131000
@@ -662,6 +707,78 @@ LOCATION:6-416\, Корпус 6
 DESCRIPTION:ПРО-305Б\n2 пара\nНачало экзамена в 9:00
 END:VEVENT
 BEGIN:VEVENT
+UID:5b674266c131533f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T093500
+DTEND;TZID=Asia/Yekaterinburg:20270203T105500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7f429ba05fd997ed@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T093500
+DTEND;TZID=Asia/Yekaterinburg:20270210T105500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ba4acdf179cb35bc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T093500
+DTEND;TZID=Asia/Yekaterinburg:20270217T105500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d182bc859dd50b4e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T093500
+DTEND;TZID=Asia/Yekaterinburg:20270224T105500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9e56442183b882c9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T093500
+DTEND;TZID=Asia/Yekaterinburg:20270303T105500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bed5fc999979a8bc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T093500
+DTEND;TZID=Asia/Yekaterinburg:20270310T105500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:06659cb559d2a7cf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T093500
+DTEND;TZID=Asia/Yekaterinburg:20270317T105500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:34318dab2209d7b8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T093500
+DTEND;TZID=Asia/Yekaterinburg:20270324T105500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:2c3af9df9920a4a2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270113T093500
@@ -808,6 +925,96 @@ SUMMARY:Компьютерное моделирование (консуль
 LOCATION:6-416\, Корпус 6
 DESCRIPTION:ПРО-306Б\n4 пара\nНачало консультации
   в 13:00
+END:VEVENT
+BEGIN:VEVENT
+UID:24653d4750fc5a7e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T131000
+DTEND;TZID=Asia/Yekaterinburg:20270203T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8637395e85963401@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T131000
+DTEND;TZID=Asia/Yekaterinburg:20270210T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7105c9dca64bfd9f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T131000
+DTEND;TZID=Asia/Yekaterinburg:20270217T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9087c7489d7cff47@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T131000
+DTEND;TZID=Asia/Yekaterinburg:20270224T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b6dabb11b032a2ef@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T131000
+DTEND;TZID=Asia/Yekaterinburg:20270303T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9575fe9dcccd0715@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T131000
+DTEND;TZID=Asia/Yekaterinburg:20270310T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0f27724971eb7414@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T131000
+DTEND;TZID=Asia/Yekaterinburg:20270317T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f1570124f3543e99@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T131000
+DTEND;TZID=Asia/Yekaterinburg:20270324T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8b27d90cd0037ecd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T131000
+DTEND;TZID=Asia/Yekaterinburg:20270331T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3b10aea518fe31f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T131000
+DTEND;TZID=Asia/Yekaterinburg:20270407T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:5fbc24369f7e7580@uust-schedule
@@ -1066,6 +1273,15 @@ SUMMARY:Компьютерное моделирование (консуль
 LOCATION:6-204\, Корпус 6
 DESCRIPTION:ПРО-307Б\n4 пара\nНачало консультации
   в 13:00
+END:VEVENT
+BEGIN:VEVENT
+UID:5f53d936e7376e73@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T131000
+DTEND;TZID=Asia/Yekaterinburg:20270401T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-403Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c8e875fd307c77f9@uust-schedule
@@ -1594,6 +1810,15 @@ SUMMARY:Компьютерное моделирование (экзамен
 LOCATION:6-207\, Корпус 6
 DESCRIPTION:ПРО-308Б\n4 пара\nНачало экзамена в 13:0
  0
+END:VEVENT
+BEGIN:VEVENT
+UID:37064079e87c2bfe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T131000
+DTEND;TZID=Asia/Yekaterinburg:20270326T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-404Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:793e52bce468994a@uust-schedule
