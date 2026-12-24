@@ -1644,4 +1644,229 @@ LOCATION:6-415\, Корпус 6
 DESCRIPTION:Верхотуров Михаил Александрович\n3
   пара
 END:VEVENT
+BEGIN:VEVENT
+UID:26f5afdfeed32d53@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270206T113500
+DTEND;TZID=Asia/Yekaterinburg:20270206T125500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a39593faa23e7505@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T113500
+DTEND;TZID=Asia/Yekaterinburg:20270213T125500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3b10c41514397234@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T113500
+DTEND;TZID=Asia/Yekaterinburg:20270220T125500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c9a0de7ff3307647@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T113500
+DTEND;TZID=Asia/Yekaterinburg:20270306T125500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2e879a1385c6ba3d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T113500
+DTEND;TZID=Asia/Yekaterinburg:20270313T125500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:66f90c44234901d2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270206T131000
+DTEND;TZID=Asia/Yekaterinburg:20270206T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:642cbc23b92610bf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T131000
+DTEND;TZID=Asia/Yekaterinburg:20270213T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:87b944e9863f8914@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T131000
+DTEND;TZID=Asia/Yekaterinburg:20270220T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f103cf2261021dc5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T131000
+DTEND;TZID=Asia/Yekaterinburg:20270306T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5e536ff1c276b5e5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T131000
+DTEND;TZID=Asia/Yekaterinburg:20270313T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ca96a2774e0ce825@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T131000
+DTEND;TZID=Asia/Yekaterinburg:20270327T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:771b82adaa750437@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T151000
+DTEND;TZID=Asia/Yekaterinburg:20270213T163000
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ace59fe362668eca@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T151000
+DTEND;TZID=Asia/Yekaterinburg:20270220T163000
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fce1ec62dd1737a8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T151000
+DTEND;TZID=Asia/Yekaterinburg:20270306T163000
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:420f43af2c4003a0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T151000
+DTEND;TZID=Asia/Yekaterinburg:20270313T163000
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2cd07ad78b65bf59@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T151000
+DTEND;TZID=Asia/Yekaterinburg:20270327T163000
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bfd0fe9f10e10161@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T151000
+DTEND;TZID=Asia/Yekaterinburg:20270227T163000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:64a38139f6705172@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T151000
+DTEND;TZID=Asia/Yekaterinburg:20270320T163000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2206596596e802db@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T164500
+DTEND;TZID=Asia/Yekaterinburg:20270213T180500
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e093366bd9e330@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T164500
+DTEND;TZID=Asia/Yekaterinburg:20270220T180500
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:39c9dc30b7d6419e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T164500
+DTEND;TZID=Asia/Yekaterinburg:20270306T180500
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:edd88c4ffaab7f7e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T164500
+DTEND;TZID=Asia/Yekaterinburg:20270313T180500
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:790f19620896f9ae@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T164500
+DTEND;TZID=Asia/Yekaterinburg:20270327T180500
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7cf7169f48a47b60@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T164500
+DTEND;TZID=Asia/Yekaterinburg:20270227T180500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b4ac40b52a4ae67a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T164500
+DTEND;TZID=Asia/Yekaterinburg:20270320T180500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
 END:VCALENDAR

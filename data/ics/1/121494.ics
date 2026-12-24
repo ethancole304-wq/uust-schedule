@@ -28,6 +28,15 @@ DESCRIPTION:ПРО-АН-302Б\n5 пара\nНачало консульта
  ции в 15:00
 END:VEVENT
 BEGIN:VEVENT
+UID:a8f373ab9b8f8e92@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T080000
+DTEND;TZID=Asia/Yekaterinburg:20270424T092000
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:4494641cee0c8640@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261010T080000
@@ -134,6 +143,105 @@ DTEND;TZID=Asia/Yekaterinburg:20261226T092000
 SUMMARY:Основы микропрограммирования (лаб.)
 LOCATION:6-419\, Корпус 6
 DESCRIPTION:ПРО-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b9039a4660d59d18@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T093500
+DTEND;TZID=Asia/Yekaterinburg:20270424T105500
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:04eee4a1a7738fd2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T093500
+DTEND;TZID=Asia/Yekaterinburg:20270213T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:90bc566f7ce098b9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T093500
+DTEND;TZID=Asia/Yekaterinburg:20270220T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:624b5ec4f65aebc0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T093500
+DTEND;TZID=Asia/Yekaterinburg:20270227T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e02fffe32e46e455@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T093500
+DTEND;TZID=Asia/Yekaterinburg:20270306T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cfb64d4b82f7837f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T093500
+DTEND;TZID=Asia/Yekaterinburg:20270313T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:445d0e6401d06494@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T093500
+DTEND;TZID=Asia/Yekaterinburg:20270320T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:60f9a0d1d17b1e70@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T093500
+DTEND;TZID=Asia/Yekaterinburg:20270327T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6208bf90c94c5612@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T093500
+DTEND;TZID=Asia/Yekaterinburg:20270403T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8b024aded6322efd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T093500
+DTEND;TZID=Asia/Yekaterinburg:20270410T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c7b79036d8a8981a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270417T093500
+DTEND;TZID=Asia/Yekaterinburg:20270417T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:0b03ca37eb3225e3@uust-schedule
@@ -352,6 +460,116 @@ LOCATION:6-419\, Корпус 6
 DESCRIPTION:ПРО-АН-302Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:c4efa2b43dfc2b97@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270206T113500
+DTEND;TZID=Asia/Yekaterinburg:20270206T125500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6d553c81b5b0f0cf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T113500
+DTEND;TZID=Asia/Yekaterinburg:20270213T125500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d5dfc4e3cb5fe017@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T113500
+DTEND;TZID=Asia/Yekaterinburg:20270220T125500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6e938284d2e8c3d8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T113500
+DTEND;TZID=Asia/Yekaterinburg:20270306T125500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aeec299cda348793@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T113500
+DTEND;TZID=Asia/Yekaterinburg:20270313T125500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ffe55678244e1619@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T113500
+DTEND;TZID=Asia/Yekaterinburg:20270410T125500
+SUMMARY:Методы оптимизации (практика)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed02af8cc8bb829@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270417T113500
+DTEND;TZID=Asia/Yekaterinburg:20270417T125500
+SUMMARY:Методы оптимизации (практика)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fd4845fc4ac5d3f9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T113500
+DTEND;TZID=Asia/Yekaterinburg:20270424T125500
+SUMMARY:Методы оптимизации (практика)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7a24d57f94d84ba2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T113500
+DTEND;TZID=Asia/Yekaterinburg:20270227T125500
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ea4c80c847c9247a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T113500
+DTEND;TZID=Asia/Yekaterinburg:20270320T125500
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:db0de28a2a00c074@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T113500
+DTEND;TZID=Asia/Yekaterinburg:20270327T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c2f170e61e347992@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T113500
+DTEND;TZID=Asia/Yekaterinburg:20270403T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:c3c0369f27d8d47d@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261010T131000
@@ -469,5 +687,383 @@ SUMMARY:Компьютерное моделирование (экзамен
 LOCATION:6-416\, Корпус 6
 DESCRIPTION:ПРО-АН-302Б\n4 пара\nНачало экзамена в
   13:00
+END:VEVENT
+BEGIN:VEVENT
+UID:28c80a70a6513264@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270206T131000
+DTEND;TZID=Asia/Yekaterinburg:20270206T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f3982b77a02d4354@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T131000
+DTEND;TZID=Asia/Yekaterinburg:20270213T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:40e835a08f6f7a5c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T131000
+DTEND;TZID=Asia/Yekaterinburg:20270220T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d6dc46dad8fd0cc8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T131000
+DTEND;TZID=Asia/Yekaterinburg:20270306T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:77936679cdda0f78@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T131000
+DTEND;TZID=Asia/Yekaterinburg:20270313T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c9a9b80aaa127fdd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T131000
+DTEND;TZID=Asia/Yekaterinburg:20270327T143000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:11c2f15707bf8b53@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T131000
+DTEND;TZID=Asia/Yekaterinburg:20270227T143000
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:efc5ab9cbe232286@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T131000
+DTEND;TZID=Asia/Yekaterinburg:20270320T143000
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4fb7a6c4b329340e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T131000
+DTEND;TZID=Asia/Yekaterinburg:20270403T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bea432f53ff0fc14@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T131000
+DTEND;TZID=Asia/Yekaterinburg:20270410T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f87971f6d5c73993@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270417T131000
+DTEND;TZID=Asia/Yekaterinburg:20270417T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c9d893d8b0d4ee8b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T131000
+DTEND;TZID=Asia/Yekaterinburg:20270424T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:45d651187af25464@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270508T131000
+DTEND;TZID=Asia/Yekaterinburg:20270508T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c7894dd915543225@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270515T131000
+DTEND;TZID=Asia/Yekaterinburg:20270515T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:95f4334f7f05f0b1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T151000
+DTEND;TZID=Asia/Yekaterinburg:20270213T163000
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b37eef86d414a77d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T151000
+DTEND;TZID=Asia/Yekaterinburg:20270220T163000
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:95644aa33de7a067@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T151000
+DTEND;TZID=Asia/Yekaterinburg:20270306T163000
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:59c58f6fb04acf12@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T151000
+DTEND;TZID=Asia/Yekaterinburg:20270313T163000
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f22a87ced904c1b2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T151000
+DTEND;TZID=Asia/Yekaterinburg:20270327T163000
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:36754c357133645b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T151000
+DTEND;TZID=Asia/Yekaterinburg:20270227T163000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d3eccf2b8aab9bb6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T151000
+DTEND;TZID=Asia/Yekaterinburg:20270320T163000
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ebcc1dec75b128f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T151000
+DTEND;TZID=Asia/Yekaterinburg:20270403T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2ee0a2d0ee7527f9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T151000
+DTEND;TZID=Asia/Yekaterinburg:20270410T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cb86455b1d0b78ab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270417T151000
+DTEND;TZID=Asia/Yekaterinburg:20270417T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4c718f7325a6b584@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T151000
+DTEND;TZID=Asia/Yekaterinburg:20270424T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8c5a3bfbd9fb5a3f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270508T151000
+DTEND;TZID=Asia/Yekaterinburg:20270508T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d0651d0b1689b9c9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270515T151000
+DTEND;TZID=Asia/Yekaterinburg:20270515T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b4f9f89a2d459b15@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T164500
+DTEND;TZID=Asia/Yekaterinburg:20270213T180500
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3c7955a321ac1495@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T164500
+DTEND;TZID=Asia/Yekaterinburg:20270220T180500
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fb277c9bc7599707@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T164500
+DTEND;TZID=Asia/Yekaterinburg:20270306T180500
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a9b2f39a0ef7008e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T164500
+DTEND;TZID=Asia/Yekaterinburg:20270313T180500
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:14709aca27ec9737@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T164500
+DTEND;TZID=Asia/Yekaterinburg:20270327T180500
+SUMMARY:Компьютерное моделирование (лаб.)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2a591dcd4f659194@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T164500
+DTEND;TZID=Asia/Yekaterinburg:20270227T180500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0101a8e3808cd6c3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T164500
+DTEND;TZID=Asia/Yekaterinburg:20270320T180500
+SUMMARY:Компьютерное моделирование (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:df708ce0a74ea0a3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T164500
+DTEND;TZID=Asia/Yekaterinburg:20270403T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b1f9a25dcadacc5f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T164500
+DTEND;TZID=Asia/Yekaterinburg:20270410T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:62ccace15f759855@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270417T164500
+DTEND;TZID=Asia/Yekaterinburg:20270417T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6decbad8805f620c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T164500
+DTEND;TZID=Asia/Yekaterinburg:20270424T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1e32d9cfd419ee35@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270508T164500
+DTEND;TZID=Asia/Yekaterinburg:20270508T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f8d02bef9fe9a17e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270515T164500
+DTEND;TZID=Asia/Yekaterinburg:20270515T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n6 пара
 END:VEVENT
 END:VCALENDAR

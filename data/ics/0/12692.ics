@@ -3518,6 +3518,86 @@ LOCATION:7-401\, Корпус 7
 DESCRIPTION:Нургаянова Ольга Сергеевна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:fe05ddc4233107aa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T113500
+DTEND;TZID=Asia/Yekaterinburg:20270218T125500
+SUMMARY:Философия (лекция)
+LOCATION:605\, Корпус 9
+DESCRIPTION:Багаутдинов Айрат Маратович\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:ca6e85495c30c69f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T113500
+DTEND;TZID=Asia/Yekaterinburg:20270225T125500
+SUMMARY:Философия (лекция)
+LOCATION:605\, Корпус 9
+DESCRIPTION:Багаутдинов Айрат Маратович\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:601597d984409603@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T113500
+DTEND;TZID=Asia/Yekaterinburg:20270304T125500
+SUMMARY:Философия (лекция)
+LOCATION:605\, Корпус 9
+DESCRIPTION:Багаутдинов Айрат Маратович\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:76260fd0f45cc8a7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T113500
+DTEND;TZID=Asia/Yekaterinburg:20270311T125500
+SUMMARY:Философия (лекция)
+LOCATION:605\, Корпус 9
+DESCRIPTION:Багаутдинов Айрат Маратович\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:96c0152c0895acaa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T113500
+DTEND;TZID=Asia/Yekaterinburg:20270318T125500
+SUMMARY:Философия (лекция)
+LOCATION:605\, Корпус 9
+DESCRIPTION:Багаутдинов Айрат Маратович\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:8af4b25988bb6152@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T113500
+DTEND;TZID=Asia/Yekaterinburg:20270325T125500
+SUMMARY:Философия (лекция)
+LOCATION:605\, Корпус 9
+DESCRIPTION:Багаутдинов Айрат Маратович\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:62f59e05ec74c622@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T113500
+DTEND;TZID=Asia/Yekaterinburg:20270401T125500
+SUMMARY:Философия (лекция)
+LOCATION:605\, Корпус 9
+DESCRIPTION:Багаутдинов Айрат Маратович\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:f09e802204419058@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T113500
+DTEND;TZID=Asia/Yekaterinburg:20270408T125500
+SUMMARY:Философия (лекция)
+LOCATION:605\, Корпус 9
+DESCRIPTION:Багаутдинов Айрат Маратович\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
 UID:6a4bcaa6659d0fbd@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260903T131000

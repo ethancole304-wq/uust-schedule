@@ -387,6 +387,17 @@ LOCATION:6-513\, Корпус 6
 DESCRIPTION:ИКТ-533Бз\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:e56fea4f83af424c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T113500
+DTEND;TZID=Asia/Yekaterinburg:20270202T125500
+SUMMARY:Основы квантовой криптографии (лекц
+ ия)
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-304Бз\n3 пара\nначало собрания в 11
+ .00
+END:VEVENT
+BEGIN:VEVENT
 UID:8af78937dec8fbb9@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261013T113500
@@ -405,6 +416,17 @@ SUMMARY:Информационная безопасность волоко
  нно-оптических систем передачи (лекция)
 LOCATION:6-513\, Корпус 6
 DESCRIPTION:ИКТ-533Бз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ec2fc9985b11c2a2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T131000
+DTEND;TZID=Asia/Yekaterinburg:20270202T143000
+SUMMARY:Основы квантовой криптографии (лекц
+ ия)
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-304Бз\n4 пара\nначало собрания в 11
+ .00
 END:VEVENT
 BEGIN:VEVENT
 UID:5cfa65ae5356beee@uust-schedule

@@ -17,6 +17,18 @@ TZNAME:+05
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:a054ad4c4b790071@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270201T080000
+DTEND;TZID=Asia/Yekaterinburg:20270201T092000
+SUMMARY:Введение в информационную безопасно
+ сть инфокоммуникационных систем (лекция
+ )
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-304Бз\n1 пара\nначало собрания в 11
+ .00
+END:VEVENT
+BEGIN:VEVENT
 UID:46f6dd121144b7ad@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270118T080000
@@ -147,6 +159,18 @@ SUMMARY:Электропитание телекоммуникационны
  х систем и устройств (практика)
 LOCATION:6-406\, Корпус 6
 DESCRIPTION:ИКТ-303Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:52044d48037565d1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270201T093500
+DTEND;TZID=Asia/Yekaterinburg:20270201T105500
+SUMMARY:Введение в информационную безопасно
+ сть инфокоммуникационных систем (лекция
+ )
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-304Бз\n2 пара\nначало собрания в 11
+ .00
 END:VEVENT
 BEGIN:VEVENT
 UID:6f5ba3a6a7421e15@uust-schedule

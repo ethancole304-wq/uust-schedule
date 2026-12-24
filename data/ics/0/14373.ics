@@ -1802,6 +1802,60 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:Ризванов Дмитрий Анварович\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:3fc41f28cc3248e0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T093500
+DTEND;TZID=Asia/Yekaterinburg:20270212T105500
+SUMMARY:Веб-технологии (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Богданов Марат Робертович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0432069bd9ab0b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T093500
+DTEND;TZID=Asia/Yekaterinburg:20270219T105500
+SUMMARY:Веб-технологии (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Богданов Марат Робертович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:85ccfacd097700cf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T093500
+DTEND;TZID=Asia/Yekaterinburg:20270226T105500
+SUMMARY:Веб-технологии (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Богданов Марат Робертович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b0b706d2fb9aade2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T093500
+DTEND;TZID=Asia/Yekaterinburg:20270305T105500
+SUMMARY:Веб-технологии (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Богданов Марат Робертович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:405362dddd72d2a1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T093500
+DTEND;TZID=Asia/Yekaterinburg:20270312T105500
+SUMMARY:Веб-технологии (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Богданов Марат Робертович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:214cdd0eff521047@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T093500
+DTEND;TZID=Asia/Yekaterinburg:20270319T105500
+SUMMARY:Веб-технологии (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Богданов Марат Робертович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:3722b480564bb1e8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261127T093500
@@ -2144,6 +2198,114 @@ LOCATION:304\, УК-3-4
 DESCRIPTION:Насырова Элина Сагитовна\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:7c484383db0d4746@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T080000
+DTEND;TZID=Asia/Yekaterinburg:20270424T092000
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4f49be4f03316e6e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T093500
+DTEND;TZID=Asia/Yekaterinburg:20270424T105500
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:386e3421794eb41f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270213T093500
+DTEND;TZID=Asia/Yekaterinburg:20270213T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d31a6eb39d85e8d3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T093500
+DTEND;TZID=Asia/Yekaterinburg:20270220T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:761c9969b1e4cb57@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T093500
+DTEND;TZID=Asia/Yekaterinburg:20270227T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:31aa962b0c13a964@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T093500
+DTEND;TZID=Asia/Yekaterinburg:20270306T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:381ba0b6ff30b889@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T093500
+DTEND;TZID=Asia/Yekaterinburg:20270313T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d36f2c36f041110f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T093500
+DTEND;TZID=Asia/Yekaterinburg:20270320T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9da84c98452fe7c5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T093500
+DTEND;TZID=Asia/Yekaterinburg:20270327T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:00c567dd666153c9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T093500
+DTEND;TZID=Asia/Yekaterinburg:20270403T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2eb138317e4c02be@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T093500
+DTEND;TZID=Asia/Yekaterinburg:20270410T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:adb89df4cff6d965@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270417T093500
+DTEND;TZID=Asia/Yekaterinburg:20270417T105500
+SUMMARY:Методы оптимизации (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:9eedd6a23e393702@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261010T093500
@@ -2259,6 +2421,71 @@ DTSTART;TZID=Asia/Yekaterinburg:20261226T113500
 DTEND;TZID=Asia/Yekaterinburg:20261226T125500
 SUMMARY:Компьютерное моделирование (лаб.)
 LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:25506e61315c6f6b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T113500
+DTEND;TZID=Asia/Yekaterinburg:20270410T125500
+SUMMARY:Методы оптимизации (практика)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0dacd119b1310667@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270417T113500
+DTEND;TZID=Asia/Yekaterinburg:20270417T125500
+SUMMARY:Методы оптимизации (практика)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5ce789cd0fede2ac@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T113500
+DTEND;TZID=Asia/Yekaterinburg:20270424T125500
+SUMMARY:Методы оптимизации (практика)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:70bc80d265483c49@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T113500
+DTEND;TZID=Asia/Yekaterinburg:20270227T125500
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e31a62b0500a13e0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T113500
+DTEND;TZID=Asia/Yekaterinburg:20270320T125500
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b68da16559de6c08@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T113500
+DTEND;TZID=Asia/Yekaterinburg:20270327T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6db1c758e816d0b2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T113500
+DTEND;TZID=Asia/Yekaterinburg:20270403T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
 DESCRIPTION:Валеев Руслан Сагитович\n3 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2379,5 +2606,203 @@ SUMMARY:Компьютерное моделирование (экзамен
 LOCATION:6-416\, Корпус 6
 DESCRIPTION:Валеев Руслан Сагитович\n4 пара\nНа
  чало экзамена в 13:00
+END:VEVENT
+BEGIN:VEVENT
+UID:740dbd24b12142e0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T131000
+DTEND;TZID=Asia/Yekaterinburg:20270227T143000
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a1c6c353e44c62c2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T131000
+DTEND;TZID=Asia/Yekaterinburg:20270320T143000
+SUMMARY:Методы оптимизации (лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:250a6cdae686210f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T131000
+DTEND;TZID=Asia/Yekaterinburg:20270403T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:137356795a502a19@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T131000
+DTEND;TZID=Asia/Yekaterinburg:20270410T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6c83dff82f625050@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270417T131000
+DTEND;TZID=Asia/Yekaterinburg:20270417T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7c46aea5e82df71e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T131000
+DTEND;TZID=Asia/Yekaterinburg:20270424T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6ecff637c644a723@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270508T131000
+DTEND;TZID=Asia/Yekaterinburg:20270508T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d3b0242fab85bde0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270515T131000
+DTEND;TZID=Asia/Yekaterinburg:20270515T143000
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b825cce7b5024e69@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T151000
+DTEND;TZID=Asia/Yekaterinburg:20270403T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:daa27c13847edc8f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T151000
+DTEND;TZID=Asia/Yekaterinburg:20270410T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aedffb35f9bd48a2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270417T151000
+DTEND;TZID=Asia/Yekaterinburg:20270417T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1ccc50baf3ca904c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T151000
+DTEND;TZID=Asia/Yekaterinburg:20270424T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f10201df547ce0b8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270508T151000
+DTEND;TZID=Asia/Yekaterinburg:20270508T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8522e2c51ce51f13@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270515T151000
+DTEND;TZID=Asia/Yekaterinburg:20270515T163000
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fb954b1c2f0aa77f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T164500
+DTEND;TZID=Asia/Yekaterinburg:20270403T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:90e9b934e4ba7e05@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T164500
+DTEND;TZID=Asia/Yekaterinburg:20270410T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ed0033ca202cb6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270417T164500
+DTEND;TZID=Asia/Yekaterinburg:20270417T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d58f9fffb01644fd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270424T164500
+DTEND;TZID=Asia/Yekaterinburg:20270424T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0793436f99d07101@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270508T164500
+DTEND;TZID=Asia/Yekaterinburg:20270508T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aaffb3d0072c6a91@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270515T164500
+DTEND;TZID=Asia/Yekaterinburg:20270515T180500
+SUMMARY:Управление программными проектами (
+ лаб.)
+LOCATION:6-419\, Корпус 6
+DESCRIPTION:Валеев Руслан Сагитович\n6 пара
 END:VEVENT
 END:VCALENDAR
