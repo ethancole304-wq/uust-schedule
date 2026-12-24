@@ -1362,6 +1362,86 @@ LOCATION:6-303а\, Корпус 6
 DESCRIPTION:ПРО-АН-104Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:26a7a4798f96963e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T131000
+DTEND;TZID=Asia/Yekaterinburg:20270210T143000
+SUMMARY:Имитационное моделирование процесс
+ ов и систем (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-306Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cf73c630479be0f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T131000
+DTEND;TZID=Asia/Yekaterinburg:20270217T143000
+SUMMARY:Имитационное моделирование процесс
+ ов и систем (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-306Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5c8876c90c4e7701@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T131000
+DTEND;TZID=Asia/Yekaterinburg:20270224T143000
+SUMMARY:Имитационное моделирование процесс
+ ов и систем (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-306Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2d3607261fbc1b55@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T131000
+DTEND;TZID=Asia/Yekaterinburg:20270303T143000
+SUMMARY:Имитационное моделирование процесс
+ ов и систем (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-306Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a6f68da8596c6a7f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T131000
+DTEND;TZID=Asia/Yekaterinburg:20270310T143000
+SUMMARY:Имитационное моделирование процесс
+ ов и систем (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-306Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2d27503afc8df3b2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T131000
+DTEND;TZID=Asia/Yekaterinburg:20270317T143000
+SUMMARY:Имитационное моделирование процесс
+ ов и систем (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-306Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3aedb29a79cfd1ea@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T131000
+DTEND;TZID=Asia/Yekaterinburg:20270324T143000
+SUMMARY:Имитационное моделирование процесс
+ ов и систем (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-306Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:565eadccb2182c8d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T131000
+DTEND;TZID=Asia/Yekaterinburg:20270331T143000
+SUMMARY:Имитационное моделирование процесс
+ ов и систем (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-306Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:c35db44245764b80@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261216T131000

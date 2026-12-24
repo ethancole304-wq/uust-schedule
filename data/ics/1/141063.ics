@@ -17,6 +17,56 @@ TZNAME:+05
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:5fc7a0f488f2a912@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T113500
+DTEND;TZID=Asia/Yekaterinburg:20270208T125500
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:38483c81557cf365@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T113500
+DTEND;TZID=Asia/Yekaterinburg:20270215T125500
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8e96dbb79e7409bd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
+DTEND;TZID=Asia/Yekaterinburg:20270301T125500
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:063b83d6404c83f1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T113500
+DTEND;TZID=Asia/Yekaterinburg:20270315T125500
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4e5349a1c4b5cb53@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T113500
+DTEND;TZID=Asia/Yekaterinburg:20270322T125500
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:95ba4a975471ad64@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260921T113500
@@ -425,6 +475,76 @@ SUMMARY:Основы современных цифровых техноло
  гий и искусственного интеллекта (лекция)
 LOCATION:6-305\, Корпус 6
 DESCRIPTION:ИСТ-101Бз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:df722297359dba7e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T093500
+DTEND;TZID=Asia/Yekaterinburg:20270202T105500
+SUMMARY:Базы данных\, знаний и хранилища данн
+ ых (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-АДМО-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:990af62f20be85f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T093500
+DTEND;TZID=Asia/Yekaterinburg:20270209T105500
+SUMMARY:Базы данных\, знаний и хранилища данн
+ ых (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-АДМО-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5f95b073d24df8d4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T093500
+DTEND;TZID=Asia/Yekaterinburg:20270216T105500
+SUMMARY:Базы данных\, знаний и хранилища данн
+ ых (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-АДМО-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f38fa46c17a66de5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T093500
+DTEND;TZID=Asia/Yekaterinburg:20270302T105500
+SUMMARY:Базы данных\, знаний и хранилища данн
+ ых (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-АДМО-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b4e764bb3bdc1ab4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T093500
+DTEND;TZID=Asia/Yekaterinburg:20270316T105500
+SUMMARY:Базы данных\, знаний и хранилища данн
+ ых (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-АДМО-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d29caeffa743975a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T093500
+DTEND;TZID=Asia/Yekaterinburg:20270323T105500
+SUMMARY:Базы данных\, знаний и хранилища данн
+ ых (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-АДМО-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:40e7bf4b5c4378b4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T093500
+DTEND;TZID=Asia/Yekaterinburg:20270330T105500
+SUMMARY:Базы данных\, знаний и хранилища данн
+ ых (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-АДМО-401Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1de2afdc195d3b6e@uust-schedule
@@ -1215,6 +1335,60 @@ LOCATION:4-127\, Корпус 4
 DESCRIPTION:ПИШ-ИТ-203Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:f2b24cb71f1c5314@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T131000
+DTEND;TZID=Asia/Yekaterinburg:20270210T143000
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7efdd2f51b042dde@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T131000
+DTEND;TZID=Asia/Yekaterinburg:20270217T143000
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:83acfbb0b8e7dd1a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T131000
+DTEND;TZID=Asia/Yekaterinburg:20270224T143000
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8e583bbd0f14ea8e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T131000
+DTEND;TZID=Asia/Yekaterinburg:20270303T143000
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a1cded9a47763d0e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T131000
+DTEND;TZID=Asia/Yekaterinburg:20270310T143000
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6796e838375d1961@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T131000
+DTEND;TZID=Asia/Yekaterinburg:20270317T143000
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:b4e0266de7e17093@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261111T151000
@@ -1626,6 +1800,86 @@ LOCATION:6-304\, Корпус 6
 DESCRIPTION:ИСТ-АДМО-401Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:a65a79f694059856@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270204T131000
+DTEND;TZID=Asia/Yekaterinburg:20270204T143000
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5ec0a9f117e520a6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T131000
+DTEND;TZID=Asia/Yekaterinburg:20270211T143000
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5ad4bc25abd7bee0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T131000
+DTEND;TZID=Asia/Yekaterinburg:20270218T143000
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:15c1a4069f7b380b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T131000
+DTEND;TZID=Asia/Yekaterinburg:20270225T143000
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:816a8baee02b1450@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T131000
+DTEND;TZID=Asia/Yekaterinburg:20270304T143000
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fb234daf3703f444@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T131000
+DTEND;TZID=Asia/Yekaterinburg:20270311T143000
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:eed442d277ce1eef@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T131000
+DTEND;TZID=Asia/Yekaterinburg:20270318T143000
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2b0448a6e3c49ac1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T131000
+DTEND;TZID=Asia/Yekaterinburg:20270325T143000
+SUMMARY:Администрирование информационных с
+ истем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:3adf7c8c32ac6e43@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261008T151000
@@ -1654,6 +1908,60 @@ SUMMARY:Языки и методы программирования (лаб
  .)
 LOCATION:6-309\, Корпус 6
 DESCRIPTION:ИСТ-101Бз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:51c5fb607d84dd3b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T093500
+DTEND;TZID=Asia/Yekaterinburg:20270205T105500
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4837b89ca7070fb3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T093500
+DTEND;TZID=Asia/Yekaterinburg:20270212T105500
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:710cd4066e715343@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T093500
+DTEND;TZID=Asia/Yekaterinburg:20270219T105500
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:136e2e01bb43f518@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T093500
+DTEND;TZID=Asia/Yekaterinburg:20270226T105500
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2e36d7d662d1a93a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T093500
+DTEND;TZID=Asia/Yekaterinburg:20270305T105500
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab687a693ba1772@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T093500
+DTEND;TZID=Asia/Yekaterinburg:20270312T105500
+SUMMARY:Разработка веб-приложений (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c717a37e8a7c10c2@uust-schedule

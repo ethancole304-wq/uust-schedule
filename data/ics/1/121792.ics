@@ -53,6 +53,60 @@ LOCATION:7-206\, Корпус 7
 DESCRIPTION:ПРО-404Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:34498b1ffce88010@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T131000
+DTEND;TZID=Asia/Yekaterinburg:20270208T143000
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d84f823a9db345f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T131000
+DTEND;TZID=Asia/Yekaterinburg:20270215T143000
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5287edb654abbecc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T131000
+DTEND;TZID=Asia/Yekaterinburg:20270301T143000
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:156a804a9afa351c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T131000
+DTEND;TZID=Asia/Yekaterinburg:20270315T143000
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3ad0019c702a1da1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T131000
+DTEND;TZID=Asia/Yekaterinburg:20270322T143000
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:288a39a1cb852c56@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T131000
+DTEND;TZID=Asia/Yekaterinburg:20270329T143000
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:5fefd8b1395b5672@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260929T113500
@@ -603,6 +657,96 @@ SUMMARY:Теория вероятностей и математическа
  я статистика (лаб.)
 LOCATION:6-417\, Корпус 6
 DESCRIPTION:ПРО-308Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5760560ad9835316@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T113500
+DTEND;TZID=Asia/Yekaterinburg:20270212T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-308Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2aadde2ec3acf1c3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T113500
+DTEND;TZID=Asia/Yekaterinburg:20270219T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-308Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d898dee3af8618e2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T113500
+DTEND;TZID=Asia/Yekaterinburg:20270226T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-308Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e73b72dd974212d6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T113500
+DTEND;TZID=Asia/Yekaterinburg:20270305T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-308Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6fceaec798acd093@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T113500
+DTEND;TZID=Asia/Yekaterinburg:20270312T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-308Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0f97fadd04ea4087@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T113500
+DTEND;TZID=Asia/Yekaterinburg:20270319T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-308Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fda264bba7a21213@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T113500
+DTEND;TZID=Asia/Yekaterinburg:20270326T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-308Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8ed931793faf58a8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T113500
+DTEND;TZID=Asia/Yekaterinburg:20270402T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-308Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:800dd9afea1d743c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T113500
+DTEND;TZID=Asia/Yekaterinburg:20270409T125500
+SUMMARY:Управление программными проектами (
+ лекция)
+LOCATION:7-206\, Корпус 7
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:506667070bd36bf8@uust-schedule

@@ -1438,6 +1438,86 @@ LOCATION:6-415\, Корпус 6
 DESCRIPTION:МО-304Б\n1 пара\nНачало экзамена в 9:00
 END:VEVENT
 BEGIN:VEVENT
+UID:dd616fa1e89dd93b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T093500
+DTEND;TZID=Asia/Yekaterinburg:20270212T105500
+SUMMARY:ERP системы управления производством 
+ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1fb15dd5f6cf926f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T093500
+DTEND;TZID=Asia/Yekaterinburg:20270219T105500
+SUMMARY:ERP системы управления производством 
+ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:54ab1128ea30de12@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T093500
+DTEND;TZID=Asia/Yekaterinburg:20270226T105500
+SUMMARY:ERP системы управления производством 
+ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:82c8bdbce45eed93@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T093500
+DTEND;TZID=Asia/Yekaterinburg:20270305T105500
+SUMMARY:ERP системы управления производством 
+ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:97f437065a01940c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T093500
+DTEND;TZID=Asia/Yekaterinburg:20270312T105500
+SUMMARY:ERP системы управления производством 
+ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c6083fc9a4808127@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T093500
+DTEND;TZID=Asia/Yekaterinburg:20270319T105500
+SUMMARY:ERP системы управления производством 
+ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:760b347eaf378417@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T093500
+DTEND;TZID=Asia/Yekaterinburg:20270326T105500
+SUMMARY:ERP системы управления производством 
+ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9dbb58d5446aac2a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T093500
+DTEND;TZID=Asia/Yekaterinburg:20270402T105500
+SUMMARY:ERP системы управления производством 
+ (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:b72e6441a642127e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270129T093500

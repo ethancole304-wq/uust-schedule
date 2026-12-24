@@ -438,6 +438,18 @@ LOCATION:6-403в\, Корпус 6
 DESCRIPTION:ИКТС-302С\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:15872b8665ca8c54@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T093500
+DTEND;TZID=Asia/Yekaterinburg:20270126T105500
+SUMMARY:Преддипломная практика (преддипломн
+ ая практика) (производственная/учебная/п
+ реддипломная практика)
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n2 пара\nначало собрания в 11
+ .00
+END:VEVENT
+BEGIN:VEVENT
 UID:cb6ebb8003c2b8e2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260908T093500
@@ -882,6 +894,17 @@ LOCATION:6-517\, Корпус 6
 DESCRIPTION:ИКТ-402Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:31ca87c682f8b746@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T151000
+DTEND;TZID=Asia/Yekaterinburg:20270203T163000
+SUMMARY:Технологии обработки мультимедийны
+ х данных (практика)
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-401Бз\n5 пара\nначало собрания в 11
+ .00
+END:VEVENT
+BEGIN:VEVENT
 UID:4309743bb9e4976f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270113T164500
@@ -901,6 +924,17 @@ SUMMARY:Технологии обработки мультимедийны
  х данных (лекция)
 LOCATION:6-517\, Корпус 6
 DESCRIPTION:ИКТ-402Бз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c8eaf04e241304@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T164500
+DTEND;TZID=Asia/Yekaterinburg:20270203T180500
+SUMMARY:Технологии обработки мультимедийны
+ х данных (практика)
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-401Бз\n6 пара\nначало собрания в 11
+ .00
 END:VEVENT
 BEGIN:VEVENT
 UID:3af69bfebb95dbd8@uust-schedule
@@ -1120,6 +1154,17 @@ LOCATION:6-513\, Корпус 6
 DESCRIPTION:ИКТ-535С\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:91e9c31be62a296c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270204T131000
+DTEND;TZID=Asia/Yekaterinburg:20270204T143000
+SUMMARY:Технологии обработки мультимедийны
+ х данных (практика)
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-401Бз\n4 пара\nначало собрания в 11
+ .00
+END:VEVENT
+BEGIN:VEVENT
 UID:42b344fae13eb3d9@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261126T131000
@@ -1260,6 +1305,17 @@ LOCATION:6-512\, Корпус 6
 DESCRIPTION:ИКТ-535С\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d2ac7e4c9cb1e699@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270204T151000
+DTEND;TZID=Asia/Yekaterinburg:20270204T163000
+SUMMARY:Технологии обработки мультимедийны
+ х данных (консультация экзамена)
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-401Бз\n5 пара\nначало собрания в 11
+ .00
+END:VEVENT
+BEGIN:VEVENT
 UID:1405923f812bb60e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261119T151000
@@ -1279,6 +1335,17 @@ SUMMARY:Системы цифрового телерадиовещания
  н)
 LOCATION:6-406\, Корпус 6
 DESCRIPTION:ИКТ-533Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e79949dbdd3f58@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T093500
+DTEND;TZID=Asia/Yekaterinburg:20270205T105500
+SUMMARY:Технологии обработки мультимедийны
+ х данных (экзамен)
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-401Бз\n2 пара\nначало собрания в 11
+ .00
 END:VEVENT
 BEGIN:VEVENT
 UID:67bc3ed41336aa6d@uust-schedule

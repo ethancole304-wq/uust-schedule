@@ -437,6 +437,56 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:ПРО-307Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:2630d37f28024835@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T113500
+DTEND;TZID=Asia/Yekaterinburg:20270302T125500
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-307Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ab744fd56e67f83a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T113500
+DTEND;TZID=Asia/Yekaterinburg:20270316T125500
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-307Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:95820646e1255468@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T113500
+DTEND;TZID=Asia/Yekaterinburg:20270323T125500
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-307Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:90735cad4da42a26@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T113500
+DTEND;TZID=Asia/Yekaterinburg:20270330T125500
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-307Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:23443af1c92fc04e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T113500
+DTEND;TZID=Asia/Yekaterinburg:20270406T125500
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-307Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:1380826fc254fef8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270112T131000
@@ -492,6 +542,56 @@ UID:e6c1d5fece49ac9d@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261201T131000
 DTEND;TZID=Asia/Yekaterinburg:20261201T143000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-307Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cf60feb3193e4afb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T131000
+DTEND;TZID=Asia/Yekaterinburg:20270302T143000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-307Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bff55afe80daa38e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T131000
+DTEND;TZID=Asia/Yekaterinburg:20270316T143000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-307Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:55d40f626213c233@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T131000
+DTEND;TZID=Asia/Yekaterinburg:20270323T143000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-307Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1c9698e75d213041@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T131000
+DTEND;TZID=Asia/Yekaterinburg:20270330T143000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-307Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6b901d83c861779c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T131000
+DTEND;TZID=Asia/Yekaterinburg:20270406T143000
 SUMMARY:Основы машинного обучения и анализ д
  анных (лаб.)
 LOCATION:6-313\, Корпус 6

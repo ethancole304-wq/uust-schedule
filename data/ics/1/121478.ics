@@ -1969,6 +1969,86 @@ DESCRIPTION:ПРО-209Б\n1 пара\nНачало экзамена в 09:0
  0 ч
 END:VEVENT
 BEGIN:VEVENT
+UID:484eebe413b23194@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T080000
+DTEND;TZID=Asia/Yekaterinburg:20270212T092000
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d22d4f4c1770831a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T080000
+DTEND;TZID=Asia/Yekaterinburg:20270219T092000
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ce95cd3cdea507a8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T080000
+DTEND;TZID=Asia/Yekaterinburg:20270226T092000
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ade3dc11a17a59b8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T080000
+DTEND;TZID=Asia/Yekaterinburg:20270305T092000
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a795c6da649446e8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T080000
+DTEND;TZID=Asia/Yekaterinburg:20270312T092000
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e7f7c5a15909c6f6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T080000
+DTEND;TZID=Asia/Yekaterinburg:20270319T092000
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:909cf0c7face0d92@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T080000
+DTEND;TZID=Asia/Yekaterinburg:20270326T092000
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:80eaff1eaaa8530f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T080000
+DTEND;TZID=Asia/Yekaterinburg:20270402T092000
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:5722e8d7b5939f5b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261127T093500

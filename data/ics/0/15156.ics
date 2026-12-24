@@ -381,15 +381,6 @@ DESCRIPTION:Котельников Виталий Александрови
  ч\n6 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:807f36912a4477dc@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261224T164500
-DTEND;TZID=Asia/Yekaterinburg:20261224T180500
-SUMMARY:Методы анализа данных (лаб.)
-LOCATION:Асинхронно
-DESCRIPTION:Сазонова Екатерина Юрьевна\n6 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:a902cf93becfb5dd@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261217T164500
@@ -422,15 +413,6 @@ DESCRIPTION:Котельников Виталий Александрови
  ч\n7 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:69fa66c27794b7d2@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261224T182000
-DTEND;TZID=Asia/Yekaterinburg:20261224T194000
-SUMMARY:Методы анализа данных (лаб.)
-LOCATION:Асинхронно
-DESCRIPTION:Сазонова Екатерина Юрьевна\n7 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:74155dbf8a59e4cf@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261224T195500
@@ -449,6 +431,24 @@ SUMMARY:Философия\, логика и методология нау
  ки (практика)
 LOCATION:Асинхронно
 DESCRIPTION:Хазиев Зия Анварович\n9 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fee168075246b7cd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T164500
+DTEND;TZID=Asia/Yekaterinburg:20261225T180500
+SUMMARY:Методы анализа данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Сазонова Екатерина Юрьевна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9eab6d180bec348e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T182000
+DTEND;TZID=Asia/Yekaterinburg:20261225T194000
+SUMMARY:Методы анализа данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Сазонова Екатерина Юрьевна\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:e21fa47143020520@uust-schedule

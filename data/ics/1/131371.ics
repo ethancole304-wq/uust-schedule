@@ -77,6 +77,16 @@ LOCATION:6-515\, Корпус 6
 DESCRIPTION:ИКТ-533Бз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:499f80a88d6cdaa5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T113500
+DTEND;TZID=Asia/Yekaterinburg:20270125T125500
+SUMMARY:Информационная безопасность волоко
+ нно-оптических систем передачи (лекция)
+LOCATION:6-513\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:fbcfecca207fbb42@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260907T113500
@@ -147,6 +157,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261102T125500
 SUMMARY:Сети и телекоммуникации (лекция)
 LOCATION:7-404\, Корпус 7
 DESCRIPTION:ПИ-209Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:59bbe6a0f4134010@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T131000
+DTEND;TZID=Asia/Yekaterinburg:20270125T143000
+SUMMARY:Информационная безопасность волоко
+ нно-оптических систем передачи (лекция)
+LOCATION:6-513\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:390f0501666fe803@uust-schedule
@@ -357,6 +377,16 @@ LOCATION:6-513\, Корпус 6
 DESCRIPTION:ИКТ-401Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:46fe0f8811d75bf9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T113500
+DTEND;TZID=Asia/Yekaterinburg:20270126T125500
+SUMMARY:Информационная безопасность волоко
+ нно-оптических систем передачи (лекция)
+LOCATION:6-513\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:8af78937dec8fbb9@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261013T113500
@@ -365,6 +395,16 @@ SUMMARY:Системы многоканальной связи специа
  льного назначения (лаб.)
 LOCATION:6-403б\, Корпус 6
 DESCRIPTION:ИКТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:524c99da0e65bda1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T131000
+DTEND;TZID=Asia/Yekaterinburg:20270126T143000
+SUMMARY:Информационная безопасность волоко
+ нно-оптических систем передачи (лекция)
+LOCATION:6-513\, Корпус 6
+DESCRIPTION:ИКТ-533Бз\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:5cfa65ae5356beee@uust-schedule
@@ -1412,6 +1452,18 @@ SUMMARY:Оптические системы передачи (практи
  ка)
 LOCATION:6-513\, Корпус 6
 DESCRIPTION:ИКТ-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1d4f5acf2fb6feec@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T151000
+DTEND;TZID=Asia/Yekaterinburg:20270211T163000
+SUMMARY:Производственная практика 1 (научно-
+ исследовательская работа) (производстве
+ нная/учебная/преддипломная практика)
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-401Бз\n5 пара\nначало собрания в 14
+ .30
 END:VEVENT
 BEGIN:VEVENT
 UID:17f756cccfe73c14@uust-schedule

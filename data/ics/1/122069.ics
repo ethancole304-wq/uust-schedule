@@ -137,6 +137,56 @@ LOCATION:1-112\, Корпус 1
 DESCRIPTION:СТС-302С\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:68fb8dee0e66bc39@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
+DTEND;TZID=Asia/Yekaterinburg:20270301T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a96371b2d8943ed1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T113500
+DTEND;TZID=Asia/Yekaterinburg:20270315T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7cffb9cfb157c7a9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T113500
+DTEND;TZID=Asia/Yekaterinburg:20270329T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a8ac0b5c7bd734df@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T113500
+DTEND;TZID=Asia/Yekaterinburg:20270412T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2536fa1402939e0d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270426T113500
+DTEND;TZID=Asia/Yekaterinburg:20270426T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:c82e46224d1946e8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261109T113500
@@ -299,6 +349,56 @@ SUMMARY:Архитектура вычислительных систем\,
 LOCATION:404\, Корпус 9
 DESCRIPTION:ФИИТ-301Б\n4 пара\nНачало консультаци
  и в 13:00
+END:VEVENT
+BEGIN:VEVENT
+UID:b79a662535324839@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T131000
+DTEND;TZID=Asia/Yekaterinburg:20270301T143000
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:913081d4a3ddeb3c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T131000
+DTEND;TZID=Asia/Yekaterinburg:20270315T143000
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:946ba4445e42bee5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T131000
+DTEND;TZID=Asia/Yekaterinburg:20270329T143000
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:29909ec3787b2a87@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T131000
+DTEND;TZID=Asia/Yekaterinburg:20270412T143000
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:81bf512f6a5bd103@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270426T131000
+DTEND;TZID=Asia/Yekaterinburg:20270426T143000
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:40367343d9ccbb4e@uust-schedule
@@ -474,6 +574,102 @@ DESCRIPTION:МО-402Б\n5 пара\nНачало консультации
  в 15:00
 END:VEVENT
 BEGIN:VEVENT
+UID:a3fc091574dae034@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T151000
+DTEND;TZID=Asia/Yekaterinburg:20270322T163000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bd02358f11e6957a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T151000
+DTEND;TZID=Asia/Yekaterinburg:20270405T163000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5687e5d489e1e775@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270419T151000
+DTEND;TZID=Asia/Yekaterinburg:20270419T163000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f64a94696344c6b9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T151000
+DTEND;TZID=Asia/Yekaterinburg:20270215T163000
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c06ca26f38d2c0db@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T151000
+DTEND;TZID=Asia/Yekaterinburg:20270301T163000
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:78b3c8f1ae02c68b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T151000
+DTEND;TZID=Asia/Yekaterinburg:20270315T163000
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fc9a4c6875853224@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T151000
+DTEND;TZID=Asia/Yekaterinburg:20270329T163000
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:910f07820786dd6c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T151000
+DTEND;TZID=Asia/Yekaterinburg:20270412T163000
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ea9b896e57ced791@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270426T151000
+DTEND;TZID=Asia/Yekaterinburg:20270426T163000
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:d81dad4781dc8c14@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260928T151000
@@ -602,6 +798,102 @@ SUMMARY:Администрирование информационных с
  истем (практика)
 LOCATION:6-307\, Корпус 6
 DESCRIPTION:ПРО-404Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:65f60da9b4b49955@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T164500
+DTEND;TZID=Asia/Yekaterinburg:20270322T180500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7c5dd5cc9b6cb022@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T164500
+DTEND;TZID=Asia/Yekaterinburg:20270405T180500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8631a69edf989a06@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270419T164500
+DTEND;TZID=Asia/Yekaterinburg:20270419T180500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:33e11dac47d17f47@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T164500
+DTEND;TZID=Asia/Yekaterinburg:20270215T180500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ab831719dd6a4a1e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T164500
+DTEND;TZID=Asia/Yekaterinburg:20270301T180500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:158a018db6fffe28@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T164500
+DTEND;TZID=Asia/Yekaterinburg:20270315T180500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2902a5e1b35b2426@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T164500
+DTEND;TZID=Asia/Yekaterinburg:20270329T180500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:487fce4df39fbaf4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T164500
+DTEND;TZID=Asia/Yekaterinburg:20270412T180500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:de054019308aab42@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270426T164500
+DTEND;TZID=Asia/Yekaterinburg:20270426T180500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:26b5ab136c43d075@uust-schedule
@@ -2360,6 +2652,106 @@ LOCATION:106\, Корпус 9
 DESCRIPTION:СТС-302С\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:225b2571d5fdf076@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T113500
+DTEND;TZID=Asia/Yekaterinburg:20270217T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ecb0ab0a07dca404@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T113500
+DTEND;TZID=Asia/Yekaterinburg:20270224T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e1873c723f9b13ea@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T113500
+DTEND;TZID=Asia/Yekaterinburg:20270303T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9545fadecd8fb154@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T113500
+DTEND;TZID=Asia/Yekaterinburg:20270310T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a1de205eada7be20@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T113500
+DTEND;TZID=Asia/Yekaterinburg:20270317T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:767b923af4ffe4c8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T113500
+DTEND;TZID=Asia/Yekaterinburg:20270324T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bbbf791ad35fb839@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T113500
+DTEND;TZID=Asia/Yekaterinburg:20270331T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9c931de727a4f7e6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270421T113500
+DTEND;TZID=Asia/Yekaterinburg:20270421T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:7-405\, Корпус 7
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:02444623fb4dac4e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T113500
+DTEND;TZID=Asia/Yekaterinburg:20270407T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:308\, Корпус 9
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f78360fb27c175dd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270414T113500
+DTEND;TZID=Asia/Yekaterinburg:20270414T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:308\, Корпус 9
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:aaea1755e4bcacfc@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261202T131000
@@ -2485,6 +2877,134 @@ SUMMARY:Архитектура информационно-вычислит
  ратно-программные комплексы (практика)
 LOCATION:505\, Корпус 9
 DESCRIPTION:СТС-302С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f77325ea7d275017@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T131000
+DTEND;TZID=Asia/Yekaterinburg:20270407T143000
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:308\, Корпус 9
+DESCRIPTION:ФИИТ-301Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:35708d5f6fd1051d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270414T131000
+DTEND;TZID=Asia/Yekaterinburg:20270414T143000
+SUMMARY:Основы компьютерного инжиниринга (л
+ екция)
+LOCATION:308\, Корпус 9
+DESCRIPTION:ФИИТ-301Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4998727544081410@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T131000
+DTEND;TZID=Asia/Yekaterinburg:20270224T143000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лекция
+ )
+LOCATION:409\, Корпус 9
+DESCRIPTION:МО-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:27e7f00dd14191d8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T131000
+DTEND;TZID=Asia/Yekaterinburg:20270303T143000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лекция
+ )
+LOCATION:409\, Корпус 9
+DESCRIPTION:МО-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d1c22d1f59d9ca1d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T131000
+DTEND;TZID=Asia/Yekaterinburg:20270310T143000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лекция
+ )
+LOCATION:409\, Корпус 9
+DESCRIPTION:МО-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1b8a6f38b4fa2f76@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T131000
+DTEND;TZID=Asia/Yekaterinburg:20270317T143000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лекция
+ )
+LOCATION:409\, Корпус 9
+DESCRIPTION:МО-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c5be33564a650d23@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T131000
+DTEND;TZID=Asia/Yekaterinburg:20270324T143000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лекция
+ )
+LOCATION:409\, Корпус 9
+DESCRIPTION:МО-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d803394e4259fa3f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T131000
+DTEND;TZID=Asia/Yekaterinburg:20270331T143000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лекция
+ )
+LOCATION:409\, Корпус 9
+DESCRIPTION:МО-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5133e56e9608a69d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T131000
+DTEND;TZID=Asia/Yekaterinburg:20270210T143000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лекция
+ )
+LOCATION:106\, Корпус 9
+DESCRIPTION:МО-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:547ca77a5357af70@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T131000
+DTEND;TZID=Asia/Yekaterinburg:20270217T143000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лекция
+ )
+LOCATION:106\, Корпус 9
+DESCRIPTION:МО-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a69fe28ea5225e18@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T151000
+DTEND;TZID=Asia/Yekaterinburg:20270407T163000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5ce8b4bfb3e40795@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270421T151000
+DTEND;TZID=Asia/Yekaterinburg:20270421T163000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:bef3768f2f9561c7@uust-schedule
@@ -2640,6 +3160,26 @@ SUMMARY:Системы обработки данных в организа
 LOCATION:304\, Корпус 9
 DESCRIPTION:СТС-302С\n5 пара\nНачало консультации
   в 15:00
+END:VEVENT
+BEGIN:VEVENT
+UID:40f52161d4ccf919@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T164500
+DTEND;TZID=Asia/Yekaterinburg:20270407T180500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:af162762780ade69@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270421T164500
+DTEND;TZID=Asia/Yekaterinburg:20270421T180500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:da7b664dd5e681c2@uust-schedule
@@ -3183,6 +3723,61 @@ SUMMARY:Базы данных в компьютерных симулято
  рах и играх (лекция)
 LOCATION:202\, Корпус 9
 DESCRIPTION:ФИИТ-202Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c3c5ff4c16a37adb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T093500
+DTEND;TZID=Asia/Yekaterinburg:20270408T105500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (практика
+ )
+LOCATION:302\, Корпус 9
+DESCRIPTION:СТС-401С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f9a5f889a9efffc5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T093500
+DTEND;TZID=Asia/Yekaterinburg:20270415T105500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (практика
+ )
+LOCATION:302\, Корпус 9
+DESCRIPTION:СТС-401С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6061c9bc9a166370@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270422T093500
+DTEND;TZID=Asia/Yekaterinburg:20270422T105500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (практика
+ )
+LOCATION:302\, Корпус 9
+DESCRIPTION:СТС-401С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8b0008b81334c45c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270429T093500
+DTEND;TZID=Asia/Yekaterinburg:20270429T105500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (практика
+ )
+LOCATION:302\, Корпус 9
+DESCRIPTION:СТС-401С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:639fd3bd9c8b94d3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270506T093500
+DTEND;TZID=Asia/Yekaterinburg:20270506T105500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (практика
+ )
+LOCATION:302\, Корпус 9
+DESCRIPTION:СТС-401С\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:008d2e7f78a7a43b@uust-schedule
@@ -3923,6 +4518,66 @@ LOCATION:1-108\, Корпус 1
 DESCRIPTION:ФИИТ-301Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:3305cba0b35b6d15@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270513T151000
+DTEND;TZID=Asia/Yekaterinburg:20270513T163000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8ad5b8be85e03629@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T151000
+DTEND;TZID=Asia/Yekaterinburg:20270218T163000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:МО-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6f01dafa23f000c8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T151000
+DTEND;TZID=Asia/Yekaterinburg:20270304T163000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:МО-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7a0377ed31f21bab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T151000
+DTEND;TZID=Asia/Yekaterinburg:20270318T163000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:МО-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c16e61a5ea7530c6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T151000
+DTEND;TZID=Asia/Yekaterinburg:20270401T163000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:МО-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ca6b5eaa56243c3e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T151000
+DTEND;TZID=Asia/Yekaterinburg:20270415T163000
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:МО-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:83d25e285051e16c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261008T164500
@@ -4071,6 +4726,66 @@ SUMMARY:Архитектура вычислительных систем\,
  компьютерные системы и сети (лаб.)
 LOCATION:1-108\, Корпус 1
 DESCRIPTION:ФИИТ-301Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7d8b88bc193f9ae7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270513T164500
+DTEND;TZID=Asia/Yekaterinburg:20270513T180500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dd8231b7ef8ee398@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T164500
+DTEND;TZID=Asia/Yekaterinburg:20270218T180500
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:МО-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4caf708b93fe4de2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T164500
+DTEND;TZID=Asia/Yekaterinburg:20270304T180500
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:МО-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0fcf3106de25d7d4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T164500
+DTEND;TZID=Asia/Yekaterinburg:20270318T180500
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:МО-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a407d4296f153b6a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T164500
+DTEND;TZID=Asia/Yekaterinburg:20270401T180500
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:МО-401Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aa5f808b241e2e55@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T164500
+DTEND;TZID=Asia/Yekaterinburg:20270415T180500
+SUMMARY:Системное администрирование информ
+ ационно-коммуникационных систем (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:МО-401Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3064c045c1bb653f@uust-schedule
@@ -4418,6 +5133,16 @@ LOCATION:402\, Спортзал.КФ
 DESCRIPTION:СТС-302С\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:b7e28144d7cf3aab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270514T113500
+DTEND;TZID=Asia/Yekaterinburg:20270514T125500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:304\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a16111914aeb0102@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261009T113500
@@ -4478,6 +5203,149 @@ LOCATION:1-112\, Корпус 1
 DESCRIPTION:СТС-302С\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:bfc31bffa87fe53e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270423T113500
+DTEND;TZID=Asia/Yekaterinburg:20270423T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (практика)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d9c24d04bc2519f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270430T113500
+DTEND;TZID=Asia/Yekaterinburg:20270430T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (практика)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:46e6349010682818@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270507T113500
+DTEND;TZID=Asia/Yekaterinburg:20270507T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (практика)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:31e956440f3055fe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T113500
+DTEND;TZID=Asia/Yekaterinburg:20270212T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6570e185f7aa33cc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T113500
+DTEND;TZID=Asia/Yekaterinburg:20270219T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:da7319154ee3ca5f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T113500
+DTEND;TZID=Asia/Yekaterinburg:20270226T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4b3b800a7b8056c0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T113500
+DTEND;TZID=Asia/Yekaterinburg:20270305T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ea0fcbf9a469f8c9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T113500
+DTEND;TZID=Asia/Yekaterinburg:20270312T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bd56aa917193c892@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T113500
+DTEND;TZID=Asia/Yekaterinburg:20270319T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2ce3e703bf96fe12@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T113500
+DTEND;TZID=Asia/Yekaterinburg:20270326T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8fb0b46cb7a813cd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T113500
+DTEND;TZID=Asia/Yekaterinburg:20270402T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fcdf14ccd1a6b3fb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T113500
+DTEND;TZID=Asia/Yekaterinburg:20270409T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:10e6b064f5c4451b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270416T113500
+DTEND;TZID=Asia/Yekaterinburg:20270416T125500
+SUMMARY:Технология визуализации и геометрич
+ еское моделирование объектов организац
+ ионно-технических систем (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:СТС-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:3ae877e175095775@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261030T131000
@@ -4516,6 +5384,146 @@ SUMMARY:Администрирование информационных с
  истем (лекция)
 LOCATION:6-415\, Корпус 6
 DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:445c69598a718d19@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T131000
+DTEND;TZID=Asia/Yekaterinburg:20270212T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:106\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e567a0dfefb4adc2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270416T131000
+DTEND;TZID=Asia/Yekaterinburg:20270416T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:304\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c1d6252b4e4668d0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270423T131000
+DTEND;TZID=Asia/Yekaterinburg:20270423T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:304\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6f680937b6d391c1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270430T131000
+DTEND;TZID=Asia/Yekaterinburg:20270430T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:304\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2ade4d8d1e7d8bdd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270507T131000
+DTEND;TZID=Asia/Yekaterinburg:20270507T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:304\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:13d2e81e9ebd48ab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270514T131000
+DTEND;TZID=Asia/Yekaterinburg:20270514T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:304\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bc672ff25a8f1384@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T131000
+DTEND;TZID=Asia/Yekaterinburg:20270219T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:409\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:890bac63a3e6a4ad@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T131000
+DTEND;TZID=Asia/Yekaterinburg:20270226T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:409\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:983feecc413b4591@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T131000
+DTEND;TZID=Asia/Yekaterinburg:20270305T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:409\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4b5c5b46caaf72cf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T131000
+DTEND;TZID=Asia/Yekaterinburg:20270312T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:409\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5addb4ce119ed2a1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T131000
+DTEND;TZID=Asia/Yekaterinburg:20270319T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:409\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2643032805c2e3c4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T131000
+DTEND;TZID=Asia/Yekaterinburg:20270326T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:409\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:657db975920b5d33@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T131000
+DTEND;TZID=Asia/Yekaterinburg:20270402T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:409\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b19ce9b5a13c20a4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T131000
+DTEND;TZID=Asia/Yekaterinburg:20270409T143000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лекция)
+LOCATION:409\, Корпус 9
+DESCRIPTION:СТС-401С\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:ccf72eef5ece8c7e@uust-schedule

@@ -390,6 +390,46 @@ LOCATION:6-309\, Корпус 6
 DESCRIPTION:ИСТ-ОДБС-203Мс\n8 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:9d09a90501e1aa89@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T113500
+DTEND;TZID=Asia/Yekaterinburg:20270203T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cc09915073daa407@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T113500
+DTEND;TZID=Asia/Yekaterinburg:20270210T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4a0b022f9be62f28@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T113500
+DTEND;TZID=Asia/Yekaterinburg:20270217T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fe5ebebca2676a7f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T113500
+DTEND;TZID=Asia/Yekaterinburg:20270224T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:0e1f71f1f96efd10@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
@@ -984,6 +1024,86 @@ SUMMARY:Инструментальные средства информац
  ионных систем (лаб.)
 LOCATION:6-301\, Корпус 6
 DESCRIPTION:ИСТ-АДМО-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5e86075a058a2bb8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T113500
+DTEND;TZID=Asia/Yekaterinburg:20270205T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:71bf2500cab9160c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T113500
+DTEND;TZID=Asia/Yekaterinburg:20270212T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:57dd30d580b2997d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T113500
+DTEND;TZID=Asia/Yekaterinburg:20270219T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0398363fa3112b74@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T113500
+DTEND;TZID=Asia/Yekaterinburg:20270226T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9e737d52ef241b1c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T113500
+DTEND;TZID=Asia/Yekaterinburg:20270305T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:35afe413b97c49b9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T113500
+DTEND;TZID=Asia/Yekaterinburg:20270312T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0a63dd9339907df9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T113500
+DTEND;TZID=Asia/Yekaterinburg:20270319T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4ff1fba83f9cb137@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T113500
+DTEND;TZID=Asia/Yekaterinburg:20270326T125500
+SUMMARY:Корпоративные информационные систе
+ мы (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:bb30c7312eac6e03@uust-schedule

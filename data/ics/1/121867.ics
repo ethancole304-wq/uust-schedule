@@ -2968,6 +2968,66 @@ LOCATION:6-303а\, Корпус 6
 DESCRIPTION:ИВТ-ИСУ-104Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:3cd29ea592bfdae7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T131000
+DTEND;TZID=Asia/Yekaterinburg:20270205T143000
+SUMMARY:Правовые аспекты разработки и испол
+ ьзования информационных систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:44675c0a8193df7b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T131000
+DTEND;TZID=Asia/Yekaterinburg:20270212T143000
+SUMMARY:Правовые аспекты разработки и испол
+ ьзования информационных систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2895c54f70357b88@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T131000
+DTEND;TZID=Asia/Yekaterinburg:20270219T143000
+SUMMARY:Правовые аспекты разработки и испол
+ ьзования информационных систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:53034d937b2dd9ba@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T131000
+DTEND;TZID=Asia/Yekaterinburg:20270226T143000
+SUMMARY:Правовые аспекты разработки и испол
+ ьзования информационных систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0bcd6182c4ed478e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T131000
+DTEND;TZID=Asia/Yekaterinburg:20270305T143000
+SUMMARY:Правовые аспекты разработки и испол
+ ьзования информационных систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7ef9e518a8303768@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T131000
+DTEND;TZID=Asia/Yekaterinburg:20270312T143000
+SUMMARY:Правовые аспекты разработки и испол
+ ьзования информационных систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:6b74489f74be65c2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260918T151000

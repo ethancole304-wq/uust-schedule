@@ -586,6 +586,96 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:ПРО-АН-302Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:ee80b07dcf9ebdd4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T080000
+DTEND;TZID=Asia/Yekaterinburg:20270209T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:302\, Корпус 9
+DESCRIPTION:ПРО-308Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5941d703b3c378b4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T080000
+DTEND;TZID=Asia/Yekaterinburg:20270216T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:302\, Корпус 9
+DESCRIPTION:ПРО-308Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:528ae268ea027805@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T080000
+DTEND;TZID=Asia/Yekaterinburg:20270302T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:302\, Корпус 9
+DESCRIPTION:ПРО-308Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a23a2cdd2108797d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T080000
+DTEND;TZID=Asia/Yekaterinburg:20270316T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:302\, Корпус 9
+DESCRIPTION:ПРО-308Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2559c4a67db511b1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T080000
+DTEND;TZID=Asia/Yekaterinburg:20270323T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:302\, Корпус 9
+DESCRIPTION:ПРО-308Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:486e2af4ea192f90@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T080000
+DTEND;TZID=Asia/Yekaterinburg:20270330T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:302\, Корпус 9
+DESCRIPTION:ПРО-308Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9374521f39fe3ae5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T080000
+DTEND;TZID=Asia/Yekaterinburg:20270406T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:302\, Корпус 9
+DESCRIPTION:ПРО-308Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8a60d86b25abfdd8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T080000
+DTEND;TZID=Asia/Yekaterinburg:20270413T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:302\, Корпус 9
+DESCRIPTION:ПРО-308Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aba79e515ddc3226@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T080000
+DTEND;TZID=Asia/Yekaterinburg:20270420T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:302\, Корпус 9
+DESCRIPTION:ПРО-308Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:539c246e2037cd98@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261229T093500
@@ -1986,15 +2076,6 @@ LOCATION:Асинхронно
 DESCRIPTION:ПРО-402Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:7942dffff7801e4b@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261224T164500
-DTEND;TZID=Asia/Yekaterinburg:20261224T180500
-SUMMARY:Методы анализа данных (лаб.)
-LOCATION:Асинхронно
-DESCRIPTION:ПРО-ТРСИИ-103Моз\n6 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:e47dc3dacc7e2747@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261001T164500
@@ -2031,15 +2112,6 @@ DTEND;TZID=Asia/Yekaterinburg:20261112T180500
 SUMMARY:Распознавание образов (практика)
 LOCATION:6-313\, Корпус 6
 DESCRIPTION:ПРО-404Б\n6 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:1d065a016dc781ba@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20261224T182000
-DTEND;TZID=Asia/Yekaterinburg:20261224T194000
-SUMMARY:Методы анализа данных (лаб.)
-LOCATION:Асинхронно
-DESCRIPTION:ПРО-ТРСИИ-103Моз\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3bacc869556bbb34@uust-schedule
@@ -2506,6 +2578,15 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:ПРО-403Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:33e4f7ab86c6b7b0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T164500
+DTEND;TZID=Asia/Yekaterinburg:20261225T180500
+SUMMARY:Методы анализа данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:6c950d392078ef6e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260925T164500
@@ -2594,6 +2675,15 @@ DTEND;TZID=Asia/Yekaterinburg:20261127T180500
 SUMMARY:Распознавание образов (лаб.)
 LOCATION:6-313\, Корпус 6
 DESCRIPTION:ПРО-403Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cc54f6acdd70f13c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261225T182000
+DTEND;TZID=Asia/Yekaterinburg:20261225T194000
+SUMMARY:Методы анализа данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:19f12a74b846342b@uust-schedule
