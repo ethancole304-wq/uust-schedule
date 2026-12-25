@@ -187,6 +187,16 @@ LOCATION:106\, Корпус 9
 DESCRIPTION:ТД-103С\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:39f0c50c05a76849@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T080000
+DTEND;TZID=Asia/Yekaterinburg:20270118T092000
+SUMMARY:Основы российской государственност
+ и (лекция)
+LOCATION:002\, Химфак (Заки Валиди 32-5)
+DESCRIPTION:ХТ-ТПП-105Бз\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:bd125a882db1365b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261116T093500
@@ -355,6 +365,16 @@ SUMMARY:Основы российской государственност
  и (практика)
 LOCATION:106\, Корпус 9
 DESCRIPTION:ИБ-112Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0cd3a5ee2dc22c4d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T093500
+DTEND;TZID=Asia/Yekaterinburg:20270118T105500
+SUMMARY:Основы российской государственност
+ и (практика)
+LOCATION:118\, Химфак (Заки Валиди 32-5)
+DESCRIPTION:ХТ-ТПП-105Бз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:058d27b25686232f@uust-schedule
@@ -527,6 +547,16 @@ LOCATION:101\, Корпус 9
 DESCRIPTION:МТ-УБ-105Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:ecdd62664f2ccece@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T113500
+DTEND;TZID=Asia/Yekaterinburg:20270118T125500
+SUMMARY:Основы российской государственност
+ и (практика)
+LOCATION:118\, Химфак (Заки Валиди 32-5)
+DESCRIPTION:ХТ-ТПП-105Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:0ac070924f41ebc2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261102T131000
@@ -685,6 +715,16 @@ SUMMARY:Основы российской государственност
  и (практика)
 LOCATION:106\, Корпус 9
 DESCRIPTION:ПРО-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9dbbb1c4ffce8ad7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T131000
+DTEND;TZID=Asia/Yekaterinburg:20270118T143000
+SUMMARY:Основы российской государственност
+ и (практика)
+LOCATION:118\, Химфак (Заки Валиди 32-5)
+DESCRIPTION:ХТ-ТПП-105Бз\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:90354eb3bc6512ac@uust-schedule
@@ -1795,6 +1835,16 @@ SUMMARY:Основы российской государственност
  и (практика)
 LOCATION:302\, Корпус 9
 DESCRIPTION:ЭБ-ЭББ-102С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6e050d44a72babb5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T151000
+DTEND;TZID=Asia/Yekaterinburg:20270119T163000
+SUMMARY:Основы российской государственност
+ и (практика)
+LOCATION:118\, Химфак (Заки Валиди 32-5)
+DESCRIPTION:ХТ-ТПП-105Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3436fb48000b7888@uust-schedule

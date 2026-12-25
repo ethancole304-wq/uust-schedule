@@ -283,6 +283,106 @@ LOCATION:6-101а\, Корпус 6
 DESCRIPTION:ПРО-АН-203Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:5c30f06956500dfe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270201T131000
+DTEND;TZID=Asia/Yekaterinburg:20270201T143000
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d3dc633fc7050d96@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T131000
+DTEND;TZID=Asia/Yekaterinburg:20270208T143000
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c52177729435812b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T131000
+DTEND;TZID=Asia/Yekaterinburg:20270215T143000
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5863e3739c9cacdf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T131000
+DTEND;TZID=Asia/Yekaterinburg:20270301T143000
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3ff3af74ba92638c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T131000
+DTEND;TZID=Asia/Yekaterinburg:20270315T143000
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:704abec7d837ebb0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T131000
+DTEND;TZID=Asia/Yekaterinburg:20270322T143000
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:53817582733422f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T131000
+DTEND;TZID=Asia/Yekaterinburg:20270329T143000
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7150463e04898b6d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T131000
+DTEND;TZID=Asia/Yekaterinburg:20270405T143000
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b42922a394df8294@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T131000
+DTEND;TZID=Asia/Yekaterinburg:20270412T143000
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9ff292df73122455@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270419T131000
+DTEND;TZID=Asia/Yekaterinburg:20270419T143000
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a1adbd4c705b8c92@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261019T131000
@@ -935,6 +1035,16 @@ SUMMARY:Объектно-ориентированное программи
  рование (лекция)
 LOCATION:6-307\, Корпус 6
 DESCRIPTION:ПРО-АН-203Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3cc3be037fd1089f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T093500
+DTEND;TZID=Asia/Yekaterinburg:20270203T105500
+SUMMARY:Технологии разработки программного 
+ обеспечения (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:5f39d86ee64e1afd@uust-schedule

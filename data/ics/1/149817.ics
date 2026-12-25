@@ -64,6 +64,86 @@ LOCATION:307\, УК-3-4
 DESCRIPTION:ТБ-106Мз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:7a71e34ab6536935@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T093500
+DTEND;TZID=Asia/Yekaterinburg:20270208T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:307\, УК-3-4
+DESCRIPTION:ТБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a6a998fc931d86be@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T093500
+DTEND;TZID=Asia/Yekaterinburg:20270215T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:307\, УК-3-4
+DESCRIPTION:ТБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bd3dfd0501e71672@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T093500
+DTEND;TZID=Asia/Yekaterinburg:20270301T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:307\, УК-3-4
+DESCRIPTION:ТБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1870c303d1eb359c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T093500
+DTEND;TZID=Asia/Yekaterinburg:20270315T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:307\, УК-3-4
+DESCRIPTION:ТБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c8ef76d86a65072e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T093500
+DTEND;TZID=Asia/Yekaterinburg:20270322T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:307\, УК-3-4
+DESCRIPTION:ТБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cdaf8359a6da5a88@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T093500
+DTEND;TZID=Asia/Yekaterinburg:20270329T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:307\, УК-3-4
+DESCRIPTION:ТБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6d7cde2ce73a3940@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T093500
+DTEND;TZID=Asia/Yekaterinburg:20270405T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:307\, УК-3-4
+DESCRIPTION:ТБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a8e4707877f21a87@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T093500
+DTEND;TZID=Asia/Yekaterinburg:20270412T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:307\, УК-3-4
+DESCRIPTION:ТБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:dabfe19752a0914c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261005T093500
@@ -119,6 +199,16 @@ SUMMARY:Безопасность и надежность подъемных
   сооружений и механизмов (лаб.)
 LOCATION:307\, УК-3-4
 DESCRIPTION:ТБ-106Мз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:83501ab88c7e398e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T113500
+DTEND;TZID=Asia/Yekaterinburg:20270405T125500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:307\, УК-3-4
+DESCRIPTION:ТБ-401Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:4fab6693a0ef37bc@uust-schedule
@@ -462,6 +552,86 @@ LOCATION:4-314\, Корпус 4
 DESCRIPTION:ТБ-401Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:bebb4cc87b9275c6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T093500
+DTEND;TZID=Asia/Yekaterinburg:20270224T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:303\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c67e0bc6ffd40472@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T093500
+DTEND;TZID=Asia/Yekaterinburg:20270303T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:303\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9c6fa02b199f16ec@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T093500
+DTEND;TZID=Asia/Yekaterinburg:20270310T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:303\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9134a848a8b10ec8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T093500
+DTEND;TZID=Asia/Yekaterinburg:20270317T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:303\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:81e7d3f94ee70d59@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T093500
+DTEND;TZID=Asia/Yekaterinburg:20270324T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:303\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4d9d1183b533d5fd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T093500
+DTEND;TZID=Asia/Yekaterinburg:20270331T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:303\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:181627e97b957b40@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T093500
+DTEND;TZID=Asia/Yekaterinburg:20270407T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:303\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e9f9ddd7dea8ff02@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270414T093500
+DTEND;TZID=Asia/Yekaterinburg:20270414T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:303\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:4e2d2effc8550344@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261014T093500
@@ -488,6 +658,26 @@ DTEND;TZID=Asia/Yekaterinburg:20261021T105500
 SUMMARY:Экспертиза проектов (лекция)
 LOCATION:305\, УК-3-4
 DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2a5de99846ad51f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T113500
+DTEND;TZID=Asia/Yekaterinburg:20270310T125500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:303\, УК-3-4
+DESCRIPTION:ТБ-403Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7ff2f7e7dcde19a5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T113500
+DTEND;TZID=Asia/Yekaterinburg:20270317T125500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (практика)
+LOCATION:303\, УК-3-4
+DESCRIPTION:ТБ-403Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:cafd31c95552b994@uust-schedule
@@ -1104,6 +1294,76 @@ LOCATION:4-314\, Корпус 4
 DESCRIPTION:ТБ-501Бз\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:fc5960b01afbe1d4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270129T080000
+DTEND;TZID=Asia/Yekaterinburg:20270129T092000
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:16ca1c76832ca014@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T080000
+DTEND;TZID=Asia/Yekaterinburg:20270205T092000
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a434ed77a2edb851@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T080000
+DTEND;TZID=Asia/Yekaterinburg:20270212T092000
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ecb75d5b1c72a4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T080000
+DTEND;TZID=Asia/Yekaterinburg:20270219T092000
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fde72c3c4e0d498e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T080000
+DTEND;TZID=Asia/Yekaterinburg:20270226T092000
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:481505294e5421d7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T080000
+DTEND;TZID=Asia/Yekaterinburg:20270305T092000
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c31c9a915fd21c9d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T080000
+DTEND;TZID=Asia/Yekaterinburg:20270312T092000
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:b68ff9c009386594@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261225T093500
@@ -1123,6 +1383,66 @@ SUMMARY:Законодательство в сфере безопаснос
  ти (лекция)
 LOCATION:4-314\, Корпус 4
 DESCRIPTION:ТБ-501Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7060893d5587de3e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T093500
+DTEND;TZID=Asia/Yekaterinburg:20270205T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb4aa08a7c1b754@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T093500
+DTEND;TZID=Asia/Yekaterinburg:20270212T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:98b980f4532f725a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T093500
+DTEND;TZID=Asia/Yekaterinburg:20270219T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ff7554f9df16bddf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T093500
+DTEND;TZID=Asia/Yekaterinburg:20270226T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ff20499ba1504439@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T093500
+DTEND;TZID=Asia/Yekaterinburg:20270305T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:00252f01b7d5a524@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T093500
+DTEND;TZID=Asia/Yekaterinburg:20270312T105500
+SUMMARY:Законодательство в сфере безопаснос
+ ти (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-403Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:5216bf6e884a60fc@uust-schedule

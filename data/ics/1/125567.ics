@@ -549,6 +549,130 @@ LOCATION:6-415\, Корпус 6
 DESCRIPTION:ИВТ-КАИД-203М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:a90f327310720f00@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T080000
+DTEND;TZID=Asia/Yekaterinburg:20270202T092000
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9350bac27f15d6b3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T080000
+DTEND;TZID=Asia/Yekaterinburg:20270209T092000
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:510dab9e0d621299@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T080000
+DTEND;TZID=Asia/Yekaterinburg:20270216T092000
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0ff312096a9cd20a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T080000
+DTEND;TZID=Asia/Yekaterinburg:20270302T092000
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:983fbe5f4c7c25da@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T093500
+DTEND;TZID=Asia/Yekaterinburg:20270216T105500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:69808e1e6c53ec78@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T093500
+DTEND;TZID=Asia/Yekaterinburg:20270302T105500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c20cc04b6419fd26@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T093500
+DTEND;TZID=Asia/Yekaterinburg:20270316T105500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:60728a7f7a522cd8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T093500
+DTEND;TZID=Asia/Yekaterinburg:20270323T105500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:22f550eabeb38688@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T113500
+DTEND;TZID=Asia/Yekaterinburg:20270202T125500
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3e3e6ada52c79c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T113500
+DTEND;TZID=Asia/Yekaterinburg:20270209T125500
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ae0e88ca92d429a2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T113500
+DTEND;TZID=Asia/Yekaterinburg:20270216T125500
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:07e4861c20e6352c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T113500
+DTEND;TZID=Asia/Yekaterinburg:20270302T125500
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:7368007f348cf2ee@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270126T131000
@@ -824,6 +948,86 @@ LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-203Мз\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:078c1bcd16396358@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T113500
+DTEND;TZID=Asia/Yekaterinburg:20270203T125500
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:044737b12961e038@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T113500
+DTEND;TZID=Asia/Yekaterinburg:20270210T125500
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b592d807d0cad9f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T113500
+DTEND;TZID=Asia/Yekaterinburg:20270217T125500
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5f6fb5a8d1b732a8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T113500
+DTEND;TZID=Asia/Yekaterinburg:20270224T125500
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0d3c4f9d3f5be25f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T113500
+DTEND;TZID=Asia/Yekaterinburg:20270303T125500
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6e25b215f23ddb75@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T113500
+DTEND;TZID=Asia/Yekaterinburg:20270310T125500
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:13846ad42b33b44d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T113500
+DTEND;TZID=Asia/Yekaterinburg:20270317T125500
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:da2c4b2d7dac08cc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T113500
+DTEND;TZID=Asia/Yekaterinburg:20270324T125500
+SUMMARY:Моделирование социально-экономичес
+ ких систем (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:850b44b513e36c1c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261028T131000
@@ -842,6 +1046,86 @@ SUMMARY:Корпоративные информационные систе
  мы (лекция)
 LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-203Мз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a7af88e08d7d5a0c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T131000
+DTEND;TZID=Asia/Yekaterinburg:20270203T143000
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c359916dc6e1c7dd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T131000
+DTEND;TZID=Asia/Yekaterinburg:20270210T143000
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b551ba3a83302321@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T131000
+DTEND;TZID=Asia/Yekaterinburg:20270217T143000
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7c35e1de47ec5bbe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T131000
+DTEND;TZID=Asia/Yekaterinburg:20270224T143000
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4b3b3329e2151732@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T131000
+DTEND;TZID=Asia/Yekaterinburg:20270303T143000
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:82e750f9162f18dd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T131000
+DTEND;TZID=Asia/Yekaterinburg:20270310T143000
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:27a5f28cfc2dbf71@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T131000
+DTEND;TZID=Asia/Yekaterinburg:20270317T143000
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2e1d15d9a80e7bbe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T131000
+DTEND;TZID=Asia/Yekaterinburg:20270324T143000
+SUMMARY:Оценка эффективности инновационных 
+ ИТ-проектов (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:136d2a82c42d5b17@uust-schedule
@@ -1122,6 +1406,94 @@ DTEND;TZID=Asia/Yekaterinburg:20261126T125500
 SUMMARY:Проектная деятельность (лаб.)
 LOCATION:6-417а\, Корпус 6
 DESCRIPTION:ПРО-209Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a0cff9dfaf3af2f0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270204T113500
+DTEND;TZID=Asia/Yekaterinburg:20270204T125500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8494e1e53a2736d1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T113500
+DTEND;TZID=Asia/Yekaterinburg:20270211T125500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bc5ee98c44b28574@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T113500
+DTEND;TZID=Asia/Yekaterinburg:20270218T125500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4efabf55750e2df8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T113500
+DTEND;TZID=Asia/Yekaterinburg:20270225T125500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:15a09f9c3ddb4ae1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T113500
+DTEND;TZID=Asia/Yekaterinburg:20270304T125500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7c651ada2593073b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T113500
+DTEND;TZID=Asia/Yekaterinburg:20270311T125500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bb34aab7d3d97635@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T113500
+DTEND;TZID=Asia/Yekaterinburg:20270318T125500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:87c3fc05424357da@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T113500
+DTEND;TZID=Asia/Yekaterinburg:20270325T125500
+SUMMARY:Технология подготовки текста и през
+ ентации выпускной квалификационной раб
+ оты (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c2a04f273909e28a@uust-schedule

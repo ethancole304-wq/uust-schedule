@@ -738,6 +738,26 @@ LOCATION:6-106\, Корпус 6
 DESCRIPTION:ПРО-111Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d69048b58fb0d30b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T093500
+DTEND;TZID=Asia/Yekaterinburg:20270202T105500
+SUMMARY:Анализ и моделирование бизнес-проце
+ ссов (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:edf5a217c75a1416@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T093500
+DTEND;TZID=Asia/Yekaterinburg:20270209T105500
+SUMMARY:Анализ и моделирование бизнес-проце
+ ссов (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:597829ad849f966d@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260922T093500
@@ -2354,6 +2374,86 @@ DTEND;TZID=Asia/Yekaterinburg:20261224T143000
 SUMMARY:Алгебра и геометрия (практика)
 LOCATION:6-106\, Корпус 6
 DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:626c554b986d88a8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270204T131000
+DTEND;TZID=Asia/Yekaterinburg:20270204T143000
+SUMMARY:Анализ и моделирование бизнес-проце
+ ссов (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:082a68fb7f23adef@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T131000
+DTEND;TZID=Asia/Yekaterinburg:20270211T143000
+SUMMARY:Анализ и моделирование бизнес-проце
+ ссов (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d10fca2f0aceacc1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T131000
+DTEND;TZID=Asia/Yekaterinburg:20270218T143000
+SUMMARY:Анализ и моделирование бизнес-проце
+ ссов (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a88c7b1458c424b7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T131000
+DTEND;TZID=Asia/Yekaterinburg:20270225T143000
+SUMMARY:Анализ и моделирование бизнес-проце
+ ссов (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d485212be62c139d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T131000
+DTEND;TZID=Asia/Yekaterinburg:20270304T143000
+SUMMARY:Анализ и моделирование бизнес-проце
+ ссов (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0f643ec78335e89f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T131000
+DTEND;TZID=Asia/Yekaterinburg:20270311T143000
+SUMMARY:Анализ и моделирование бизнес-проце
+ ссов (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:23eadfa35830fba7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T131000
+DTEND;TZID=Asia/Yekaterinburg:20270318T143000
+SUMMARY:Анализ и моделирование бизнес-проце
+ ссов (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:af08555fbaa83201@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T131000
+DTEND;TZID=Asia/Yekaterinburg:20270325T143000
+SUMMARY:Анализ и моделирование бизнес-проце
+ ссов (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-401Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c06c75e2173cf493@uust-schedule

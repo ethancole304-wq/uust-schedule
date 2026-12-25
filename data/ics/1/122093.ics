@@ -127,6 +127,96 @@ LOCATION:6-207\, Корпус 6
 DESCRIPTION:БИБ-401Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:0ad62f24ed79e9fa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270201T113500
+DTEND;TZID=Asia/Yekaterinburg:20270201T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a543a24fe7e26668@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T113500
+DTEND;TZID=Asia/Yekaterinburg:20270208T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0e01fc2ae4b90c37@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T113500
+DTEND;TZID=Asia/Yekaterinburg:20270215T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dd77bfd2e70ebef1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
+DTEND;TZID=Asia/Yekaterinburg:20270301T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:575bfd993e45ccb1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T113500
+DTEND;TZID=Asia/Yekaterinburg:20270315T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cec132e2bd7a990b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T113500
+DTEND;TZID=Asia/Yekaterinburg:20270322T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:994a743e4491ad6c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T113500
+DTEND;TZID=Asia/Yekaterinburg:20270329T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8bcefffca1f287fd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T113500
+DTEND;TZID=Asia/Yekaterinburg:20270405T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d497fdb635edc303@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T113500
+DTEND;TZID=Asia/Yekaterinburg:20270412T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:4fabef88fa5cac14@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261102T113500
@@ -856,6 +946,106 @@ LOCATION:6-416\, Корпус 6
 DESCRIPTION:ПРО-АН-203Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:e09acf844cc5e1ae@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T131000
+DTEND;TZID=Asia/Yekaterinburg:20270202T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0ea3791aea9b6178@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T131000
+DTEND;TZID=Asia/Yekaterinburg:20270209T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b65dd6fcc87542f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T131000
+DTEND;TZID=Asia/Yekaterinburg:20270216T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3024c008ed4fe95e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T131000
+DTEND;TZID=Asia/Yekaterinburg:20270302T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9d0801dbb70e333f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T131000
+DTEND;TZID=Asia/Yekaterinburg:20270316T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5816919826e89f41@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T131000
+DTEND;TZID=Asia/Yekaterinburg:20270323T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dda96a51adb83a39@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T131000
+DTEND;TZID=Asia/Yekaterinburg:20270330T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c618fdea4c1ff6e2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T131000
+DTEND;TZID=Asia/Yekaterinburg:20270406T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dbbeee79b11f1e22@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T131000
+DTEND;TZID=Asia/Yekaterinburg:20270413T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ccec63e8c2a7dfb1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T131000
+DTEND;TZID=Asia/Yekaterinburg:20270420T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:69576a751b0c0020@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261117T151000
@@ -1318,6 +1508,126 @@ DTSTART;TZID=Asia/Yekaterinburg:20261223T113500
 DTEND;TZID=Asia/Yekaterinburg:20261223T125500
 SUMMARY:Анализ данных (лекция)
 LOCATION:6-416\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e4d7fe8cc76f3d8b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T113500
+DTEND;TZID=Asia/Yekaterinburg:20270203T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d8d4c341a75c3071@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T113500
+DTEND;TZID=Asia/Yekaterinburg:20270210T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e08bb90c24a07253@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T113500
+DTEND;TZID=Asia/Yekaterinburg:20270217T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4f61fbd51f2c347f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T113500
+DTEND;TZID=Asia/Yekaterinburg:20270224T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a3bd9d1bb514bf66@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T113500
+DTEND;TZID=Asia/Yekaterinburg:20270303T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:238d25eaefa9778d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T113500
+DTEND;TZID=Asia/Yekaterinburg:20270310T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:995768490be6ba84@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T113500
+DTEND;TZID=Asia/Yekaterinburg:20270317T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:242b60308d9de147@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T113500
+DTEND;TZID=Asia/Yekaterinburg:20270324T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2f9e57cd57df8899@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T113500
+DTEND;TZID=Asia/Yekaterinburg:20270331T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8fe2649b33b48650@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T113500
+DTEND;TZID=Asia/Yekaterinburg:20270407T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1d79f2fbe754cd6a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270414T113500
+DTEND;TZID=Asia/Yekaterinburg:20270414T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:543c6a4b02be719b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270421T113500
+DTEND;TZID=Asia/Yekaterinburg:20270421T125500
+SUMMARY:Технологии анализа больших данных (л
+ екция)
+LOCATION:6-207\, Корпус 6
 DESCRIPTION:БИБ-302Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2506,6 +2816,26 @@ LOCATION:6-419\, Корпус 6
 DESCRIPTION:ПРО-308Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:67fdf8ff834acff0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T113500
+DTEND;TZID=Asia/Yekaterinburg:20270205T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1a149bee7210aea0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T113500
+DTEND;TZID=Asia/Yekaterinburg:20270212T125500
+SUMMARY:Инновационный менеджмент в сфере ИК
+ Т (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a0f2fc48527fe60a@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260904T113500
@@ -2700,6 +3030,26 @@ DTSTART;TZID=Asia/Yekaterinburg:20261023T131000
 DTEND;TZID=Asia/Yekaterinburg:20261023T143000
 SUMMARY:Анализ данных (практика)
 LOCATION:6-416\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:becc69ec82af1bd1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T131000
+DTEND;TZID=Asia/Yekaterinburg:20270205T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1725b3400f91ef3b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T131000
+DTEND;TZID=Asia/Yekaterinburg:20270212T143000
+SUMMARY:Современные технологии искусственн
+ ого интеллекта (лекция)
+LOCATION:6-207\, Корпус 6
 DESCRIPTION:БИБ-302Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT

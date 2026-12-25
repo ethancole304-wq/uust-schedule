@@ -826,6 +826,106 @@ LOCATION:6-106\, Корпус 6
 DESCRIPTION:БИБ-401Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:f637449bd39cd2c7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T113500
+DTEND;TZID=Asia/Yekaterinburg:20270202T125500
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8a3e95b981e582d0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T113500
+DTEND;TZID=Asia/Yekaterinburg:20270209T125500
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9ac4fc94d80c26fd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T113500
+DTEND;TZID=Asia/Yekaterinburg:20270216T125500
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:20693bf59d268aff@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T113500
+DTEND;TZID=Asia/Yekaterinburg:20270302T125500
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c9d697cf4ed8afc3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T113500
+DTEND;TZID=Asia/Yekaterinburg:20270316T125500
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5e0f22801f391a17@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T113500
+DTEND;TZID=Asia/Yekaterinburg:20270323T125500
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4748f4cce0706e50@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T113500
+DTEND;TZID=Asia/Yekaterinburg:20270330T125500
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3ade7cdc173fa821@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T113500
+DTEND;TZID=Asia/Yekaterinburg:20270406T125500
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:976db03b351657f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T113500
+DTEND;TZID=Asia/Yekaterinburg:20270413T125500
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4c580256c0b6c69f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T113500
+DTEND;TZID=Asia/Yekaterinburg:20270420T125500
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:89cfe6d7396ce85a@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261201T113500
@@ -1511,6 +1611,26 @@ DTEND;TZID=Asia/Yekaterinburg:20261021T143000
 SUMMARY:Инженерия знаний (лаб.)
 LOCATION:6-413\, Корпус 6
 DESCRIPTION:ПРО-404Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:83ac41898f40e490@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T131000
+DTEND;TZID=Asia/Yekaterinburg:20270203T143000
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:04f8bfa3a2b56601@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T131000
+DTEND;TZID=Asia/Yekaterinburg:20270210T143000
+SUMMARY:Машинное обучение и информационно-а
+ налитические системы (лекция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:БИБ-302Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:ea4f36545502521b@uust-schedule

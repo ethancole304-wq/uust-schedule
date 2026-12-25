@@ -1356,16 +1356,6 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:Федорова Наталья Ивановна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:6fb22c94fd24283c@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270323T113500
-DTEND;TZID=Asia/Yekaterinburg:20270323T125500
-SUMMARY:Основы машинного обучения и анализ д
- анных (лаб.)
-LOCATION:6-313\, Корпус 6
-DESCRIPTION:Федорова Наталья Ивановна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:6387b5d5d1774869@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270330T113500
@@ -1376,10 +1366,20 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:Федорова Наталья Ивановна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:6301e771bb390add@uust-schedule
+UID:095b794ad4595dca@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270406T113500
-DTEND;TZID=Asia/Yekaterinburg:20270406T125500
+DTSTART;TZID=Asia/Yekaterinburg:20270413T113500
+DTEND;TZID=Asia/Yekaterinburg:20270413T125500
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Федорова Наталья Ивановна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d352b6014fed978d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270427T113500
+DTEND;TZID=Asia/Yekaterinburg:20270427T125500
 SUMMARY:Основы машинного обучения и анализ д
  анных (лаб.)
 LOCATION:6-313\, Корпус 6
@@ -1522,16 +1522,6 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:Федорова Наталья Ивановна\n4 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:ec79c03626c66129@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270323T131000
-DTEND;TZID=Asia/Yekaterinburg:20270323T143000
-SUMMARY:Основы машинного обучения и анализ д
- анных (лаб.)
-LOCATION:6-313\, Корпус 6
-DESCRIPTION:Федорова Наталья Ивановна\n4 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:2ea8094e9b184d5a@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270330T131000
@@ -1542,10 +1532,20 @@ LOCATION:6-313\, Корпус 6
 DESCRIPTION:Федорова Наталья Ивановна\n4 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:77045191fb755c55@uust-schedule
+UID:6bcb35c9eade9043@uust-schedule
 DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270406T131000
-DTEND;TZID=Asia/Yekaterinburg:20270406T143000
+DTSTART;TZID=Asia/Yekaterinburg:20270413T131000
+DTEND;TZID=Asia/Yekaterinburg:20270413T143000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лаб.)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Федорова Наталья Ивановна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:85b2ac6c9a8834cb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270427T131000
+DTEND;TZID=Asia/Yekaterinburg:20270427T143000
 SUMMARY:Основы машинного обучения и анализ д
  анных (лаб.)
 LOCATION:6-313\, Корпус 6

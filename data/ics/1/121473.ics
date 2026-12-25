@@ -1208,6 +1208,76 @@ LOCATION:6-313
 DESCRIPTION:ПРО-АН-401Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:88c212b9350766ee@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T113500
+DTEND;TZID=Asia/Yekaterinburg:20270203T125500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e059f990e1a16cc1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T113500
+DTEND;TZID=Asia/Yekaterinburg:20270210T125500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0a64fed8f28ee4d7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T113500
+DTEND;TZID=Asia/Yekaterinburg:20270217T125500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e459aa0efa687d3a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T113500
+DTEND;TZID=Asia/Yekaterinburg:20270224T125500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c29fcfe54d74cea6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T113500
+DTEND;TZID=Asia/Yekaterinburg:20270303T125500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b54230759d311c1d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T113500
+DTEND;TZID=Asia/Yekaterinburg:20270310T125500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:218745cc6afb6c0a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T113500
+DTEND;TZID=Asia/Yekaterinburg:20270317T125500
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:fd207576ec9c9b32@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260930T131000
@@ -1348,6 +1418,66 @@ SUMMARY:Системы искусственного интеллекта (
 LOCATION:6-207\, Корпус 6
 DESCRIPTION:ПРО-404Б\n4 пара\nНачало консультации
   в 13:00
+END:VEVENT
+BEGIN:VEVENT
+UID:6805e18fc9ec9749@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T131000
+DTEND;TZID=Asia/Yekaterinburg:20270203T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b1796c161020c894@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T131000
+DTEND;TZID=Asia/Yekaterinburg:20270210T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:59f5c5c962e583d5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T131000
+DTEND;TZID=Asia/Yekaterinburg:20270217T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e02388a1ba92d35b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T131000
+DTEND;TZID=Asia/Yekaterinburg:20270224T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dc801ebff8550ca3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T131000
+DTEND;TZID=Asia/Yekaterinburg:20270303T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4c31e74035adcc78@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T131000
+DTEND;TZID=Asia/Yekaterinburg:20270310T143000
+SUMMARY:Функциональное и логическое програм
+ мирование (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:37103068a7e48758@uust-schedule
