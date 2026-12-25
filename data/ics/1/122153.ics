@@ -1127,6 +1127,76 @@ LOCATION:6-417а\, Корпус 6
 DESCRIPTION:ПРО-305Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d1afe35f372468b8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T131000
+DTEND;TZID=Asia/Yekaterinburg:20270202T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:80f8d64b08ee8a5e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T131000
+DTEND;TZID=Asia/Yekaterinburg:20270209T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6cd924273aa26f07@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T131000
+DTEND;TZID=Asia/Yekaterinburg:20270216T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fbd37fdffc3afbcf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T131000
+DTEND;TZID=Asia/Yekaterinburg:20270302T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3bd8c1b8d15a926a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T131000
+DTEND;TZID=Asia/Yekaterinburg:20270316T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a8b20ba8c2752bfb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T131000
+DTEND;TZID=Asia/Yekaterinburg:20270323T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:155b85793f34f43d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T131000
+DTEND;TZID=Asia/Yekaterinburg:20270330T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:326955f3580eb9b6@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270112T131000
@@ -2428,6 +2498,66 @@ SUMMARY:Теория автоматов и формальных языко
  в (лаб.)
 LOCATION:6-101а\, Корпус 6
 DESCRIPTION:ТОП-201Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9defd5cab0633a1b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T093500
+DTEND;TZID=Asia/Yekaterinburg:20270205T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:59b9a7403526f452@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T093500
+DTEND;TZID=Asia/Yekaterinburg:20270212T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c9cb5c903127dba0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T093500
+DTEND;TZID=Asia/Yekaterinburg:20270219T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cb2d9a6ce3defa61@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T093500
+DTEND;TZID=Asia/Yekaterinburg:20270226T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:47f59bcaaa37db8f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T093500
+DTEND;TZID=Asia/Yekaterinburg:20270305T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:425b9573f7158cdb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T093500
+DTEND;TZID=Asia/Yekaterinburg:20270312T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-401Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:8e1209a730d667db@uust-schedule

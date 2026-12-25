@@ -1414,6 +1414,86 @@ LOCATION:6-419\, Корпус 6
 DESCRIPTION:МО-207Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:5d7d7b58134b9ebc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T093500
+DTEND;TZID=Asia/Yekaterinburg:20270210T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:60e03f70b91c5ec2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T093500
+DTEND;TZID=Asia/Yekaterinburg:20270217T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c2a1ff5ad4c1b4ce@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T093500
+DTEND;TZID=Asia/Yekaterinburg:20270224T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d4bd4ea06c41cb07@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T093500
+DTEND;TZID=Asia/Yekaterinburg:20270303T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a42ad2f05a396594@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T093500
+DTEND;TZID=Asia/Yekaterinburg:20270310T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:76191ed969ffe4b3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T093500
+DTEND;TZID=Asia/Yekaterinburg:20270317T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:db1931f104304cfe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T093500
+DTEND;TZID=Asia/Yekaterinburg:20270324T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:366c47ccb7dd0f2f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T093500
+DTEND;TZID=Asia/Yekaterinburg:20270331T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:2b94da5d45a5ba52@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261125T093500

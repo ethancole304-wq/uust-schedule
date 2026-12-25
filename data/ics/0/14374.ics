@@ -391,6 +391,119 @@ DESCRIPTION:Шахмаметова Гюзель Радиковна\n3 па
  ра
 END:VEVENT
 BEGIN:VEVENT
+UID:2c3b1d61321ce36b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T113500
+DTEND;TZID=Asia/Yekaterinburg:20270302T125500
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:97efc05cec3b7219@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T113500
+DTEND;TZID=Asia/Yekaterinburg:20270316T125500
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c904c105e783351a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T113500
+DTEND;TZID=Asia/Yekaterinburg:20270323T125500
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:daeb6d8c6beaff4b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T113500
+DTEND;TZID=Asia/Yekaterinburg:20270330T125500
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e7d4a33d5b404644@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T131000
+DTEND;TZID=Asia/Yekaterinburg:20270202T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:67d11a00b48d5b18@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T131000
+DTEND;TZID=Asia/Yekaterinburg:20270209T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:1656fbf6a12f7f90@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T131000
+DTEND;TZID=Asia/Yekaterinburg:20270216T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:c9ad671fa820e17b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T131000
+DTEND;TZID=Asia/Yekaterinburg:20270302T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8ec89518650bdb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T131000
+DTEND;TZID=Asia/Yekaterinburg:20270316T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:adc02341a31fde33@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T131000
+DTEND;TZID=Asia/Yekaterinburg:20270323T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:ae25b0030bb3ea82@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T131000
+DTEND;TZID=Asia/Yekaterinburg:20270330T143000
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
 UID:6ef3ee1a2158b3f7@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261013T131000
@@ -1438,6 +1551,72 @@ DESCRIPTION:Верхотуров Михаил Александрович\n2
   пара\nНачало экзамена в 9:00
 END:VEVENT
 BEGIN:VEVENT
+UID:ccc3ed6d4b6d6ae3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T093500
+DTEND;TZID=Asia/Yekaterinburg:20270205T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:83d8142f5d19f9c5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T093500
+DTEND;TZID=Asia/Yekaterinburg:20270212T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:a28e8fc688d652bd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T093500
+DTEND;TZID=Asia/Yekaterinburg:20270219T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:27a8757d3412b2d0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T093500
+DTEND;TZID=Asia/Yekaterinburg:20270226T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:28efacc095862253@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T093500
+DTEND;TZID=Asia/Yekaterinburg:20270305T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:f7c558c81c0a2d66@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T093500
+DTEND;TZID=Asia/Yekaterinburg:20270312T105500
+SUMMARY:Компьютерная обработка эксперимент
+ альных данных (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
 UID:dbd5d182d31ffdc8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261030T093500
@@ -1750,6 +1929,87 @@ SUMMARY:Обеспечение качества и тестирование
 LOCATION:Асинхронно
 DESCRIPTION:Усманова Анжелика Рашитовна\n4 пар
  а
+END:VEVENT
+BEGIN:VEVENT
+UID:a44bbada41c6c335@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270205T131000
+DTEND;TZID=Asia/Yekaterinburg:20270205T143000
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:24ce342d4a530b7e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T131000
+DTEND;TZID=Asia/Yekaterinburg:20270212T143000
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4f57db983ea6b305@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T131000
+DTEND;TZID=Asia/Yekaterinburg:20270219T143000
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:350d101848fe07ee@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T131000
+DTEND;TZID=Asia/Yekaterinburg:20270226T143000
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:496d47c95684c471@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T131000
+DTEND;TZID=Asia/Yekaterinburg:20270305T143000
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7cde2ce94350649b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T131000
+DTEND;TZID=Asia/Yekaterinburg:20270312T143000
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a665476693606907@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T131000
+DTEND;TZID=Asia/Yekaterinburg:20270319T143000
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3333d119bbebf190@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T131000
+DTEND;TZID=Asia/Yekaterinburg:20270326T143000
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:873590cefbaf425f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T131000
+DTEND;TZID=Asia/Yekaterinburg:20270402T143000
+SUMMARY:Системы реального времени (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:Нургаянова Ольга Сергеевна\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a66ab0e47a8f1e39@uust-schedule

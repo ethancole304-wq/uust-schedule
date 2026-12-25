@@ -817,6 +817,94 @@ LOCATION:6-207\, Корпус 6
 DESCRIPTION:Ураков Айрат Ренатович\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:ed361e30081d3cea@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T080000
+DTEND;TZID=Asia/Yekaterinburg:20270210T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Верхотурова Галина Николаевна\n1 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:7d3402cbb4b2fc62@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T080000
+DTEND;TZID=Asia/Yekaterinburg:20270217T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Верхотурова Галина Николаевна\n1 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:d0e3cc54795bcb88@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T080000
+DTEND;TZID=Asia/Yekaterinburg:20270224T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Верхотурова Галина Николаевна\n1 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:69c1f102cb328b5d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T080000
+DTEND;TZID=Asia/Yekaterinburg:20270303T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Верхотурова Галина Николаевна\n1 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:8bb83ad04ccb22da@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T080000
+DTEND;TZID=Asia/Yekaterinburg:20270310T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Верхотурова Галина Николаевна\n1 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:a72413a68fefab6c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T080000
+DTEND;TZID=Asia/Yekaterinburg:20270317T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Верхотурова Галина Николаевна\n1 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:72a21915c9c2dadc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T080000
+DTEND;TZID=Asia/Yekaterinburg:20270324T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Верхотурова Галина Николаевна\n1 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:8c3f915b434d8a1c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T080000
+DTEND;TZID=Asia/Yekaterinburg:20270331T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Верхотурова Галина Николаевна\n1 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
 UID:511ae34432c40915@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260923T093500
@@ -885,6 +973,86 @@ SUMMARY:Инженерия знаний (лекция)
 LOCATION:6-101а\, Корпус 6
 DESCRIPTION:Шахмаметова Гюзель Радиковна\n2 па
  ра
+END:VEVENT
+BEGIN:VEVENT
+UID:336105cb219b606f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T093500
+DTEND;TZID=Asia/Yekaterinburg:20270210T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1c0b3f7c0916ebd0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T093500
+DTEND;TZID=Asia/Yekaterinburg:20270217T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4f6b75d22b29e6d1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T093500
+DTEND;TZID=Asia/Yekaterinburg:20270224T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4bcf912693e89bd7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T093500
+DTEND;TZID=Asia/Yekaterinburg:20270303T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a2e6454f55a8f3a3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T093500
+DTEND;TZID=Asia/Yekaterinburg:20270310T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8777dc7312272716@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T093500
+DTEND;TZID=Asia/Yekaterinburg:20270317T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:caf9fba4448253b3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T093500
+DTEND;TZID=Asia/Yekaterinburg:20270324T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e936900371a055f6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T093500
+DTEND;TZID=Asia/Yekaterinburg:20270331T105500
+SUMMARY:Интеллектуальный анализ данных (лек
+ ция)
+LOCATION:6-101а\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:2321fb548b296f2d@uust-schedule
@@ -1800,6 +1968,96 @@ SUMMARY:Логическое программирование (лекция
  )
 LOCATION:6-313\, Корпус 6
 DESCRIPTION:Ризванов Дмитрий Анварович\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ff06f1679fbb8ced@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T080000
+DTEND;TZID=Asia/Yekaterinburg:20270212T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a3e75c4ab36d1a87@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T080000
+DTEND;TZID=Asia/Yekaterinburg:20270219T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1b033b0d34817575@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T080000
+DTEND;TZID=Asia/Yekaterinburg:20270226T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:852cdcfc7a2e2342@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T080000
+DTEND;TZID=Asia/Yekaterinburg:20270305T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9b7a41ade4c08941@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T080000
+DTEND;TZID=Asia/Yekaterinburg:20270312T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d8c675b080497fc4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T080000
+DTEND;TZID=Asia/Yekaterinburg:20270319T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0d8a814cf8bbd2c9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T080000
+DTEND;TZID=Asia/Yekaterinburg:20270326T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:89cae75eb06ffd0e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T080000
+DTEND;TZID=Asia/Yekaterinburg:20270402T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ce501cbcec4089d6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T080000
+DTEND;TZID=Asia/Yekaterinburg:20270409T092000
+SUMMARY:Основы машинного обучения и анализ д
+ анных (лекция)
+LOCATION:6-313\, Корпус 6
+DESCRIPTION:Сазонова Екатерина Юрьевна\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3fc41f28cc3248e0@uust-schedule

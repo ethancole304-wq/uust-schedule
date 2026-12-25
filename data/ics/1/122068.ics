@@ -1229,6 +1229,86 @@ DESCRIPTION:ПРО-209Б\n1 пара\nНачало экзамена в 09:0
  0 ч
 END:VEVENT
 BEGIN:VEVENT
+UID:e4b8d1a28d8f0e9e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T080000
+DTEND;TZID=Asia/Yekaterinburg:20270210T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6bc366e18d4f5cb8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T080000
+DTEND;TZID=Asia/Yekaterinburg:20270217T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bf8a6c175d55efde@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T080000
+DTEND;TZID=Asia/Yekaterinburg:20270224T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5219b87181eb949b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T080000
+DTEND;TZID=Asia/Yekaterinburg:20270303T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e16232b0d2cb71ab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T080000
+DTEND;TZID=Asia/Yekaterinburg:20270310T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:04a2385a2d6d0f1c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T080000
+DTEND;TZID=Asia/Yekaterinburg:20270317T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b4cd3f96085381b0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T080000
+DTEND;TZID=Asia/Yekaterinburg:20270324T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e114b16003ed3bc3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T080000
+DTEND;TZID=Asia/Yekaterinburg:20270331T092000
+SUMMARY:Системы автоматизированного проект
+ ирования (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-АН-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:dea29769ca6d9482@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261209T080000

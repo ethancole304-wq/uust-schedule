@@ -1032,6 +1032,126 @@ LOCATION:304\, УК-3-4
 DESCRIPTION:ТБ-501Бз\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:cb9bfb4bea6a09b4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270204T131000
+DTEND;TZID=Asia/Yekaterinburg:20270204T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:32c874eb069dd64d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T131000
+DTEND;TZID=Asia/Yekaterinburg:20270211T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ffeb533da4f6281b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T131000
+DTEND;TZID=Asia/Yekaterinburg:20270218T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:262e3a41f73f3acf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T131000
+DTEND;TZID=Asia/Yekaterinburg:20270225T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f8e67fab38f1fb9a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T131000
+DTEND;TZID=Asia/Yekaterinburg:20270304T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aa6bdd294d304c25@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T131000
+DTEND;TZID=Asia/Yekaterinburg:20270311T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:79374a54f0a6b0e4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T131000
+DTEND;TZID=Asia/Yekaterinburg:20270318T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:47c0dbdeba5e0fe9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T131000
+DTEND;TZID=Asia/Yekaterinburg:20270325T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d795781063928702@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T131000
+DTEND;TZID=Asia/Yekaterinburg:20270401T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4e8f4d27409791ab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T131000
+DTEND;TZID=Asia/Yekaterinburg:20270408T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9b0c749b0ee1219a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T131000
+DTEND;TZID=Asia/Yekaterinburg:20270415T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cb4c0d7f873a331d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270422T131000
+DTEND;TZID=Asia/Yekaterinburg:20270422T143000
+SUMMARY:Аэрогидродинамика систем экобиозащ
+ иты (лекция)
+LOCATION:305\, УК-3-4
+DESCRIPTION:ТБ-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:e4aa06f59305fbd4@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270114T131000
