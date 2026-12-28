@@ -46,6 +46,76 @@ LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-203Мз\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:242eeb9d488a452d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T093500
+DTEND;TZID=Asia/Yekaterinburg:20270208T105500
+SUMMARY:Введение в искусственный интеллект (
+ лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ТОП-106Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:422541147e2a1c7f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T093500
+DTEND;TZID=Asia/Yekaterinburg:20270215T105500
+SUMMARY:Введение в искусственный интеллект (
+ лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ТОП-106Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ad100098bf01f2f8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T093500
+DTEND;TZID=Asia/Yekaterinburg:20270301T105500
+SUMMARY:Введение в искусственный интеллект (
+ лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ТОП-106Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f3aac43f4d298a94@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T093500
+DTEND;TZID=Asia/Yekaterinburg:20270315T105500
+SUMMARY:Введение в искусственный интеллект (
+ лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ТОП-106Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c94ee7141c98bd85@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T093500
+DTEND;TZID=Asia/Yekaterinburg:20270322T105500
+SUMMARY:Введение в искусственный интеллект (
+ лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ТОП-106Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ad69dc69a5990efd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T093500
+DTEND;TZID=Asia/Yekaterinburg:20270329T105500
+SUMMARY:Введение в искусственный интеллект (
+ лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ТОП-106Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:787cb439ea704c11@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T093500
+DTEND;TZID=Asia/Yekaterinburg:20270405T105500
+SUMMARY:Введение в искусственный интеллект (
+ лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ТОП-106Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:bd9d1fdbff586ed1@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261109T093500
