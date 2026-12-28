@@ -219,6 +219,16 @@ LOCATION:Асинхронно
 DESCRIPTION:ФС-ИИ-201М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d272946ec907f184@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T182000
+DTEND;TZID=Asia/Yekaterinburg:20270111T194000
+SUMMARY:Методология программной инженерии (
+ консультация экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:6f0d7eca98b52e5b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260928T182000
@@ -1072,6 +1082,16 @@ DTSTART;TZID=Asia/Yekaterinburg:20261021T182000
 DTEND;TZID=Asia/Yekaterinburg:20261021T194000
 SUMMARY:Методология программной инженерии (
  лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-103Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:393363405b0cb65d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T182000
+DTEND;TZID=Asia/Yekaterinburg:20270113T194000
+SUMMARY:Методология программной инженерии (
+ экзамен)
 LOCATION:Асинхронно
 DESCRIPTION:ПРО-ТРСИИ-103Моз\n7 пара
 END:VEVENT

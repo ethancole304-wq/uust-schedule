@@ -1352,6 +1352,18 @@ LOCATION:6-512\, Корпус 6
 DESCRIPTION:ИКТС-401С\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:911eca8e18120b83@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T113500
+DTEND;TZID=Asia/Yekaterinburg:20270211T125500
+SUMMARY:Производственная практика 1 (научно-
+ исследовательская работа) (производстве
+ нная/учебная/преддипломная практика)
+LOCATION:6-512\, Корпус 6
+DESCRIPTION:ИКТ-401Бз\n3 пара\nначало собрания в 11
+ .00
+END:VEVENT
+BEGIN:VEVENT
 UID:0b269457e908c5e0@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261015T113500
@@ -1474,18 +1486,6 @@ SUMMARY:Оптические системы передачи (практи
  ка)
 LOCATION:6-513\, Корпус 6
 DESCRIPTION:ИКТ-401Б\n5 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:1d4f5acf2fb6feec@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270211T151000
-DTEND;TZID=Asia/Yekaterinburg:20270211T163000
-SUMMARY:Производственная практика 1 (научно-
- исследовательская работа) (производстве
- нная/учебная/преддипломная практика)
-LOCATION:6-512\, Корпус 6
-DESCRIPTION:ИКТ-401Бз\n5 пара\nначало собрания в 14
- .30
 END:VEVENT
 BEGIN:VEVENT
 UID:17f756cccfe73c14@uust-schedule

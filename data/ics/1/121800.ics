@@ -260,6 +260,16 @@ LOCATION:6-415\, Корпус 6
 DESCRIPTION:МО-МОВКС-203М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:6cc1c08d98159e92@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T182000
+DTEND;TZID=Asia/Yekaterinburg:20270111T194000
+SUMMARY:Нейросетевые технологии (консультац
+ ия экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-202Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:8e0efd1943795ca8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260921T182000
@@ -1189,6 +1199,15 @@ DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260923T182000
 DTEND;TZID=Asia/Yekaterinburg:20260923T194000
 SUMMARY:Нейросетевые технологии (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-202Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:509413e20f37ffac@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T182000
+DTEND;TZID=Asia/Yekaterinburg:20270113T194000
+SUMMARY:Нейросетевые технологии (экзамен)
 LOCATION:Асинхронно
 DESCRIPTION:ПРО-ТРСИИ-202Моз\n7 пара
 END:VEVENT

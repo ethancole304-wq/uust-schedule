@@ -17,6 +17,26 @@ TZNAME:+05
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ea6940ddaf19664e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T080000
+DTEND;TZID=Asia/Yekaterinburg:20270111T092000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:УТС-201Бз\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c887ada065be667a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T093500
+DTEND;TZID=Asia/Yekaterinburg:20270111T105500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:УТС-201Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:0f5b170dd0be3d8b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261102T113500
@@ -226,6 +246,26 @@ DTEND;TZID=Asia/Yekaterinburg:20261005T211500
 SUMMARY:Веб-дизайн (лекция)
 LOCATION:6-416\, Корпус 6
 DESCRIPTION:ПРО-ИТ-104М\n8 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:015c8dfcca0be6f4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270112T080000
+DTEND;TZID=Asia/Yekaterinburg:20270112T092000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:УТС-201Бз\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:06405b1eac6bcecf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270112T093500
+DTEND;TZID=Asia/Yekaterinburg:20270112T105500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:УТС-201Бз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:28db610cb879b363@uust-schedule
@@ -456,6 +496,16 @@ SUMMARY:Управление качеством при разработке
   веб-приложений (лаб.)
 LOCATION:Уточняется
 DESCRIPTION:ПРО-ИТ-104М\n9 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:206cd3ba1234bd08@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T080000
+DTEND;TZID=Asia/Yekaterinburg:20270113T092000
+SUMMARY:Основы современных цифровых техноло
+ гий (консультация экзамена)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:УТС-201Бз\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1fd1bfac9d4e031e@uust-schedule
@@ -1480,6 +1530,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261030T125500
 SUMMARY:Основы современных цифровых техноло
  гий (лекция)
 LOCATION:Асинхронно
+DESCRIPTION:УТС-201Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7e8e79e85afd13b5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270115T113500
+DTEND;TZID=Asia/Yekaterinburg:20270115T125500
+SUMMARY:Основы современных цифровых техноло
+ гий (экзамен)
+LOCATION:1-112\, Корпус 1
 DESCRIPTION:УТС-201Бз\n3 пара
 END:VEVENT
 BEGIN:VEVENT

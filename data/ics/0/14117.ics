@@ -35,6 +35,27 @@ LOCATION:Асинхронно
 DESCRIPTION:Сметанина Ольга Николаевна\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:e6be66f338eef296@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T182000
+DTEND;TZID=Asia/Yekaterinburg:20270111T194000
+SUMMARY:Нейросетевые технологии (консультац
+ ия экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:Нургаянова Ольга Сергеевна\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7346d0f5ceacfed6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T182000
+DTEND;TZID=Asia/Yekaterinburg:20270118T194000
+SUMMARY:Технологии и системы искусственного
+  интеллекта (консультация экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:Ризванов Дмитрий Анварович\n7 пара\
+ nНачало консультации в 19:00
+END:VEVENT
+BEGIN:VEVENT
 UID:7adf8b597b7a1c17@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260921T182000
@@ -82,6 +103,16 @@ SUMMARY:Управление данными и знаниями (лекци
  я)
 LOCATION:Асинхронно
 DESCRIPTION:Нургаянова Ольга Сергеевна\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e4e74742cdbef388@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T182000
+DTEND;TZID=Asia/Yekaterinburg:20270119T194000
+SUMMARY:Основы рекомендательных систем (кон
+ сультация экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:Богданова Диана Радиковна\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:00e3284be9949b6b@uust-schedule
@@ -137,6 +168,15 @@ DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260923T182000
 DTEND;TZID=Asia/Yekaterinburg:20260923T194000
 SUMMARY:Нейросетевые технологии (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Нургаянова Ольга Сергеевна\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5f89ec235c51f080@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T182000
+DTEND;TZID=Asia/Yekaterinburg:20270113T194000
+SUMMARY:Нейросетевые технологии (экзамен)
 LOCATION:Асинхронно
 DESCRIPTION:Нургаянова Ольга Сергеевна\n7 пара
 END:VEVENT
@@ -199,6 +239,17 @@ SUMMARY:Технологии и системы искусственного
   интеллекта (лаб.)
 LOCATION:Асинхронно
 DESCRIPTION:Ризванов Дмитрий Анварович\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a8b233a911333cb7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T182000
+DTEND;TZID=Asia/Yekaterinburg:20270120T194000
+SUMMARY:Технологии и системы искусственного
+  интеллекта (экзамен)
+LOCATION:Асинхронно
+DESCRIPTION:Ризванов Дмитрий Анварович\n7 пара\
+ nНачало экзамена в 19:00
 END:VEVENT
 BEGIN:VEVENT
 UID:2913293398804121@uust-schedule
@@ -413,6 +464,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261211T194000
 SUMMARY:Научный семинар (практика)
 LOCATION:Асинхронно
 DESCRIPTION:Амирханова Лилия Рифовна\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:17d4ad7c29c39dce@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T182000
+DTEND;TZID=Asia/Yekaterinburg:20270122T194000
+SUMMARY:Основы рекомендательных систем (экз
+ амен)
+LOCATION:Асинхронно
+DESCRIPTION:Богданова Диана Радиковна\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:60ea7149d8683504@uust-schedule

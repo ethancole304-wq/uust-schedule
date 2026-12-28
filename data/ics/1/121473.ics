@@ -406,6 +406,17 @@ LOCATION:Асинхронно
 DESCRIPTION:ИВТ-ИТБ-203Мз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:833e6e9bf51359f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T182000
+DTEND;TZID=Asia/Yekaterinburg:20270118T194000
+SUMMARY:Технологии и системы искусственного
+  интеллекта (консультация экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-202Моз\n7 пара\nНачало конс
+ ультации в 19:00
+END:VEVENT
+BEGIN:VEVENT
 UID:ed93992744e5b8dd@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261123T182000
@@ -1558,6 +1569,17 @@ SUMMARY:Технологии и системы искусственного
   интеллекта (лаб.)
 LOCATION:Асинхронно
 DESCRIPTION:ПРО-ТРСИИ-202Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb73ac069378363@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T182000
+DTEND;TZID=Asia/Yekaterinburg:20270120T194000
+SUMMARY:Технологии и системы искусственного
+  интеллекта (экзамен)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-202Моз\n7 пара\nНачало экза
+ мена в 19:00
 END:VEVENT
 BEGIN:VEVENT
 UID:fffbc2caef880773@uust-schedule

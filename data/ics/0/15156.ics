@@ -135,6 +135,16 @@ LOCATION:Асинхронно
 DESCRIPTION:Хазиев Зия Анварович\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:053c7373141fed2c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T182000
+DTEND;TZID=Asia/Yekaterinburg:20270111T194000
+SUMMARY:Методология программной инженерии (
+ консультация экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:Сметанина Ольга Николаевна\n7 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:3fadc6059dde6be2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261130T182000
@@ -298,6 +308,16 @@ DTSTART;TZID=Asia/Yekaterinburg:20261021T182000
 DTEND;TZID=Asia/Yekaterinburg:20261021T194000
 SUMMARY:Методология программной инженерии (
  лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:Сметанина Ольга Николаевна\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a9e5fbd32591d7c8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270113T182000
+DTEND;TZID=Asia/Yekaterinburg:20270113T194000
+SUMMARY:Методология программной инженерии (
+ экзамен)
 LOCATION:Асинхронно
 DESCRIPTION:Сметанина Ольга Николаевна\n7 пара
 END:VEVENT

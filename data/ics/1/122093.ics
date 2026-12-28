@@ -1242,6 +1242,16 @@ LOCATION:6-417\, Корпус 6
 DESCRIPTION:МО-МОВКС-203М\n7 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:c44e2b3f1e642b44@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T182000
+DTEND;TZID=Asia/Yekaterinburg:20270119T194000
+SUMMARY:Основы рекомендательных систем (кон
+ сультация экзамена)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-202Моз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:7c7a8b5a9cd2394f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261117T182000
@@ -3381,6 +3391,16 @@ SUMMARY:Экономика программной инженерии (ла
  б.)
 LOCATION:6-101а\, Корпус 6
 DESCRIPTION:ПРО-306Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7263dd0bc63e0fd0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T182000
+DTEND;TZID=Asia/Yekaterinburg:20270122T194000
+SUMMARY:Основы рекомендательных систем (экз
+ амен)
+LOCATION:Асинхронно
+DESCRIPTION:ПРО-ТРСИИ-202Моз\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:288925af7d51c9fb@uust-schedule
