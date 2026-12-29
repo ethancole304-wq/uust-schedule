@@ -37,6 +37,16 @@ LOCATION:1-112\, Корпус 1
 DESCRIPTION:УТС-201Бз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:3b1570b27a0e0abe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T113500
+DTEND;TZID=Asia/Yekaterinburg:20270125T125500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-121\, Корпус 1
+DESCRIPTION:ИКТ-304Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:0f5b170dd0be3d8b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261102T113500
@@ -56,6 +66,16 @@ SUMMARY:Основы современных цифровых техноло
 LOCATION:7-204\, Корпус 7
 DESCRIPTION:ЭЭ-302Бз\n4 пара\nна кафедре ин языка 1
   корпус 3 этаж
+END:VEVENT
+BEGIN:VEVENT
+UID:2a55520dcc5e7568@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T131000
+DTEND;TZID=Asia/Yekaterinburg:20270125T143000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-121\, Корпус 1
+DESCRIPTION:ИКТ-304Бз\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a0bbf4a97d2073ae@uust-schedule
@@ -87,6 +107,16 @@ SUMMARY:Основы современных цифровых техноло
  гий (лекция)
 LOCATION:7-201\, Корпус 7
 DESCRIPTION:ЭЭ-302Бз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9b50799737db8191@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T151000
+DTEND;TZID=Asia/Yekaterinburg:20270125T163000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-103\, Корпус 1
+DESCRIPTION:ИКТ-304Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:e0c88a19506b632c@uust-schedule
@@ -174,6 +204,26 @@ LOCATION:6-307\, Корпус 6
 DESCRIPTION:ПРО-ИТ-АН-101М\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:b4e203c3ed4dd01c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T164500
+DTEND;TZID=Asia/Yekaterinburg:20270118T180500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-121\, Корпус 1
+DESCRIPTION:ИКТ-304Бз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d21bdf508ff7e026@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270125T164500
+DTEND;TZID=Asia/Yekaterinburg:20270125T180500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-103\, Корпус 1
+DESCRIPTION:ИКТ-304Бз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:9081bbedc2cb0cfa@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261026T164500
@@ -210,6 +260,16 @@ DTEND;TZID=Asia/Yekaterinburg:20260914T194000
 SUMMARY:Архитектура веб-приложений (лаб.)
 LOCATION:6-413\, Корпус 6
 DESCRIPTION:ПРО-ИТ-104М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:54c1a84445663690@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T182000
+DTEND;TZID=Asia/Yekaterinburg:20270118T194000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-121\, Корпус 1
+DESCRIPTION:ИКТ-304Бз\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:f373833fcf75efd5@uust-schedule
@@ -268,6 +328,46 @@ LOCATION:1-114\, Корпус 1
 DESCRIPTION:УТС-201Бз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:b25f5384a104c141@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T113500
+DTEND;TZID=Asia/Yekaterinburg:20270126T125500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-121\, Корпус 1
+DESCRIPTION:ИКТ-303Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d7def5734581a16a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T131000
+DTEND;TZID=Asia/Yekaterinburg:20270126T143000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-121\, Корпус 1
+DESCRIPTION:ИКТ-303Бз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:67f7708bc9a88fab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T151000
+DTEND;TZID=Asia/Yekaterinburg:20270119T163000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-121\, Корпус 1
+DESCRIPTION:ИКТ-303Бз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:35d87924c9cf05c7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T151000
+DTEND;TZID=Asia/Yekaterinburg:20270126T163000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-121\, Корпус 1
+DESCRIPTION:ИКТ-303Бз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:28db610cb879b363@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261020T164500
@@ -302,6 +402,26 @@ DTEND;TZID=Asia/Yekaterinburg:20261103T180500
 SUMMARY:Веб-дизайн (лаб.)
 LOCATION:Уточняется
 DESCRIPTION:ПРО-ИТ-104М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7db6cfec79a28f61@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T164500
+DTEND;TZID=Asia/Yekaterinburg:20270119T180500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-121\, Корпус 1
+DESCRIPTION:ИКТ-303Бз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c28dc4b44fb91d98@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T164500
+DTEND;TZID=Asia/Yekaterinburg:20270126T180500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-121\, Корпус 1
+DESCRIPTION:ИКТ-303Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:953fd82da489c0a5@uust-schedule
@@ -1258,6 +1378,26 @@ LOCATION:6-413\, Корпус 6
 DESCRIPTION:ПРО-404Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:0f53c69a0124ea6b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T151000
+DTEND;TZID=Asia/Yekaterinburg:20270121T163000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-103\, Корпус 1
+DESCRIPTION:ЭЭ-302Бз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3f6a2c05c241697a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270128T151000
+DTEND;TZID=Asia/Yekaterinburg:20270128T163000
+SUMMARY:Основы современных цифровых техноло
+ гий (практика)
+LOCATION:101\, Корпус 9
+DESCRIPTION:ЭЭ-302Бз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:94b149e62de0a84f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260910T164500
@@ -1310,6 +1450,26 @@ DTEND;TZID=Asia/Yekaterinburg:20261105T180500
 SUMMARY:Веб-дизайн (лаб.)
 LOCATION:Уточняется
 DESCRIPTION:ПРО-ИТ-104М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a083c8c060974801@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270121T164500
+DTEND;TZID=Asia/Yekaterinburg:20270121T180500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-103\, Корпус 1
+DESCRIPTION:ЭЭ-302Бз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c9525266fe3794f4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270128T164500
+DTEND;TZID=Asia/Yekaterinburg:20270128T180500
+SUMMARY:Основы современных цифровых техноло
+ гий (практика)
+LOCATION:101\, Корпус 9
+DESCRIPTION:ЭЭ-302Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c45e3af6961ee9a7@uust-schedule
@@ -1404,6 +1564,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261105T194000
 SUMMARY:Веб-дизайн (лаб.)
 LOCATION:Уточняется
 DESCRIPTION:ПРО-ИТ-104М\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5148125b1a0a9fab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270128T182000
+DTEND;TZID=Asia/Yekaterinburg:20270128T194000
+SUMMARY:Основы современных цифровых техноло
+ гий (консультация экзамена)
+LOCATION:101\, Корпус 9
+DESCRIPTION:ЭЭ-302Бз\n7 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:5ac753cd97ee5f39@uust-schedule
@@ -1543,6 +1713,16 @@ LOCATION:1-112\, Корпус 1
 DESCRIPTION:УТС-201Бз\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:efdc918e7ca07436@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T113500
+DTEND;TZID=Asia/Yekaterinburg:20270122T125500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-103\, Корпус 1
+DESCRIPTION:ЭЭ-302Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:3357dcfb1991814b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261030T131000
@@ -1551,6 +1731,26 @@ SUMMARY:Основы современных цифровых техноло
  гий (лекция)
 LOCATION:Асинхронно
 DESCRIPTION:УТС-201Бз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:323fff37007e6fad@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T131000
+DTEND;TZID=Asia/Yekaterinburg:20270122T143000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-103\, Корпус 1
+DESCRIPTION:ЭЭ-302Бз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6bccdbe3e1e7152c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T151000
+DTEND;TZID=Asia/Yekaterinburg:20270122T163000
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-103\, Корпус 1
+DESCRIPTION:ЭЭ-302Бз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:900df292450fdd6e@uust-schedule
@@ -1619,6 +1819,26 @@ DTEND;TZID=Asia/Yekaterinburg:20261016T180500
 SUMMARY:Веб-дизайн (лекция)
 LOCATION:6-204\, Корпус 6
 DESCRIPTION:ПРО-ИТ-АН-101М\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:893f5db6e2bec188@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270122T164500
+DTEND;TZID=Asia/Yekaterinburg:20270122T180500
+SUMMARY:Основы современных цифровых техноло
+ гий (лаб.)
+LOCATION:1-103\, Корпус 1
+DESCRIPTION:ЭЭ-302Бз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0d9e273fe2ed4073@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270129T164500
+DTEND;TZID=Asia/Yekaterinburg:20270129T180500
+SUMMARY:Основы современных цифровых техноло
+ гий (экзамен)
+LOCATION:101\, Корпус 9
+DESCRIPTION:ЭЭ-302Бз\n6 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1f37917aac1abf4f@uust-schedule

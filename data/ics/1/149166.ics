@@ -588,6 +588,106 @@ LOCATION:6-202\, Корпус 6
 DESCRIPTION:ТОП-106Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:849dfe4d17f9593a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T113500
+DTEND;TZID=Asia/Yekaterinburg:20270209T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c96de89526e3c22c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T113500
+DTEND;TZID=Asia/Yekaterinburg:20270216T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b062afe9c4d32c6a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T113500
+DTEND;TZID=Asia/Yekaterinburg:20270302T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cacd5b187104a342@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T113500
+DTEND;TZID=Asia/Yekaterinburg:20270316T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0e9c5599c019ae2a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T113500
+DTEND;TZID=Asia/Yekaterinburg:20270323T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cd6f8960dc054154@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T113500
+DTEND;TZID=Asia/Yekaterinburg:20270330T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dfacf3b8db9119f7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T113500
+DTEND;TZID=Asia/Yekaterinburg:20270406T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e6eaec216d7f983f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T113500
+DTEND;TZID=Asia/Yekaterinburg:20270413T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b78ab9993fd95dd7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T113500
+DTEND;TZID=Asia/Yekaterinburg:20270420T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:eab84a4c336005b8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270427T113500
+DTEND;TZID=Asia/Yekaterinburg:20270427T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:129f7e294b8be703@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270504T113500
@@ -1629,6 +1729,66 @@ LOCATION:6-207\, Корпус 6
 DESCRIPTION:ТОП-105Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:a83c573716a6a08a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270428T093500
+DTEND;TZID=Asia/Yekaterinburg:20270428T105500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3b70466a58453f35@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270505T093500
+DTEND;TZID=Asia/Yekaterinburg:20270505T105500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f2eb760bd0e0759f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270512T093500
+DTEND;TZID=Asia/Yekaterinburg:20270512T105500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0ce5ddc4594548a0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270519T093500
+DTEND;TZID=Asia/Yekaterinburg:20270519T105500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aa1a3383c8c147a2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270526T093500
+DTEND;TZID=Asia/Yekaterinburg:20270526T105500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:abc63b5d30f1491b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270602T093500
+DTEND;TZID=Asia/Yekaterinburg:20270602T105500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-107Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:1e9d58f0668eab94@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270203T093500
@@ -1909,6 +2069,126 @@ LOCATION:6-517\, Корпус 6
 DESCRIPTION:ПРО-112Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:88c77c6341a24a4b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270505T113500
+DTEND;TZID=Asia/Yekaterinburg:20270505T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6bb6764b2723cada@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270512T113500
+DTEND;TZID=Asia/Yekaterinburg:20270512T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cb40457f1d53015a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270519T113500
+DTEND;TZID=Asia/Yekaterinburg:20270519T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b6c7fe9ee160f87d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270526T113500
+DTEND;TZID=Asia/Yekaterinburg:20270526T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cce7c6185d28e78f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270602T113500
+DTEND;TZID=Asia/Yekaterinburg:20270602T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4c38059d87dc2e34@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T113500
+DTEND;TZID=Asia/Yekaterinburg:20270210T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:345edad44382e026@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T113500
+DTEND;TZID=Asia/Yekaterinburg:20270217T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:617b5cc34d3b1a97@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T113500
+DTEND;TZID=Asia/Yekaterinburg:20270224T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e51108b42699ed21@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T113500
+DTEND;TZID=Asia/Yekaterinburg:20270303T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a83549569a4d25d0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T113500
+DTEND;TZID=Asia/Yekaterinburg:20270310T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:11e33cf7e44b9a6a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T113500
+DTEND;TZID=Asia/Yekaterinburg:20270317T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0f3b52854dd1e044@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T113500
+DTEND;TZID=Asia/Yekaterinburg:20270324T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a35a5f0b3c720a93@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260909T113500
@@ -1986,6 +2266,116 @@ DTEND;TZID=Asia/Yekaterinburg:20260930T143000
 SUMMARY:Дискретная математика и математичес
  кая логика (лекция)
 LOCATION:6-415\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:38815c9b9ebc39fd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T131000
+DTEND;TZID=Asia/Yekaterinburg:20270217T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f43c924d72d3f0a4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T131000
+DTEND;TZID=Asia/Yekaterinburg:20270224T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c037a5fdbd82bb04@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T131000
+DTEND;TZID=Asia/Yekaterinburg:20270303T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c66a98a294e99f63@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T131000
+DTEND;TZID=Asia/Yekaterinburg:20270310T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:58226fdddf1082c2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T131000
+DTEND;TZID=Asia/Yekaterinburg:20270317T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:470f50ceeff6c827@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T131000
+DTEND;TZID=Asia/Yekaterinburg:20270324T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0c5fc01e3e4afac6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T131000
+DTEND;TZID=Asia/Yekaterinburg:20270331T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dd3aedc9bd42a246@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T131000
+DTEND;TZID=Asia/Yekaterinburg:20270407T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0f19777a7f804e71@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270414T131000
+DTEND;TZID=Asia/Yekaterinburg:20270414T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ab85050197569a95@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270421T131000
+DTEND;TZID=Asia/Yekaterinburg:20270421T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ТОП-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:268e792ef9d03b7d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270428T131000
+DTEND;TZID=Asia/Yekaterinburg:20270428T143000
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-201\, Корпус 6
 DESCRIPTION:ТОП-108Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
@@ -2392,6 +2782,15 @@ DESCRIPTION:МО-109Б\n1 пара\nНачало экзамена в 09:00
  ч
 END:VEVENT
 BEGIN:VEVENT
+UID:1d4d87241e2fd64a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T080000
+DTEND;TZID=Asia/Yekaterinburg:20270211T092000
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:69a2b3c520b32207@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261224T080000
@@ -2648,6 +3047,141 @@ DESCRIPTION:МО-109Б\n2 пара\nНачало экзамена в 09:00
  ч
 END:VEVENT
 BEGIN:VEVENT
+UID:dda1c965ddd588c8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T093500
+DTEND;TZID=Asia/Yekaterinburg:20270211T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8d83d5ef7b48276e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T093500
+DTEND;TZID=Asia/Yekaterinburg:20270218T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:11b69497b6b12cdf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T093500
+DTEND;TZID=Asia/Yekaterinburg:20270225T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9ff11e4f5c7b0488@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T093500
+DTEND;TZID=Asia/Yekaterinburg:20270304T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6a00c2860e688d51@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T093500
+DTEND;TZID=Asia/Yekaterinburg:20270311T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7df45fd9c572bb04@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T093500
+DTEND;TZID=Asia/Yekaterinburg:20270318T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6c852fc8c23969a0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T093500
+DTEND;TZID=Asia/Yekaterinburg:20270325T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4e9b23685c68df63@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T093500
+DTEND;TZID=Asia/Yekaterinburg:20270401T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9343ae43ace8875f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T093500
+DTEND;TZID=Asia/Yekaterinburg:20270408T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2e9a1b5a6ba2a4b1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T093500
+DTEND;TZID=Asia/Yekaterinburg:20270415T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:09b7044eaa599420@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270422T093500
+DTEND;TZID=Asia/Yekaterinburg:20270422T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6610c50047b0d7d4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270429T093500
+DTEND;TZID=Asia/Yekaterinburg:20270429T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:67b5f65b2cd31700@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270506T093500
+DTEND;TZID=Asia/Yekaterinburg:20270506T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:311a1abcb1c7ec3a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270513T093500
+DTEND;TZID=Asia/Yekaterinburg:20270513T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9359162b8fde50f9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270520T093500
+DTEND;TZID=Asia/Yekaterinburg:20270520T105500
+SUMMARY:Дискретная математика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ФИИТ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:9676566db81b636d@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261224T093500
@@ -2755,6 +3289,166 @@ SUMMARY:Дискретная математика и математичес
  кая логика (практика)
 LOCATION:6-416\, Корпус 6
 DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c4f94097cc50ded0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T113500
+DTEND;TZID=Asia/Yekaterinburg:20270211T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:533929ba389aebcd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T113500
+DTEND;TZID=Asia/Yekaterinburg:20270218T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ac5d0e61b29bfbf6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T113500
+DTEND;TZID=Asia/Yekaterinburg:20270225T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0ffdbb6d882eac45@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T113500
+DTEND;TZID=Asia/Yekaterinburg:20270304T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:48217d2c8cda9535@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T113500
+DTEND;TZID=Asia/Yekaterinburg:20270311T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:eeaa2f5a8905396b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T113500
+DTEND;TZID=Asia/Yekaterinburg:20270318T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:132cacddf2c1270b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T113500
+DTEND;TZID=Asia/Yekaterinburg:20270325T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3bd3b20d18f430e2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T113500
+DTEND;TZID=Asia/Yekaterinburg:20270401T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4dd763a8b0eb6ed2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T113500
+DTEND;TZID=Asia/Yekaterinburg:20270408T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:362eda203ad21817@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T113500
+DTEND;TZID=Asia/Yekaterinburg:20270415T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ab385b457c77ccf1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270422T113500
+DTEND;TZID=Asia/Yekaterinburg:20270422T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0acb076226275672@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270429T113500
+DTEND;TZID=Asia/Yekaterinburg:20270429T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fa75a57c9bd5cfb6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270506T113500
+DTEND;TZID=Asia/Yekaterinburg:20270506T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:70ae7dccd48c9936@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270513T113500
+DTEND;TZID=Asia/Yekaterinburg:20270513T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:636860d94cd10027@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270520T113500
+DTEND;TZID=Asia/Yekaterinburg:20270520T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:35ffc11e6ed049cb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270527T113500
+DTEND;TZID=Asia/Yekaterinburg:20270527T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (практика)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:33178c37dedf454c@uust-schedule

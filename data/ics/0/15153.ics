@@ -1450,6 +1450,78 @@ LOCATION:305\, Корпус 9
 DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:608e3d6447c80419@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T131000
+DTEND;TZID=Asia/Yekaterinburg:20270310T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:1-425\, Корпус 1
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:68b12bb71baa1199@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T131000
+DTEND;TZID=Asia/Yekaterinburg:20270317T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:1-425\, Корпус 1
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:98e8fe8ff7d4801e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T131000
+DTEND;TZID=Asia/Yekaterinburg:20270324T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:1-425\, Корпус 1
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:53fd83061c28a741@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T131000
+DTEND;TZID=Asia/Yekaterinburg:20270331T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:1-425\, Корпус 1
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e07b2ec9b73f4864@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270407T131000
+DTEND;TZID=Asia/Yekaterinburg:20270407T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:1-425\, Корпус 1
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b48f6d995e05140b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270414T131000
+DTEND;TZID=Asia/Yekaterinburg:20270414T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:1-425\, Корпус 1
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7985e7646fdd02e1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270421T131000
+DTEND;TZID=Asia/Yekaterinburg:20270421T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:1-425\, Корпус 1
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4b83beb6ebb88962@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270428T131000
+DTEND;TZID=Asia/Yekaterinburg:20270428T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:1-425\, Корпус 1
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:c18ec5b43702af7c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261014T131000
@@ -2643,6 +2715,78 @@ DESCRIPTION:Шерыхалина Наталия Михайловна\n4 п
  ара
 END:VEVENT
 BEGIN:VEVENT
+UID:2690763735c18c9a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T131000
+DTEND;TZID=Asia/Yekaterinburg:20270312T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:302\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:acb72dd8a01ae5fb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T131000
+DTEND;TZID=Asia/Yekaterinburg:20270319T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:302\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:adeeb285965f9bcc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T131000
+DTEND;TZID=Asia/Yekaterinburg:20270326T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:302\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7e936a5b489f32f7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T131000
+DTEND;TZID=Asia/Yekaterinburg:20270402T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:302\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:324fb852045e9fe6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T131000
+DTEND;TZID=Asia/Yekaterinburg:20270409T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:302\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ca01d0b30bc7304d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270416T131000
+DTEND;TZID=Asia/Yekaterinburg:20270416T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:302\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b8ffee3bdc1782c1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270423T131000
+DTEND;TZID=Asia/Yekaterinburg:20270423T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:302\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:921323da7a49062e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270430T131000
+DTEND;TZID=Asia/Yekaterinburg:20270430T143000
+SUMMARY:Иностранный язык (практика)
+LOCATION:302\, Корпус 9
+DESCRIPTION:Ишбердина Миляуша Флюровна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:64183253ce315827@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261016T131000
@@ -2850,6 +2994,78 @@ DESCRIPTION:Саитбатталов Искандер Расулевич\n6
   пара
 END:VEVENT
 BEGIN:VEVENT
+UID:8b50fad6c1d0e73f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T093500
+DTEND;TZID=Asia/Yekaterinburg:20270220T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c43ae2dbca5a5d83@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T093500
+DTEND;TZID=Asia/Yekaterinburg:20270227T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ab6c81bb82acd11c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T093500
+DTEND;TZID=Asia/Yekaterinburg:20270306T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b6ffc943ddcbafcb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T093500
+DTEND;TZID=Asia/Yekaterinburg:20270313T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:000039109a941f38@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T093500
+DTEND;TZID=Asia/Yekaterinburg:20270320T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c201883616331cc2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T093500
+DTEND;TZID=Asia/Yekaterinburg:20270327T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1afeb8af1f394aa4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T093500
+DTEND;TZID=Asia/Yekaterinburg:20270403T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d5dd30fc8c111158@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T093500
+DTEND;TZID=Asia/Yekaterinburg:20270410T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:83d8e8050212285c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261107T113500
@@ -2936,6 +3152,78 @@ DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261226T113500
 DTEND;TZID=Asia/Yekaterinburg:20261226T125500
 SUMMARY:История России (практика)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8da1af4ba5d63812@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T113500
+DTEND;TZID=Asia/Yekaterinburg:20270410T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4017a719ab880e4f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T113500
+DTEND;TZID=Asia/Yekaterinburg:20270220T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1d50d09127d0189b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T113500
+DTEND;TZID=Asia/Yekaterinburg:20270227T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:762d401b75ddbbcd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T113500
+DTEND;TZID=Asia/Yekaterinburg:20270306T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a2dda3e43182600f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T113500
+DTEND;TZID=Asia/Yekaterinburg:20270313T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8a48572c26feaea6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T113500
+DTEND;TZID=Asia/Yekaterinburg:20270320T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2df6684420348302@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T113500
+DTEND;TZID=Asia/Yekaterinburg:20270327T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:Усова Юлия Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dbb8175875ee36ac@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T113500
+DTEND;TZID=Asia/Yekaterinburg:20270403T125500
+SUMMARY:История России (лекция)
 LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
 DESCRIPTION:Усова Юлия Сергеевна\n3 пара
 END:VEVENT

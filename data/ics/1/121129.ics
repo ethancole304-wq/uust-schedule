@@ -187,6 +187,15 @@ LOCATION:3-206\, Корпус 3
 DESCRIPTION:ЭБ-ЭББ-203Сзу\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:e2f076f464f9d82a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T151000
+DTEND;TZID=Asia/Yekaterinburg:20270208T163000
+SUMMARY:Контроль и ревизия (зачёт)
+LOCATION:3-206\, Корпус 3
+DESCRIPTION:ЭБ-553Сз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:8afd78e4d5386eb8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261019T151000
@@ -345,6 +354,15 @@ LOCATION:3-415\, Корпус 3
 DESCRIPTION:ЭБ-ЭБ-401С\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:5f0e82dabf7d2b04@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270127T093500
+DTEND;TZID=Asia/Yekaterinburg:20270127T105500
+SUMMARY:Деньги\, кредит и банки (лекция)
+LOCATION:3-315\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-302Сз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:0aba08dd151d35eb@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261021T093500
@@ -373,6 +391,15 @@ SUMMARY:Основы стартап-менеджмента и проект
  ной акселерации (практика)
 LOCATION:3-204\, Корпус 3
 DESCRIPTION:ИВТ-ИСУ-203Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1f3443327da5d2e0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270127T113500
+DTEND;TZID=Asia/Yekaterinburg:20270127T125500
+SUMMARY:Деньги\, кредит и банки (лекция)
+LOCATION:3-315\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-302Сз\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:cc6cf4986151daaf@uust-schedule

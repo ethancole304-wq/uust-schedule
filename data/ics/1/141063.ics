@@ -754,6 +754,26 @@ LOCATION:6-303а\, Корпус 6
 DESCRIPTION:ИСТ-АДМО-401Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:b70956ea00541eaa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T131000
+DTEND;TZID=Asia/Yekaterinburg:20270316T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:00bcd9212e7cc734@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T131000
+DTEND;TZID=Asia/Yekaterinburg:20270323T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:2ac92ab3baaef15b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261006T131000
@@ -1721,6 +1741,26 @@ LOCATION:6-309\, Корпус 6
 DESCRIPTION:ПРО-112Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:6624a927559e0006@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T080000
+DTEND;TZID=Asia/Yekaterinburg:20270304T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:95cfe7fdbdf997f6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T080000
+DTEND;TZID=Asia/Yekaterinburg:20270311T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:320b509cf011923a@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261008T080000
@@ -1778,6 +1818,26 @@ DTEND;TZID=Asia/Yekaterinburg:20261126T105500
 SUMMARY:Основы 3D-моделирования и визуализац
  ии данных (лаб.)
 LOCATION:6-309\, Корпус 6
+DESCRIPTION:ПРО-112Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2c90d70e557bee66@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T093500
+DTEND;TZID=Asia/Yekaterinburg:20270304T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ПРО-112Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9e566a5291365caa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T093500
+DTEND;TZID=Asia/Yekaterinburg:20270311T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
 DESCRIPTION:ПРО-112Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT

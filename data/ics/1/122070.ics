@@ -117,6 +117,66 @@ LOCATION:7-307\, Корпус 7
 DESCRIPTION:ПИ-110Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:557327659e3bc28f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T080000
+DTEND;TZID=Asia/Yekaterinburg:20270208T092000
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-111Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2f5c328d40aa614f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T080000
+DTEND;TZID=Asia/Yekaterinburg:20270215T092000
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-111Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6720bb620c152b32@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T080000
+DTEND;TZID=Asia/Yekaterinburg:20270301T092000
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-111Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c8b49eaec009d5ac@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T080000
+DTEND;TZID=Asia/Yekaterinburg:20270315T092000
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-111Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ec2b6cf7fd0835ae@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T080000
+DTEND;TZID=Asia/Yekaterinburg:20270322T092000
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-111Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6355271c9b5e3a30@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T080000
+DTEND;TZID=Asia/Yekaterinburg:20270329T092000
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-202\, Корпус 6
+DESCRIPTION:ПИ-111Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:93f9db162eddecec@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261026T093500

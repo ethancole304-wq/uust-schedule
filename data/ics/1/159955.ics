@@ -1853,6 +1853,78 @@ LOCATION:415\, Гуманитарный (Карла Маркса 3/1)
 DESCRIPTION:МО-ВП-205Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:9bb81347adecc78e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T093500
+DTEND;TZID=Asia/Yekaterinburg:20270220T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6ace8b6c77e35a15@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T093500
+DTEND;TZID=Asia/Yekaterinburg:20270227T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dcb75942aa484748@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T093500
+DTEND;TZID=Asia/Yekaterinburg:20270306T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5910716ee5be94d3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T093500
+DTEND;TZID=Asia/Yekaterinburg:20270313T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4507f5ac9ba7cdfa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T093500
+DTEND;TZID=Asia/Yekaterinburg:20270320T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:564fb6e6d71d019a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T093500
+DTEND;TZID=Asia/Yekaterinburg:20270327T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:abac48b734cc4e2f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T093500
+DTEND;TZID=Asia/Yekaterinburg:20270403T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:70722f57bdfee130@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T093500
+DTEND;TZID=Asia/Yekaterinburg:20270410T105500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:c4ba352fd507c3e7@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261031T093500
@@ -1972,6 +2044,78 @@ DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261226T113500
 DTEND;TZID=Asia/Yekaterinburg:20261226T125500
 SUMMARY:История России (практика)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:68a5e3717a83c15f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270410T113500
+DTEND;TZID=Asia/Yekaterinburg:20270410T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e5078c641775c321@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270220T113500
+DTEND;TZID=Asia/Yekaterinburg:20270220T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:88f094f12b8444b3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270227T113500
+DTEND;TZID=Asia/Yekaterinburg:20270227T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e937ed2436987ed2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270306T113500
+DTEND;TZID=Asia/Yekaterinburg:20270306T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:12df629ce5740fcb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270313T113500
+DTEND;TZID=Asia/Yekaterinburg:20270313T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:637ed89f5630a454@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270320T113500
+DTEND;TZID=Asia/Yekaterinburg:20270320T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a10ed2f41ae412ff@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270327T113500
+DTEND;TZID=Asia/Yekaterinburg:20270327T125500
+SUMMARY:История России (лекция)
+LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
+DESCRIPTION:ПРО-АН-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a12712cd00473259@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270403T113500
+DTEND;TZID=Asia/Yekaterinburg:20270403T125500
+SUMMARY:История России (лекция)
 LOCATION:609\, Гуманитарный (Карла Маркса 3/1)
 DESCRIPTION:ПРО-АН-104Б\n3 пара
 END:VEVENT

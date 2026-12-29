@@ -299,6 +299,123 @@ DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
  а
 END:VEVENT
 BEGIN:VEVENT
+UID:eb394bab2fe47dd8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T113500
+DTEND;TZID=Asia/Yekaterinburg:20270208T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0c3f1899956ff570@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T113500
+DTEND;TZID=Asia/Yekaterinburg:20270215T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:14eacb5f1d96ab6b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
+DTEND;TZID=Asia/Yekaterinburg:20270301T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c575c6f2b9878d73@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T113500
+DTEND;TZID=Asia/Yekaterinburg:20270315T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b94a4e6f4fa816@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T113500
+DTEND;TZID=Asia/Yekaterinburg:20270322T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e35c3143fc260384@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T113500
+DTEND;TZID=Asia/Yekaterinburg:20270329T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:964dc7784198ab89@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T113500
+DTEND;TZID=Asia/Yekaterinburg:20270405T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5aba65e02683ae12@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T113500
+DTEND;TZID=Asia/Yekaterinburg:20270412T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:75397c2082bb68d6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270419T113500
+DTEND;TZID=Asia/Yekaterinburg:20270419T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:56fa774bc25dd67d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270426T113500
+DTEND;TZID=Asia/Yekaterinburg:20270426T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9d7dd5ea5f095008@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270524T113500
+DTEND;TZID=Asia/Yekaterinburg:20270524T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2b85ff5233db24e5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270531T113500
+DTEND;TZID=Asia/Yekaterinburg:20270531T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:30daeecd2d691fad@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270607T113500
+DTEND;TZID=Asia/Yekaterinburg:20270607T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:6-305а\, Корпус 6
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:804a1f1fb5ef36ce@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260907T113500
@@ -829,6 +946,87 @@ DTEND;TZID=Asia/Yekaterinburg:20261222T092000
 SUMMARY:Алгебра и геометрия (практика)
 LOCATION:6-106\, Корпус 6
 DESCRIPTION:Гаянова Майя Марсовна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f02231dfcd32e733@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T080000
+DTEND;TZID=Asia/Yekaterinburg:20270209T092000
+SUMMARY:Математический анализ (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Гайсина Галия Ахтяровна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8685709d2a977891@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T080000
+DTEND;TZID=Asia/Yekaterinburg:20270216T092000
+SUMMARY:Математический анализ (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Гайсина Галия Ахтяровна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0c3982bddd11a460@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T080000
+DTEND;TZID=Asia/Yekaterinburg:20270302T092000
+SUMMARY:Математический анализ (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Гайсина Галия Ахтяровна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0a2d002cebfa8957@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T080000
+DTEND;TZID=Asia/Yekaterinburg:20270316T092000
+SUMMARY:Математический анализ (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Гайсина Галия Ахтяровна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0da99c5eb2d5c3c8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T080000
+DTEND;TZID=Asia/Yekaterinburg:20270323T092000
+SUMMARY:Математический анализ (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Гайсина Галия Ахтяровна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f30958bc4835e344@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T080000
+DTEND;TZID=Asia/Yekaterinburg:20270330T092000
+SUMMARY:Математический анализ (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Гайсина Галия Ахтяровна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8e4c0131fcfc3949@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T080000
+DTEND;TZID=Asia/Yekaterinburg:20270406T092000
+SUMMARY:Математический анализ (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Гайсина Галия Ахтяровна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:94da90e2367c04ad@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T080000
+DTEND;TZID=Asia/Yekaterinburg:20270413T092000
+SUMMARY:Математический анализ (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Гайсина Галия Ахтяровна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:99c248b0d7f417fa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T080000
+DTEND;TZID=Asia/Yekaterinburg:20270420T092000
+SUMMARY:Математический анализ (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Гайсина Галия Ахтяровна\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:f6a79ef675423383@uust-schedule
@@ -2303,6 +2501,83 @@ DESCRIPTION:Шерыхалина Наталия Михайловна\n3 п
  ара
 END:VEVENT
 BEGIN:VEVENT
+UID:31e3891ce24f8b53@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T113500
+DTEND;TZID=Asia/Yekaterinburg:20270210T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Шерыхалина Наталия Михайловна\n3 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:a411232e6e087a48@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T113500
+DTEND;TZID=Asia/Yekaterinburg:20270217T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Шерыхалина Наталия Михайловна\n3 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:db0eb6a77f8dca96@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T113500
+DTEND;TZID=Asia/Yekaterinburg:20270224T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Шерыхалина Наталия Михайловна\n3 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:be0d0fa0f4de45bf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T113500
+DTEND;TZID=Asia/Yekaterinburg:20270303T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Шерыхалина Наталия Михайловна\n3 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:fc4cfa3b541f0ea2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T113500
+DTEND;TZID=Asia/Yekaterinburg:20270310T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Шерыхалина Наталия Михайловна\n3 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:cd4846e1d200138e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T113500
+DTEND;TZID=Asia/Yekaterinburg:20270317T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Шерыхалина Наталия Михайловна\n3 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
+UID:4fd314eecbb40996@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T113500
+DTEND;TZID=Asia/Yekaterinburg:20270324T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Шерыхалина Наталия Михайловна\n3 п
+ ара
+END:VEVENT
+BEGIN:VEVENT
 UID:0dac0385028accb9@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260902T113500
@@ -2606,6 +2881,58 @@ SUMMARY:Основы 3D-моделирования и визуализац
 LOCATION:6-309\, Корпус 6
 DESCRIPTION:Трубин Владислав Дмитриевич\n2 пар
  а
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8d64a3fea50ad2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T093500
+DTEND;TZID=Asia/Yekaterinburg:20270304T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:Трубин Владислав Дмитриевич\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:976ea4d86e1e834d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T093500
+DTEND;TZID=Asia/Yekaterinburg:20270311T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:Трубин Владислав Дмитриевич\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:08d2264f1446eaac@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T093500
+DTEND;TZID=Asia/Yekaterinburg:20270218T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:Макарова Светлана Юрьевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1062b86d2e886e94@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T093500
+DTEND;TZID=Asia/Yekaterinburg:20270225T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:Макарова Светлана Юрьевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7798a344f9b2fce2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T093500
+DTEND;TZID=Asia/Yekaterinburg:20270211T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:Соколова Анна Васильевна\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:f93f93c385da074f@uust-schedule

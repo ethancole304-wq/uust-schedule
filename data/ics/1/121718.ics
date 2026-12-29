@@ -1,0 +1,1455 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//uust-schedule//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Соколова Анна Васильевна — УУНиТ
+X-WR-TIMEZONE:Asia/Yekaterinburg
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Yekaterinburg
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0500
+TZOFFSETTO:+0500
+TZNAME:+05
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b02ac368432bb9ee@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T093500
+DTEND;TZID=Asia/Yekaterinburg:20270118T105500
+SUMMARY:ГИС-технологии и моделирование сост
+ ояния окружающей среды (консультация эк
+ замена)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ТБ-402Буз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b39505ea97f99d5f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260907T113500
+DTEND;TZID=Asia/Yekaterinburg:20260907T125500
+SUMMARY:Организация баз пространственных да
+ нных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c7fedbda90eb57cd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T113500
+DTEND;TZID=Asia/Yekaterinburg:20260914T125500
+SUMMARY:Организация баз пространственных да
+ нных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:278f7b5922c2de2a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270118T131000
+DTEND;TZID=Asia/Yekaterinburg:20270118T143000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (консультация экза
+ мена)
+LOCATION:6-106\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n4 пара\nНачало консу
+ льтации в 13:00 ч
+END:VEVENT
+BEGIN:VEVENT
+UID:24ff1b32690b6260@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270111T131000
+DTEND;TZID=Asia/Yekaterinburg:20270111T143000
+SUMMARY:Организация баз пространственных да
+ нных (консультация экзамена)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара\nНачало консульт
+ ации в 13:00
+END:VEVENT
+BEGIN:VEVENT
+UID:5aeeac2672a13899@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260907T131000
+DTEND;TZID=Asia/Yekaterinburg:20260907T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:098688cb31e3e900@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T131000
+DTEND;TZID=Asia/Yekaterinburg:20260914T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d8a6214d43941e0d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260921T131000
+DTEND;TZID=Asia/Yekaterinburg:20260921T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:726f487e5eedf37e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261013T080000
+DTEND;TZID=Asia/Yekaterinburg:20261013T092000
+SUMMARY:ГИС-технологии и моделирование сост
+ ояния окружающей среды (практика)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ТБ-402Буз\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:19262ada8796c336@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270112T080000
+DTEND;TZID=Asia/Yekaterinburg:20270112T092000
+SUMMARY:Организация баз пространственных да
+ нных (экзамен)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара\nНачало экзамена 
+ в 9:00
+END:VEVENT
+BEGIN:VEVENT
+UID:188865b7f5ec0088@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261013T093500
+DTEND;TZID=Asia/Yekaterinburg:20261013T105500
+SUMMARY:ГИС-технологии и моделирование сост
+ ояния окружающей среды (практика)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ТБ-402Буз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:471e2cb1f2f9a0de@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270112T093500
+DTEND;TZID=Asia/Yekaterinburg:20270112T105500
+SUMMARY:Организация баз пространственных да
+ нных (экзамен)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара\nНачало экзамена 
+ в 9:00
+END:VEVENT
+BEGIN:VEVENT
+UID:b9c4cb122656a664@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T131000
+DTEND;TZID=Asia/Yekaterinburg:20270209T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3279cca0923415f7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261215T151000
+DTEND;TZID=Asia/Yekaterinburg:20261215T163000
+SUMMARY:ГИС в экологии и природопользовании 
+ (консультация экзамена)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ЭП-105М\n5 пара\nНачало консультации 
+ в 15:00 ч
+END:VEVENT
+BEGIN:VEVENT
+UID:46ef7231f47a3494@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261013T151000
+DTEND;TZID=Asia/Yekaterinburg:20261013T163000
+SUMMARY:ГИС-технологии и моделирование сост
+ ояния окружающей среды (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ТБ-402Буз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bc6e295acf700600@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261013T164500
+DTEND;TZID=Asia/Yekaterinburg:20261013T180500
+SUMMARY:ГИС-технологии и моделирование сост
+ ояния окружающей среды (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ТБ-402Буз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:244b13e75406c7f6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270119T164500
+DTEND;TZID=Asia/Yekaterinburg:20270119T180500
+SUMMARY:ГИС-технологии и моделирование сост
+ ояния окружающей среды (экзамен)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ТБ-402Буз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7a40d23e4ab97926@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T080000
+DTEND;TZID=Asia/Yekaterinburg:20270120T092000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (экзамен)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n1 пара\nНачало экзам
+ ена в 09:00 ч
+END:VEVENT
+BEGIN:VEVENT
+UID:02a934135b5b557b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260916T080000
+DTEND;TZID=Asia/Yekaterinburg:20260916T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ceb76ef5bd2061af@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260923T080000
+DTEND;TZID=Asia/Yekaterinburg:20260923T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1fe65ee3ba84f83b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260930T080000
+DTEND;TZID=Asia/Yekaterinburg:20260930T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:35516d823d5bee55@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261007T080000
+DTEND;TZID=Asia/Yekaterinburg:20261007T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d43e55d90241f01d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261014T080000
+DTEND;TZID=Asia/Yekaterinburg:20261014T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:78cf314b67d94da1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261111T080000
+DTEND;TZID=Asia/Yekaterinburg:20261111T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:89db3c2fd837f9dd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261118T080000
+DTEND;TZID=Asia/Yekaterinburg:20261118T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:acb6342d422c63c4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261125T080000
+DTEND;TZID=Asia/Yekaterinburg:20261125T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e7ad0d456c49fcc0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261202T080000
+DTEND;TZID=Asia/Yekaterinburg:20261202T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0e98c5fa68f9bf19@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T080000
+DTEND;TZID=Asia/Yekaterinburg:20261216T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:de7ad826bdfbdb1f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T080000
+DTEND;TZID=Asia/Yekaterinburg:20261223T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6b948e732edcc989@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270120T093500
+DTEND;TZID=Asia/Yekaterinburg:20270120T105500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (экзамен)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n2 пара\nНачало экзам
+ ена в 09:00 ч
+END:VEVENT
+BEGIN:VEVENT
+UID:943d0f54e3b8f151@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260916T093500
+DTEND;TZID=Asia/Yekaterinburg:20260916T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a97fb05d6770afd7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260923T093500
+DTEND;TZID=Asia/Yekaterinburg:20260923T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:15b5e8ca0481d8a9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260930T093500
+DTEND;TZID=Asia/Yekaterinburg:20260930T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5f79e9edd9ff6a54@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261007T093500
+DTEND;TZID=Asia/Yekaterinburg:20261007T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d026a43478c26f5c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261014T093500
+DTEND;TZID=Asia/Yekaterinburg:20261014T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1726e457b265fbf2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261111T093500
+DTEND;TZID=Asia/Yekaterinburg:20261111T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bad92e1e9149bd4f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261118T093500
+DTEND;TZID=Asia/Yekaterinburg:20261118T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5882b3ef4dd56cd2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261125T093500
+DTEND;TZID=Asia/Yekaterinburg:20261125T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:de8e86978e824873@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261202T093500
+DTEND;TZID=Asia/Yekaterinburg:20261202T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5cbb3ae65583cafa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T093500
+DTEND;TZID=Asia/Yekaterinburg:20261216T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5e85a0392d2e4396@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T093500
+DTEND;TZID=Asia/Yekaterinburg:20261223T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6474ae0ad1891f07@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261028T113500
+DTEND;TZID=Asia/Yekaterinburg:20261028T125500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:ПИ-114Бзу\n3 пара\nРасписание может м
+ еняться
+END:VEVENT
+BEGIN:VEVENT
+UID:e03e2d39d3d86890@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261028T131000
+DTEND;TZID=Asia/Yekaterinburg:20261028T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:ПИ-114Бзу\n4 пара\nРасписание может м
+ еняться
+END:VEVENT
+BEGIN:VEVENT
+UID:522ec2cff11fb7df@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261105T080000
+DTEND;TZID=Asia/Yekaterinburg:20261105T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4db5063d5980b29d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261119T080000
+DTEND;TZID=Asia/Yekaterinburg:20261119T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c2dff57644a7a455@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T080000
+DTEND;TZID=Asia/Yekaterinburg:20261217T092000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:41906fbeb84cd608@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T080000
+DTEND;TZID=Asia/Yekaterinburg:20270211T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:26781085d458980f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261105T093500
+DTEND;TZID=Asia/Yekaterinburg:20261105T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:70189a9240abbec9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261119T093500
+DTEND;TZID=Asia/Yekaterinburg:20261119T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4cac8b668fadad11@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T093500
+DTEND;TZID=Asia/Yekaterinburg:20261217T105500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:53529d426753260f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260917T093500
+DTEND;TZID=Asia/Yekaterinburg:20260917T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ПИ-111Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b60dc966f100ba29@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260924T093500
+DTEND;TZID=Asia/Yekaterinburg:20260924T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ПИ-111Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8fe39eac611d1705@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261001T093500
+DTEND;TZID=Asia/Yekaterinburg:20261001T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ПИ-111Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6b4f2f68311e92fb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T093500
+DTEND;TZID=Asia/Yekaterinburg:20270211T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ПРО-112Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:889aa1f4aceb261c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261217T131000
+DTEND;TZID=Asia/Yekaterinburg:20261217T143000
+SUMMARY:ГИС в экологии и природопользовании 
+ (экзамен)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ЭП-105М\n4 пара\nНачало экзамена в 13:00 
+ ч
+END:VEVENT
+BEGIN:VEVENT
+UID:20b07161eda7c9d7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261029T151000
+DTEND;TZID=Asia/Yekaterinburg:20261029T163000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПИ-112Бзу\n5 пара\nРасписание может м
+ еняться
+END:VEVENT
+BEGIN:VEVENT
+UID:74d9531a47675822@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261029T164500
+DTEND;TZID=Asia/Yekaterinburg:20261029T180500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПИ-112Бзу\n6 пара\nРасписание может м
+ еняться
+END:VEVENT
+BEGIN:VEVENT
+UID:5c82d30cc1f2fcf3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261030T080000
+DTEND;TZID=Asia/Yekaterinburg:20261030T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:Дистанционно
+DESCRIPTION:ПИ-210Бз\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:408b86dbe268b9ed@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T080000
+DTEND;TZID=Asia/Yekaterinburg:20261023T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ПИ-210Бз\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:71fecfe59865c93e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261030T093500
+DTEND;TZID=Asia/Yekaterinburg:20261030T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:Дистанционно
+DESCRIPTION:ПИ-210Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2e37c5d6c6d7fa55@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T093500
+DTEND;TZID=Asia/Yekaterinburg:20261023T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лекция)
+LOCATION:Дистанционно
+DESCRIPTION:ПИ-210Бз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c60219781b7355bb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261016T113500
+DTEND;TZID=Asia/Yekaterinburg:20261016T125500
+SUMMARY:ГИС-технологии и моделирование сост
+ ояния окружающей среды (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ТБ-402Буз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1c2d73628995dbbe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T113500
+DTEND;TZID=Asia/Yekaterinburg:20261023T125500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:Дистанционно
+DESCRIPTION:ПИ-210Бз\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:48b9345a20d99d7d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261016T131000
+DTEND;TZID=Asia/Yekaterinburg:20261016T143000
+SUMMARY:ГИС-технологии и моделирование сост
+ ояния окружающей среды (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ТБ-402Буз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f439f033525780c0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T131000
+DTEND;TZID=Asia/Yekaterinburg:20261023T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:Дистанционно
+DESCRIPTION:ПИ-210Бз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6111ee38a1891086@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261016T151000
+DTEND;TZID=Asia/Yekaterinburg:20261016T163000
+SUMMARY:ГИС-технологии и моделирование сост
+ ояния окружающей среды (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ТБ-402Буз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d25cd7ea0edbddf1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261030T151000
+DTEND;TZID=Asia/Yekaterinburg:20261030T163000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПИ-112Бзу\n5 пара\nРасписание может м
+ еняться
+END:VEVENT
+BEGIN:VEVENT
+UID:e4279a094a8836f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261030T164500
+DTEND;TZID=Asia/Yekaterinburg:20261030T180500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ПИ-112Бзу\n6 пара\nРасписание может м
+ еняться
+END:VEVENT
+BEGIN:VEVENT
+UID:3132b7dd93489333@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260905T080000
+DTEND;TZID=Asia/Yekaterinburg:20260905T092000
+SUMMARY:ГИС в экологии и природопользовании 
+ (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ЭП-105М\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0f314523c1338075@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260919T080000
+DTEND;TZID=Asia/Yekaterinburg:20260919T092000
+SUMMARY:ГИС в экологии и природопользовании 
+ (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ЭП-105М\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:89772e72942769ca@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260926T080000
+DTEND;TZID=Asia/Yekaterinburg:20260926T092000
+SUMMARY:ГИС в экологии и природопользовании 
+ (лаб.)
+LOCATION:6-309\, Корпус 6
+DESCRIPTION:ЭП-105М\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b1c9009e07f5ea6e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260912T080000
+DTEND;TZID=Asia/Yekaterinburg:20260912T092000
+SUMMARY:ГИС в экологии и природопользовании 
+ (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ЭП-105М\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:88f0352610113c63@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261031T080000
+DTEND;TZID=Asia/Yekaterinburg:20261031T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8b75f0915cce4196@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261107T080000
+DTEND;TZID=Asia/Yekaterinburg:20261107T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4c1f9b510b0ebb59@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261114T080000
+DTEND;TZID=Asia/Yekaterinburg:20261114T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:889496dd3ba95032@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261121T080000
+DTEND;TZID=Asia/Yekaterinburg:20261121T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0c0293fc53e43d29@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261128T080000
+DTEND;TZID=Asia/Yekaterinburg:20261128T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:895eae7738edf073@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T080000
+DTEND;TZID=Asia/Yekaterinburg:20261205T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a0700a26db5c6a0f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261212T080000
+DTEND;TZID=Asia/Yekaterinburg:20261212T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:de621892e0a71fa8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T080000
+DTEND;TZID=Asia/Yekaterinburg:20261219T092000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:03a69665850877ab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260905T093500
+DTEND;TZID=Asia/Yekaterinburg:20260905T105500
+SUMMARY:ГИС в экологии и природопользовании 
+ (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ЭП-105М\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:978ae571129947dd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260919T093500
+DTEND;TZID=Asia/Yekaterinburg:20260919T105500
+SUMMARY:ГИС в экологии и природопользовании 
+ (лаб.)
+LOCATION:6-309\, Корпус 6
+DESCRIPTION:ЭП-105М\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:46129850dbccbbf0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260926T093500
+DTEND;TZID=Asia/Yekaterinburg:20260926T105500
+SUMMARY:ГИС в экологии и природопользовании 
+ (лаб.)
+LOCATION:6-309\, Корпус 6
+DESCRIPTION:ЭП-105М\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2cffe2a85aed34da@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260912T093500
+DTEND;TZID=Asia/Yekaterinburg:20260912T105500
+SUMMARY:ГИС в экологии и природопользовании 
+ (лаб.)
+LOCATION:6-309\, Корпус 6
+DESCRIPTION:ЭП-105М\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6e4e1c997882d843@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261003T093500
+DTEND;TZID=Asia/Yekaterinburg:20261003T105500
+SUMMARY:ГИС в экологии и природопользовании 
+ (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ЭП-105М\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6249d9dedc2dbfdc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261017T093500
+DTEND;TZID=Asia/Yekaterinburg:20261017T105500
+SUMMARY:Организация баз пространственных да
+ нных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d9128a84decb3b74@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261031T093500
+DTEND;TZID=Asia/Yekaterinburg:20261031T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6beb27f1b84b607c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261107T093500
+DTEND;TZID=Asia/Yekaterinburg:20261107T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9335a293e60cc2fb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261114T093500
+DTEND;TZID=Asia/Yekaterinburg:20261114T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:48738e1b6e4a88af@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261121T093500
+DTEND;TZID=Asia/Yekaterinburg:20261121T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1856d83255df8756@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261128T093500
+DTEND;TZID=Asia/Yekaterinburg:20261128T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0eebf5e3eb499693@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T093500
+DTEND;TZID=Asia/Yekaterinburg:20261205T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fd23974ee58bcb53@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261212T093500
+DTEND;TZID=Asia/Yekaterinburg:20261212T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9a5748a08230a24e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T093500
+DTEND;TZID=Asia/Yekaterinburg:20261219T105500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c522f1634d5a5fb7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260912T113500
+DTEND;TZID=Asia/Yekaterinburg:20260912T125500
+SUMMARY:ГИС в экологии и природопользовании 
+ (лаб.)
+LOCATION:6-309\, Корпус 6
+DESCRIPTION:ЭП-105М\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9d637b761ddd748f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260919T113500
+DTEND;TZID=Asia/Yekaterinburg:20260919T125500
+SUMMARY:ГИС в экологии и природопользовании 
+ (лаб.)
+LOCATION:6-309\, Корпус 6
+DESCRIPTION:ЭП-105М\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:add227e4b0beed33@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260926T113500
+DTEND;TZID=Asia/Yekaterinburg:20260926T125500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4338a3d3b6df1a75@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261003T113500
+DTEND;TZID=Asia/Yekaterinburg:20261003T125500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ddf6933710a6aba8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261017T113500
+DTEND;TZID=Asia/Yekaterinburg:20261017T125500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f8129b49642e3e1b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261031T113500
+DTEND;TZID=Asia/Yekaterinburg:20261031T125500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9676149b042b0479@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261107T113500
+DTEND;TZID=Asia/Yekaterinburg:20261107T125500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b6072ee2a1855351@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261114T113500
+DTEND;TZID=Asia/Yekaterinburg:20261114T125500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ab76af1d79660806@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261121T113500
+DTEND;TZID=Asia/Yekaterinburg:20261121T125500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fcd76ed4408ca5a0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261128T113500
+DTEND;TZID=Asia/Yekaterinburg:20261128T125500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9224dab01e918ca3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T113500
+DTEND;TZID=Asia/Yekaterinburg:20261205T125500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:353cdc358f39d9fc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261212T113500
+DTEND;TZID=Asia/Yekaterinburg:20261212T125500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a6b7cd272c195824@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T113500
+DTEND;TZID=Asia/Yekaterinburg:20261219T125500
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dd106ffaebdb4c60@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261024T131000
+DTEND;TZID=Asia/Yekaterinburg:20261024T143000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0cf1405f38563002@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261017T131000
+DTEND;TZID=Asia/Yekaterinburg:20261017T143000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:453c102307ae7702@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260905T131000
+DTEND;TZID=Asia/Yekaterinburg:20260905T143000
+SUMMARY:Организация баз пространственных да
+ нных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a358eb9db90ae739@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260912T131000
+DTEND;TZID=Asia/Yekaterinburg:20260912T143000
+SUMMARY:Организация баз пространственных да
+ нных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:97377c26c2ef15e7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260919T131000
+DTEND;TZID=Asia/Yekaterinburg:20260919T143000
+SUMMARY:Организация баз пространственных да
+ нных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2e85bedfbf141357@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260926T131000
+DTEND;TZID=Asia/Yekaterinburg:20260926T143000
+SUMMARY:Организация баз пространственных да
+ нных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fb6d1a26216085f2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261003T131000
+DTEND;TZID=Asia/Yekaterinburg:20261003T143000
+SUMMARY:Организация баз пространственных да
+ нных (лекция)
+LOCATION:6-307\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:323bbc9d5b9af4c5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261031T131000
+DTEND;TZID=Asia/Yekaterinburg:20261031T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fa1608a183bc5f2a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261107T131000
+DTEND;TZID=Asia/Yekaterinburg:20261107T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:70edb3f6a7eb9be4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261114T131000
+DTEND;TZID=Asia/Yekaterinburg:20261114T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b9ebef39141d3d55@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261121T131000
+DTEND;TZID=Asia/Yekaterinburg:20261121T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3c52abd61b02ff0d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261128T131000
+DTEND;TZID=Asia/Yekaterinburg:20261128T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c470f5160b124483@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T131000
+DTEND;TZID=Asia/Yekaterinburg:20261205T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5482081151b0fae3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261212T131000
+DTEND;TZID=Asia/Yekaterinburg:20261212T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:19eac898ddd3110c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261219T131000
+DTEND;TZID=Asia/Yekaterinburg:20261219T143000
+SUMMARY:Основы 3D-моделирования и визуализац
+ ии данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-АМО-105Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:95fae6a3d113c854@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261024T151000
+DTEND;TZID=Asia/Yekaterinburg:20261024T163000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b90c49a359852202@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261031T151000
+DTEND;TZID=Asia/Yekaterinburg:20261031T163000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7eecd03d278a41af@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261107T151000
+DTEND;TZID=Asia/Yekaterinburg:20261107T163000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6626dee89ab95d66@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261114T151000
+DTEND;TZID=Asia/Yekaterinburg:20261114T163000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9ccece1f30030e2c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261121T151000
+DTEND;TZID=Asia/Yekaterinburg:20261121T163000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d7036a938ec2cca1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261128T151000
+DTEND;TZID=Asia/Yekaterinburg:20261128T163000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1afb15b7b08b932d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T151000
+DTEND;TZID=Asia/Yekaterinburg:20261205T163000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:54619f2cc18a484a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260912T151000
+DTEND;TZID=Asia/Yekaterinburg:20260912T163000
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cf775cb5ee0c2c78@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260919T151000
+DTEND;TZID=Asia/Yekaterinburg:20260919T163000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:99e0c5467cece8fe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260926T151000
+DTEND;TZID=Asia/Yekaterinburg:20260926T163000
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:06ee439cf38652c5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261024T164500
+DTEND;TZID=Asia/Yekaterinburg:20261024T180500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4eec0320fc8fceeb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261031T164500
+DTEND;TZID=Asia/Yekaterinburg:20261031T180500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:19fe7f4515e46900@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261107T164500
+DTEND;TZID=Asia/Yekaterinburg:20261107T180500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7bcaec8d1638ba68@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261114T164500
+DTEND;TZID=Asia/Yekaterinburg:20261114T180500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fa0e9e2e599af4fb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261121T164500
+DTEND;TZID=Asia/Yekaterinburg:20261121T180500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c3707c4c2d601201@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261128T164500
+DTEND;TZID=Asia/Yekaterinburg:20261128T180500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:526b9c9116cce0c8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T164500
+DTEND;TZID=Asia/Yekaterinburg:20261205T180500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4fe2e1c4b248ab8b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260912T164500
+DTEND;TZID=Asia/Yekaterinburg:20260912T180500
+SUMMARY:Методы 3D моделирования и анализа про
+ странственных данных (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ИСАПД-101Мс\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f38411c43b98056f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260919T164500
+DTEND;TZID=Asia/Yekaterinburg:20260919T180500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:68788c7dd91e364d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260926T164500
+DTEND;TZID=Asia/Yekaterinburg:20260926T180500
+SUMMARY:Организация баз пространственных да
+ нных (лаб.)
+LOCATION:6-303а\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-302Б\n6 пара
+END:VEVENT
+END:VCALENDAR
