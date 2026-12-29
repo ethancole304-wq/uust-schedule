@@ -389,7 +389,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270204T113500
 DTEND;TZID=Asia/Yekaterinburg:20270204T125500
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n3 пара
+DESCRIPTION:МО-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:e409bbff1e9f5da3@uust-schedule
@@ -398,7 +398,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270211T113500
 DTEND;TZID=Asia/Yekaterinburg:20270211T125500
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n3 пара
+DESCRIPTION:МО-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:996088c2eb49befd@uust-schedule
@@ -407,7 +407,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270218T113500
 DTEND;TZID=Asia/Yekaterinburg:20270218T125500
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n3 пара
+DESCRIPTION:МО-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb1339c3993d656@uust-schedule
@@ -416,7 +416,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270225T113500
 DTEND;TZID=Asia/Yekaterinburg:20270225T125500
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n3 пара
+DESCRIPTION:МО-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1daf7e61a78738d7@uust-schedule
@@ -425,7 +425,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270304T113500
 DTEND;TZID=Asia/Yekaterinburg:20270304T125500
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n3 пара
+DESCRIPTION:МО-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:b047458c0a3173d3@uust-schedule
@@ -434,7 +434,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270311T113500
 DTEND;TZID=Asia/Yekaterinburg:20270311T125500
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n3 пара
+DESCRIPTION:МО-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:394784291108558e@uust-schedule
@@ -443,7 +443,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270318T113500
 DTEND;TZID=Asia/Yekaterinburg:20270318T125500
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n3 пара
+DESCRIPTION:МО-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:dacff6ceedb8af78@uust-schedule
@@ -452,7 +452,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270325T113500
 DTEND;TZID=Asia/Yekaterinburg:20270325T125500
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n3 пара
+DESCRIPTION:МО-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:0bba62a361eb5519@uust-schedule
@@ -461,7 +461,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270401T113500
 DTEND;TZID=Asia/Yekaterinburg:20270401T125500
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n3 пара
+DESCRIPTION:МО-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:63613fb6c72b2719@uust-schedule
@@ -470,7 +470,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270408T113500
 DTEND;TZID=Asia/Yekaterinburg:20270408T125500
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n3 пара
+DESCRIPTION:МО-402Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:98b29a6381a9d7e9@uust-schedule
@@ -489,7 +489,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270204T131000
 DTEND;TZID=Asia/Yekaterinburg:20270204T143000
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n4 пара
+DESCRIPTION:МО-402Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:8ca633cb2f8977dc@uust-schedule
@@ -498,7 +498,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270211T131000
 DTEND;TZID=Asia/Yekaterinburg:20270211T143000
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n4 пара
+DESCRIPTION:МО-402Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:c7f1e69c9cc42690@uust-schedule
@@ -507,7 +507,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20270218T131000
 DTEND;TZID=Asia/Yekaterinburg:20270218T143000
 SUMMARY:Web-технологии (лекция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:МО-403Б\n4 пара
+DESCRIPTION:МО-402Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:51308fe0d8af9ddc@uust-schedule

@@ -716,6 +716,96 @@ LOCATION:6-403а\, Корпус 6
 DESCRIPTION:Гизатулин Азат Ринатович\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:7a28acbc08aea6cd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T131000
+DTEND;TZID=Asia/Yekaterinburg:20270216T143000
+SUMMARY:Философия (лекция)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f76a3bd0b0cca7e9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T131000
+DTEND;TZID=Asia/Yekaterinburg:20270302T143000
+SUMMARY:Философия (лекция)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f1ebf3b1e8beaa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T131000
+DTEND;TZID=Asia/Yekaterinburg:20270316T143000
+SUMMARY:Философия (лекция)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9f7ce51b677909a7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T131000
+DTEND;TZID=Asia/Yekaterinburg:20270323T143000
+SUMMARY:Философия (лекция)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:467cc7c6a9aeb498@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T131000
+DTEND;TZID=Asia/Yekaterinburg:20270330T143000
+SUMMARY:Философия (лекция)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:90ae92df2cb9ff01@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T131000
+DTEND;TZID=Asia/Yekaterinburg:20270406T143000
+SUMMARY:Философия (лекция)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:05a04ceafb905aaa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T131000
+DTEND;TZID=Asia/Yekaterinburg:20270413T143000
+SUMMARY:Философия (лекция)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:065b188e6cc2bde6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T131000
+DTEND;TZID=Asia/Yekaterinburg:20270420T143000
+SUMMARY:Философия (лекция)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b77e58c715fdcff3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270427T131000
+DTEND;TZID=Asia/Yekaterinburg:20270427T143000
+SUMMARY:Философия (практика)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3df8f17f1ab3b1d0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270504T131000
+DTEND;TZID=Asia/Yekaterinburg:20270504T143000
+SUMMARY:Философия (практика)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:af7b2bb9d1d68e83@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261027T151000
@@ -798,6 +888,78 @@ DTEND;TZID=Asia/Yekaterinburg:20261215T163000
 SUMMARY:Сети и телекоммуникации (лаб.)
 LOCATION:6-403б\, Корпус 6
 DESCRIPTION:Гизатулин Азат Ринатович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e3fd3f65312d85c0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T151000
+DTEND;TZID=Asia/Yekaterinburg:20270216T163000
+SUMMARY:Философия (практика)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cfd7760cc225be2c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T151000
+DTEND;TZID=Asia/Yekaterinburg:20270302T163000
+SUMMARY:Философия (практика)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4868f5e53767daa2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T151000
+DTEND;TZID=Asia/Yekaterinburg:20270316T163000
+SUMMARY:Философия (практика)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:514fe11d7d5628e5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T151000
+DTEND;TZID=Asia/Yekaterinburg:20270323T163000
+SUMMARY:Философия (практика)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9af0b030458d88b3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T151000
+DTEND;TZID=Asia/Yekaterinburg:20270330T163000
+SUMMARY:Философия (практика)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e271c129d7d3c47d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T151000
+DTEND;TZID=Asia/Yekaterinburg:20270406T163000
+SUMMARY:Философия (практика)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e993deea24535bfb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T151000
+DTEND;TZID=Asia/Yekaterinburg:20270413T163000
+SUMMARY:Философия (практика)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bd0e6829a078503a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T151000
+DTEND;TZID=Asia/Yekaterinburg:20270420T163000
+SUMMARY:Философия (практика)
+LOCATION:301\, Корпус 9
+DESCRIPTION:Хайруллин Рим Нурович\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:f1104b13421e33fa@uust-schedule
