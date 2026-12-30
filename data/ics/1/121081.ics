@@ -256,6 +256,16 @@ LOCATION:Дистанционно
 DESCRIPTION:ФС-ОП-401Бз\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:81f187f40f302bfc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270126T093500
+DTEND;TZID=Asia/Yekaterinburg:20270126T105500
+SUMMARY:Философия и методология современной
+  науки (зачёт)
+LOCATION:Уточняется
+DESCRIPTION:ПО-УСО-104Мз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:16e7b1066fb4ae54@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260929T093500

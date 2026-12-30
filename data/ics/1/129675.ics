@@ -299,6 +299,16 @@ LOCATION:Асинхронно
 DESCRIPTION:ЭБ-ЭБ-401Сз\n5 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:44aa45674949a04b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T151000
+DTEND;TZID=Asia/Yekaterinburg:20270208T163000
+SUMMARY:Управление рисками (экзамен)
+LOCATION:3-405\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-401Сз\n5 пара\nзачет в аудитории
+  1-121
+END:VEVENT
+BEGIN:VEVENT
 UID:6b3c6cd5625cd750@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270208T164500
@@ -342,6 +352,16 @@ DTEND;TZID=Asia/Yekaterinburg:20261005T194000
 SUMMARY:Управление рисками (лаб.)
 LOCATION:Асинхронно
 DESCRIPTION:ЭБ-ЭБ-401Сз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:48609e860fada585@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270201T195500
+DTEND;TZID=Asia/Yekaterinburg:20270201T211500
+SUMMARY:Управление рисками (консультация эк
+ замена)
+LOCATION:Асинхронно
+DESCRIPTION:ЭБ-ЭБ-401Сз\n8 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:686cb57f666dc25a@uust-schedule
