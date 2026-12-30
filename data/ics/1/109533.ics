@@ -1,0 +1,2041 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//uust-schedule//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Кучкарова Наиля Вакилевна — УУНиТ
+X-WR-TIMEZONE:Asia/Yekaterinburg
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Yekaterinburg
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0500
+TZOFFSETTO:+0500
+TZNAME:+05
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:80165e0868fccd7a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T080000
+DTEND;TZID=Asia/Yekaterinburg:20261005T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9954c51717060984@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261019T080000
+DTEND;TZID=Asia/Yekaterinburg:20261019T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5a98392b107d8a8c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261026T080000
+DTEND;TZID=Asia/Yekaterinburg:20261026T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0813267b0298493d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261102T080000
+DTEND;TZID=Asia/Yekaterinburg:20261102T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cf6d8960b318139d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261109T080000
+DTEND;TZID=Asia/Yekaterinburg:20261109T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:700e80b8e4bec58e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261116T080000
+DTEND;TZID=Asia/Yekaterinburg:20261116T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:95bf5165f2e895bd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261123T080000
+DTEND;TZID=Asia/Yekaterinburg:20261123T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:68d923b8e90d6dd4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T080000
+DTEND;TZID=Asia/Yekaterinburg:20260914T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:501\, Корпус 9
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5ed94626e73ed845@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T093500
+DTEND;TZID=Asia/Yekaterinburg:20261005T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7174145933a6e8de@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261019T093500
+DTEND;TZID=Asia/Yekaterinburg:20261019T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:006fedf69df5875a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261026T093500
+DTEND;TZID=Asia/Yekaterinburg:20261026T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ca04b17a78afcb40@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261102T093500
+DTEND;TZID=Asia/Yekaterinburg:20261102T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0421fd6fe00fa476@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261109T093500
+DTEND;TZID=Asia/Yekaterinburg:20261109T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:70c310b3fac38e94@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261116T093500
+DTEND;TZID=Asia/Yekaterinburg:20261116T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:285ec67d111a34eb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261123T093500
+DTEND;TZID=Asia/Yekaterinburg:20261123T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3d90d57deea69b5c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T093500
+DTEND;TZID=Asia/Yekaterinburg:20260914T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:501\, Корпус 9
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c16e200c38f6eee7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261123T113500
+DTEND;TZID=Asia/Yekaterinburg:20261123T125500
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-211Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:89d72d0bed4ccf73@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261130T113500
+DTEND;TZID=Asia/Yekaterinburg:20261130T125500
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-211Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e6871036c31c2d99@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T113500
+DTEND;TZID=Asia/Yekaterinburg:20260914T125500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-411\, Корпус 5
+DESCRIPTION:ИБ-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:92fb2fc0d4c7ee1e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260921T113500
+DTEND;TZID=Asia/Yekaterinburg:20260921T125500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-411\, Корпус 5
+DESCRIPTION:ИБ-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ec82875570c0628c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T131000
+DTEND;TZID=Asia/Yekaterinburg:20261005T143000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ЭБ-553Сз\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b1aa3f212ccaf471@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261109T131000
+DTEND;TZID=Asia/Yekaterinburg:20261109T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-209Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:823dc5fa9651b34c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261116T131000
+DTEND;TZID=Asia/Yekaterinburg:20261116T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-209Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:da138b82fa52a914@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261123T131000
+DTEND;TZID=Asia/Yekaterinburg:20261123T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-209Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2b80b50e69ec49cb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261130T131000
+DTEND;TZID=Asia/Yekaterinburg:20261130T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-209Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fa8cb5f3594fe581@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T131000
+DTEND;TZID=Asia/Yekaterinburg:20260914T143000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-411\, Корпус 5
+DESCRIPTION:ИБ-210Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9a8c8aba02072cd9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260921T131000
+DTEND;TZID=Asia/Yekaterinburg:20260921T143000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-411\, Корпус 5
+DESCRIPTION:ИБ-210Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cf324def37f4f729@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T151000
+DTEND;TZID=Asia/Yekaterinburg:20261005T163000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ЭБ-553Сз\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a6bcb2e8766c1e65@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261027T080000
+DTEND;TZID=Asia/Yekaterinburg:20261027T092000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e5a7c2dd218fc668@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261103T080000
+DTEND;TZID=Asia/Yekaterinburg:20261103T092000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:984aab7531bdc6d4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261117T080000
+DTEND;TZID=Asia/Yekaterinburg:20261117T092000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bc1f71e1d9a97039@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260901T080000
+DTEND;TZID=Asia/Yekaterinburg:20260901T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-401\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:20ba3de30062e551@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260908T080000
+DTEND;TZID=Asia/Yekaterinburg:20260908T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-401\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bc2c6ce83e80bb56@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260915T080000
+DTEND;TZID=Asia/Yekaterinburg:20260915T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-401\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d26e61755302bbae@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260922T080000
+DTEND;TZID=Asia/Yekaterinburg:20260922T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-401\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f07be2e9d82d8ec4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260929T080000
+DTEND;TZID=Asia/Yekaterinburg:20260929T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-401\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:25e9a4517d42ef46@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261006T080000
+DTEND;TZID=Asia/Yekaterinburg:20261006T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-401\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:422d8b3a334ace49@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260901T093500
+DTEND;TZID=Asia/Yekaterinburg:20260901T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-401\, Корпус 7
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f4570ebd031bcc3d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260908T093500
+DTEND;TZID=Asia/Yekaterinburg:20260908T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-401\, Корпус 7
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:84fae37c34f10be3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261208T113500
+DTEND;TZID=Asia/Yekaterinburg:20261208T125500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-401\, Корпус 5
+DESCRIPTION:ИБ-211Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9b957ada729ac9bd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261215T113500
+DTEND;TZID=Asia/Yekaterinburg:20261215T125500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-401\, Корпус 5
+DESCRIPTION:ИБ-211Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f4fbd079d34fe4be@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260915T113500
+DTEND;TZID=Asia/Yekaterinburg:20260915T125500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-211Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b9443811ad44b9b6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260922T113500
+DTEND;TZID=Asia/Yekaterinburg:20260922T125500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-211Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8a9d10f2fc08445f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260929T113500
+DTEND;TZID=Asia/Yekaterinburg:20260929T125500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-211Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:afac7d10d62b2b49@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261006T113500
+DTEND;TZID=Asia/Yekaterinburg:20261006T125500
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ИБ-208Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:af185d53960b98b4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261208T131000
+DTEND;TZID=Asia/Yekaterinburg:20261208T143000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-401\, Корпус 5
+DESCRIPTION:ИБ-211Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:19f6bb75c91de18f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261215T131000
+DTEND;TZID=Asia/Yekaterinburg:20261215T143000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-401\, Корпус 5
+DESCRIPTION:ИБ-211Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:588a61c3ebdc5836@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260915T131000
+DTEND;TZID=Asia/Yekaterinburg:20260915T143000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-211Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fa19954d50fe312b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260922T131000
+DTEND;TZID=Asia/Yekaterinburg:20260922T143000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-211Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2f8e93604fa94ef6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260929T131000
+DTEND;TZID=Asia/Yekaterinburg:20260929T143000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-211Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0f1a2c50844915ef@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261006T131000
+DTEND;TZID=Asia/Yekaterinburg:20261006T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ИБ-208Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cd87dff86452ffae@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261110T131000
+DTEND;TZID=Asia/Yekaterinburg:20261110T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:5-403\, Корпус 5
+DESCRIPTION:ИБ-211Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:eb6d9bfaf422111d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260915T151000
+DTEND;TZID=Asia/Yekaterinburg:20260915T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-210Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b740543f40acc338@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260922T151000
+DTEND;TZID=Asia/Yekaterinburg:20260922T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-210Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:754617ea64b992e4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260929T151000
+DTEND;TZID=Asia/Yekaterinburg:20260929T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-210Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0328cbadb6e5bbd6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261006T151000
+DTEND;TZID=Asia/Yekaterinburg:20261006T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-210Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1b92afbb60728e4f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260915T164500
+DTEND;TZID=Asia/Yekaterinburg:20260915T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-210Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:518f70b9c1b3dc55@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260922T164500
+DTEND;TZID=Asia/Yekaterinburg:20260922T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-210Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0023b502176b2250@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260929T164500
+DTEND;TZID=Asia/Yekaterinburg:20260929T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-210Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:21a24c108fd7d18a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261006T164500
+DTEND;TZID=Asia/Yekaterinburg:20261006T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ИБ-210Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2075220924df4ac6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270202T182000
+DTEND;TZID=Asia/Yekaterinburg:20270202T194000
+SUMMARY:Основы информационной безопасности 
+ (зачёт)
+LOCATION:Асинхронно
+DESCRIPTION:ЭБ-553Сз\n7 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9c8a1e2693698411@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260930T080000
+DTEND;TZID=Asia/Yekaterinburg:20260930T092000
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:ЭБ-553Сз\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5ef5ae36761d0573@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261111T080000
+DTEND;TZID=Asia/Yekaterinburg:20261111T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:24759b3866b32073@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261118T080000
+DTEND;TZID=Asia/Yekaterinburg:20261118T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:023791d89e1b8a3f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261125T080000
+DTEND;TZID=Asia/Yekaterinburg:20261125T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9320ff0490b11cdf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261202T080000
+DTEND;TZID=Asia/Yekaterinburg:20261202T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c11e65e60751a8b8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261209T080000
+DTEND;TZID=Asia/Yekaterinburg:20261209T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:66af9e01edfef2bd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260930T093500
+DTEND;TZID=Asia/Yekaterinburg:20260930T105500
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:Асинхронно
+DESCRIPTION:ЭБ-553Сз\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:774c24d812492cb4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261111T093500
+DTEND;TZID=Asia/Yekaterinburg:20261111T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6d99b2c50d5dbbdd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261118T093500
+DTEND;TZID=Asia/Yekaterinburg:20261118T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:375a08be6495767d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261125T093500
+DTEND;TZID=Asia/Yekaterinburg:20261125T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ae80a2c5c6e32434@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261202T093500
+DTEND;TZID=Asia/Yekaterinburg:20261202T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ea899b3b1a688eee@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261209T093500
+DTEND;TZID=Asia/Yekaterinburg:20261209T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a6f85b5213fc3b49@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261021T113500
+DTEND;TZID=Asia/Yekaterinburg:20261021T125500
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-209Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0e004b97fbca8922@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261028T113500
+DTEND;TZID=Asia/Yekaterinburg:20261028T125500
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-209Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4ffb40f1a6af3c23@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261014T131000
+DTEND;TZID=Asia/Yekaterinburg:20261014T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-210Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6b7ec2cd521ad78b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261021T131000
+DTEND;TZID=Asia/Yekaterinburg:20261021T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-210Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ec59a9d5dc38f95a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261028T131000
+DTEND;TZID=Asia/Yekaterinburg:20261028T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-210Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e2197bd142eddd5f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261111T131000
+DTEND;TZID=Asia/Yekaterinburg:20261111T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-210Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:15a3a5e7311d6bee@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261118T131000
+DTEND;TZID=Asia/Yekaterinburg:20261118T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-210Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ee2d5e9500b4fc31@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261125T131000
+DTEND;TZID=Asia/Yekaterinburg:20261125T143000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ИБ-210Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9c1ca9682be5b0f1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261028T151000
+DTEND;TZID=Asia/Yekaterinburg:20261028T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8f4a61dfd418acf4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261111T151000
+DTEND;TZID=Asia/Yekaterinburg:20261111T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c8554b65f3e71d38@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261118T151000
+DTEND;TZID=Asia/Yekaterinburg:20261118T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:564012b98ed656be@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261125T151000
+DTEND;TZID=Asia/Yekaterinburg:20261125T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0eb4e724e34bb3b7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261202T151000
+DTEND;TZID=Asia/Yekaterinburg:20261202T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:165fb28a1d302d5f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261209T151000
+DTEND;TZID=Asia/Yekaterinburg:20261209T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a59edf9ee10d30ab@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260930T151000
+DTEND;TZID=Asia/Yekaterinburg:20260930T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:af323c7327b2ba94@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261007T151000
+DTEND;TZID=Asia/Yekaterinburg:20261007T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c5da41001b7fe6c9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261014T151000
+DTEND;TZID=Asia/Yekaterinburg:20261014T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f5a89e2ab43e17d4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261021T151000
+DTEND;TZID=Asia/Yekaterinburg:20261021T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2d3878b61174c223@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T151000
+DTEND;TZID=Asia/Yekaterinburg:20261216T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:598c849d71f60b2d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T151000
+DTEND;TZID=Asia/Yekaterinburg:20261223T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ab74862cbf11c08e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261028T164500
+DTEND;TZID=Asia/Yekaterinburg:20261028T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f02ff12630fe61db@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261111T164500
+DTEND;TZID=Asia/Yekaterinburg:20261111T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:460d14f67daf946b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261118T164500
+DTEND;TZID=Asia/Yekaterinburg:20261118T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:84147f517cf26088@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261125T164500
+DTEND;TZID=Asia/Yekaterinburg:20261125T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bb29469d32ad0d00@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261202T164500
+DTEND;TZID=Asia/Yekaterinburg:20261202T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0724cdfaa1d5bfaa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261209T164500
+DTEND;TZID=Asia/Yekaterinburg:20261209T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:02f83f23c891d749@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260930T164500
+DTEND;TZID=Asia/Yekaterinburg:20260930T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:51801f0a101e91e7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261007T164500
+DTEND;TZID=Asia/Yekaterinburg:20261007T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9312e6ae8d332825@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261014T164500
+DTEND;TZID=Asia/Yekaterinburg:20261014T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:570b368838ddd589@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261021T164500
+DTEND;TZID=Asia/Yekaterinburg:20261021T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c4b7984b4b3ec73f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261216T164500
+DTEND;TZID=Asia/Yekaterinburg:20261216T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b2d9b534d98c5410@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261223T164500
+DTEND;TZID=Asia/Yekaterinburg:20261223T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-208Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0ae19a8e426539d0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T080000
+DTEND;TZID=Asia/Yekaterinburg:20270211T092000
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-406\, Корпус 7
+DESCRIPTION:ПРО-210Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b75f476519637b47@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260924T080000
+DTEND;TZID=Asia/Yekaterinburg:20260924T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:081512d99e5e5e24@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261001T080000
+DTEND;TZID=Asia/Yekaterinburg:20261001T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e3515075a89d0267@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261008T080000
+DTEND;TZID=Asia/Yekaterinburg:20261008T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dffa58c33496d8bc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T080000
+DTEND;TZID=Asia/Yekaterinburg:20261015T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:41eef6931a085ae5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261022T080000
+DTEND;TZID=Asia/Yekaterinburg:20261022T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d29be665ab02d584@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261029T080000
+DTEND;TZID=Asia/Yekaterinburg:20261029T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aab2bf7b6b48d471@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261105T080000
+DTEND;TZID=Asia/Yekaterinburg:20261105T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:539191ff8247f585@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261112T080000
+DTEND;TZID=Asia/Yekaterinburg:20261112T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bb22834194745e44@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261119T080000
+DTEND;TZID=Asia/Yekaterinburg:20261119T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f82f674922a01dfa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261126T080000
+DTEND;TZID=Asia/Yekaterinburg:20261126T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6376064cfabbfdc7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T080000
+DTEND;TZID=Asia/Yekaterinburg:20261203T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:52063f279e16eb80@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T080000
+DTEND;TZID=Asia/Yekaterinburg:20261210T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9cce7f0dc58016fb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T093500
+DTEND;TZID=Asia/Yekaterinburg:20270211T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-406\, Корпус 7
+DESCRIPTION:ПРО-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:51a0b6c0dc741021@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260924T093500
+DTEND;TZID=Asia/Yekaterinburg:20260924T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6f2fea3e50153a18@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261001T093500
+DTEND;TZID=Asia/Yekaterinburg:20261001T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f9d04b58714575e9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261008T093500
+DTEND;TZID=Asia/Yekaterinburg:20261008T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:da93f7673f5f00b1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T093500
+DTEND;TZID=Asia/Yekaterinburg:20261015T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:526fad93969146d8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261022T093500
+DTEND;TZID=Asia/Yekaterinburg:20261022T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ecaa8437004b9f0c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261029T093500
+DTEND;TZID=Asia/Yekaterinburg:20261029T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:581a3c66bda4b689@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261105T093500
+DTEND;TZID=Asia/Yekaterinburg:20261105T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3c74f7b595714cfa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261112T093500
+DTEND;TZID=Asia/Yekaterinburg:20261112T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3ce5525089d38747@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261119T093500
+DTEND;TZID=Asia/Yekaterinburg:20261119T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b8adfc281de88963@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261126T093500
+DTEND;TZID=Asia/Yekaterinburg:20261126T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5e47f21703c3ae34@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T093500
+DTEND;TZID=Asia/Yekaterinburg:20261203T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e67fecc13b9bc3f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T093500
+DTEND;TZID=Asia/Yekaterinburg:20261210T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-304\, Корпус 5
+DESCRIPTION:ИБ-209Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f419af3323928453@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261022T151000
+DTEND;TZID=Asia/Yekaterinburg:20261022T163000
+SUMMARY:Модуль саморазвития (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:decd877a2e006444@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261029T151000
+DTEND;TZID=Asia/Yekaterinburg:20261029T163000
+SUMMARY:Модуль саморазвития (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:222484fd30535b9f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261105T151000
+DTEND;TZID=Asia/Yekaterinburg:20261105T163000
+SUMMARY:Модуль саморазвития (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fc31f0c48d0b31b4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261112T151000
+DTEND;TZID=Asia/Yekaterinburg:20261112T163000
+SUMMARY:Модуль саморазвития (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dc0169009fc5b4b7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261119T151000
+DTEND;TZID=Asia/Yekaterinburg:20261119T163000
+SUMMARY:Модуль саморазвития (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-211Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1b0fa8b4af28def4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261126T151000
+DTEND;TZID=Asia/Yekaterinburg:20261126T163000
+SUMMARY:Модуль саморазвития (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-211Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e75bb5234c7c5250@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261203T151000
+DTEND;TZID=Asia/Yekaterinburg:20261203T163000
+SUMMARY:Модуль саморазвития (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-211Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8e7a1efdd8a4a3e6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261210T151000
+DTEND;TZID=Asia/Yekaterinburg:20261210T163000
+SUMMARY:Модуль саморазвития (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-211Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:34ba01a121a697fa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261008T151000
+DTEND;TZID=Asia/Yekaterinburg:20261008T163000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0febf0c4b9619d6e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260917T151000
+DTEND;TZID=Asia/Yekaterinburg:20260917T163000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c5b60db564ab0c61@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260924T151000
+DTEND;TZID=Asia/Yekaterinburg:20260924T163000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:081efadf2ed49097@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261001T151000
+DTEND;TZID=Asia/Yekaterinburg:20261001T163000
+SUMMARY:Технологии защищенного документооб
+ орота (практика)
+LOCATION:7-305\, Корпус 7
+DESCRIPTION:ИБ-208Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:47e8bd8fdb55e898@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T080000
+DTEND;TZID=Asia/Yekaterinburg:20270219T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6671b6a3f93f0601@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T080000
+DTEND;TZID=Asia/Yekaterinburg:20270226T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9bde8556f71d5c86@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T080000
+DTEND;TZID=Asia/Yekaterinburg:20270305T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ecc144e525421eb4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T080000
+DTEND;TZID=Asia/Yekaterinburg:20270312T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:397c4232e7c7ad93@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T080000
+DTEND;TZID=Asia/Yekaterinburg:20270319T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:10ad304def4cb24f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T080000
+DTEND;TZID=Asia/Yekaterinburg:20270326T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:21085cb19373e27f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T080000
+DTEND;TZID=Asia/Yekaterinburg:20270402T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:951fbf19ec369787@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T080000
+DTEND;TZID=Asia/Yekaterinburg:20270409T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ae468038ad9d25f8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T080000
+DTEND;TZID=Asia/Yekaterinburg:20270212T092000
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ИБ-211Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:68e1d99a305e1dcd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T093500
+DTEND;TZID=Asia/Yekaterinburg:20270219T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ПРО-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:66cc4c26c6cb08e6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T093500
+DTEND;TZID=Asia/Yekaterinburg:20270226T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ПРО-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:096ad00a57f70200@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T093500
+DTEND;TZID=Asia/Yekaterinburg:20270305T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ПРО-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1686f3a5b4bcab5b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T093500
+DTEND;TZID=Asia/Yekaterinburg:20270312T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ПРО-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e4938de88d678c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T093500
+DTEND;TZID=Asia/Yekaterinburg:20270319T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ПРО-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f1ee7401b65cac6e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T093500
+DTEND;TZID=Asia/Yekaterinburg:20270326T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ПРО-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f5211c18c1ecd277@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T093500
+DTEND;TZID=Asia/Yekaterinburg:20270402T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ПРО-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bdeef15adcf13dbc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T093500
+DTEND;TZID=Asia/Yekaterinburg:20270409T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ПРО-210Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:384ff8076ff6907c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261002T093500
+DTEND;TZID=Asia/Yekaterinburg:20261002T105500
+SUMMARY:Основы информационной безопасности 
+ (практика)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:37572aff227f079a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T093500
+DTEND;TZID=Asia/Yekaterinburg:20270212T105500
+SUMMARY:Технологии защищенного документооб
+ орота (лекция)
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:ИБ-211Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ce454b94e773d1e8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260904T113500
+DTEND;TZID=Asia/Yekaterinburg:20260904T125500
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:3-315\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e2eade4e08907ba3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260911T113500
+DTEND;TZID=Asia/Yekaterinburg:20260911T125500
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:3-315\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0d25d63344067cef@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261016T113500
+DTEND;TZID=Asia/Yekaterinburg:20261016T125500
+SUMMARY:Основы информационной безопасности 
+ (практика)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4f3d715c49811957@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T113500
+DTEND;TZID=Asia/Yekaterinburg:20261023T125500
+SUMMARY:Основы информационной безопасности 
+ (практика)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a6e71f75e144a0bb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261030T113500
+DTEND;TZID=Asia/Yekaterinburg:20261030T125500
+SUMMARY:Основы информационной безопасности 
+ (практика)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:170362e5feda3ea3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261002T113500
+DTEND;TZID=Asia/Yekaterinburg:20261002T125500
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:802d190bb2cad912@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260918T113500
+DTEND;TZID=Asia/Yekaterinburg:20260918T125500
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:3-202\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e2f531f0be006393@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260925T113500
+DTEND;TZID=Asia/Yekaterinburg:20260925T125500
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:3-202\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:584d90b149c76b27@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261106T113500
+DTEND;TZID=Asia/Yekaterinburg:20261106T125500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f32b09f19cb94e48@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261113T113500
+DTEND;TZID=Asia/Yekaterinburg:20261113T125500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:42b41776a53e3f2e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261120T113500
+DTEND;TZID=Asia/Yekaterinburg:20261120T125500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a4577be90c1568fe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261127T113500
+DTEND;TZID=Asia/Yekaterinburg:20261127T125500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4754c51f46519669@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260904T131000
+DTEND;TZID=Asia/Yekaterinburg:20260904T143000
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:3-315\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fe6d33e20052cdde@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260911T131000
+DTEND;TZID=Asia/Yekaterinburg:20260911T143000
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:3-315\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fdb9f4a5801e2f63@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261016T131000
+DTEND;TZID=Asia/Yekaterinburg:20261016T143000
+SUMMARY:Основы информационной безопасности 
+ (практика)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:172210282436f28a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T131000
+DTEND;TZID=Asia/Yekaterinburg:20261023T143000
+SUMMARY:Основы информационной безопасности 
+ (практика)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cb842a5d2873270d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261030T131000
+DTEND;TZID=Asia/Yekaterinburg:20261030T143000
+SUMMARY:Основы информационной безопасности 
+ (практика)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:555480955f991025@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261002T131000
+DTEND;TZID=Asia/Yekaterinburg:20261002T143000
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:74737941c79d8a6b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260918T131000
+DTEND;TZID=Asia/Yekaterinburg:20260918T143000
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:3-202\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8fcaddf4d4481755@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20260925T131000
+DTEND;TZID=Asia/Yekaterinburg:20260925T143000
+SUMMARY:Основы информационной безопасности 
+ (лекция)
+LOCATION:3-202\, Корпус 3
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f2ad87d34ada3356@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261106T131000
+DTEND;TZID=Asia/Yekaterinburg:20261106T143000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:74eda616fea47490@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261113T131000
+DTEND;TZID=Asia/Yekaterinburg:20261113T143000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:060ffbe2de869f9d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261120T131000
+DTEND;TZID=Asia/Yekaterinburg:20261120T143000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d102dd2469d99648@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261127T131000
+DTEND;TZID=Asia/Yekaterinburg:20261127T143000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b02bcbeea5653a28@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T151000
+DTEND;TZID=Asia/Yekaterinburg:20261023T163000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b6d79c8c82ff9688@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261030T151000
+DTEND;TZID=Asia/Yekaterinburg:20261030T163000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:aed14bb6969988a7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261106T151000
+DTEND;TZID=Asia/Yekaterinburg:20261106T163000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6ebaf40128dd05a8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261113T151000
+DTEND;TZID=Asia/Yekaterinburg:20261113T163000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:829576d23dc06bef@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261120T151000
+DTEND;TZID=Asia/Yekaterinburg:20261120T163000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:57427aacafe3d985@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261127T151000
+DTEND;TZID=Asia/Yekaterinburg:20261127T163000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c2907ab92dedc2e3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261002T151000
+DTEND;TZID=Asia/Yekaterinburg:20261002T163000
+SUMMARY:Основы информационной безопасности 
+ (практика)
+LOCATION:5-410\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5036b41e2db8b891@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261016T151000
+DTEND;TZID=Asia/Yekaterinburg:20261016T163000
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:24784816d7e8cdb6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T164500
+DTEND;TZID=Asia/Yekaterinburg:20261023T180500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fd5833f855ec26aa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261030T164500
+DTEND;TZID=Asia/Yekaterinburg:20261030T180500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8aae141dd08a5943@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261106T164500
+DTEND;TZID=Asia/Yekaterinburg:20261106T180500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:88dca59a41e51976@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261113T164500
+DTEND;TZID=Asia/Yekaterinburg:20261113T180500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cd383bf669796d73@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261120T164500
+DTEND;TZID=Asia/Yekaterinburg:20261120T180500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:586b6b1ec33e6daa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261127T164500
+DTEND;TZID=Asia/Yekaterinburg:20261127T180500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:5-311\, Корпус 5
+DESCRIPTION:ЭБ-ЭБ-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cd9e7c16d2ea1266@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261002T164500
+DTEND;TZID=Asia/Yekaterinburg:20261002T180500
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ЭБ-553Сз\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f48db100f38c8f67@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261016T164500
+DTEND;TZID=Asia/Yekaterinburg:20261016T180500
+SUMMARY:Технологии защищенного документооб
+ орота (лаб.)
+LOCATION:5-310\, Корпус 5
+DESCRIPTION:ИБ-210Б\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b4d842f7fd152580@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20261002T182000
+DTEND;TZID=Asia/Yekaterinburg:20261002T194000
+SUMMARY:Основы информационной безопасности 
+ (лаб.)
+LOCATION:Асинхронно
+DESCRIPTION:ЭБ-553Сз\n7 пара
+END:VEVENT
+END:VCALENDAR

@@ -217,6 +217,76 @@ LOCATION:6-413
 DESCRIPTION:ТОП-204Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:bec9fe126501481b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T113500
+DTEND;TZID=Asia/Yekaterinburg:20270208T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cada67d6a1bcefe7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T113500
+DTEND;TZID=Asia/Yekaterinburg:20270215T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2eff29a38914053a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
+DTEND;TZID=Asia/Yekaterinburg:20270301T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4776daa191869ae1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T113500
+DTEND;TZID=Asia/Yekaterinburg:20270315T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:55b959604c741dca@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T113500
+DTEND;TZID=Asia/Yekaterinburg:20270322T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:46e0ad1246c5a27b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T113500
+DTEND;TZID=Asia/Yekaterinburg:20270329T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:050060501fbd321c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T113500
+DTEND;TZID=Asia/Yekaterinburg:20270405T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:bc6182a9c36b579a@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261228T113500
@@ -1650,6 +1720,96 @@ DTEND;TZID=Asia/Yekaterinburg:20261008T105500
 SUMMARY:Операционные системы и оболочки (лаб
  .)
 LOCATION:6-419\, Корпус 6
+DESCRIPTION:МО-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac015f5844428fc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T093500
+DTEND;TZID=Asia/Yekaterinburg:20270211T105500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:МО-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3ee200806109e79d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T093500
+DTEND;TZID=Asia/Yekaterinburg:20270218T105500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:МО-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ac6372793786a4d9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T093500
+DTEND;TZID=Asia/Yekaterinburg:20270225T105500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:МО-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ce5e403d08fde817@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T093500
+DTEND;TZID=Asia/Yekaterinburg:20270304T105500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:МО-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0603a5ef36dec57e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T093500
+DTEND;TZID=Asia/Yekaterinburg:20270311T105500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:МО-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ad1b4c98ae97f433@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T093500
+DTEND;TZID=Asia/Yekaterinburg:20270318T105500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:МО-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8875f5fba9f5763d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T093500
+DTEND;TZID=Asia/Yekaterinburg:20270325T105500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:МО-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0eb62504f500aa9c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T093500
+DTEND;TZID=Asia/Yekaterinburg:20270401T105500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:МО-207Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4cd33b9f1f6357a1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T093500
+DTEND;TZID=Asia/Yekaterinburg:20270408T105500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:7-301\, Корпус 7
 DESCRIPTION:МО-207Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT

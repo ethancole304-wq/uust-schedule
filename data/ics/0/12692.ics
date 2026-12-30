@@ -220,6 +220,60 @@ LOCATION:3-201\, Корпус 3
 DESCRIPTION:Дмитриева Ирина Вадимовна\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:9058f981d1164cc6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T093500
+DTEND;TZID=Asia/Yekaterinburg:20270208T105500
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Закиева Елена Шавкатовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:37ad0c8eceb1588e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T093500
+DTEND;TZID=Asia/Yekaterinburg:20270215T105500
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Закиева Елена Шавкатовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e64bcc3bfe939650@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T093500
+DTEND;TZID=Asia/Yekaterinburg:20270301T105500
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Закиева Елена Шавкатовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9f2b58af02deebb9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T093500
+DTEND;TZID=Asia/Yekaterinburg:20270315T105500
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Закиева Елена Шавкатовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d8a70e76d5225136@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T093500
+DTEND;TZID=Asia/Yekaterinburg:20270322T105500
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Закиева Елена Шавкатовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3db18de445b147a0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T093500
+DTEND;TZID=Asia/Yekaterinburg:20270329T105500
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Закиева Елена Шавкатовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:7c5bcd68bb9bac4a@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261019T113500
@@ -328,6 +382,83 @@ SUMMARY:Основы микропрограммирования (лекци
  я)
 LOCATION:6-415\, Корпус 6
 DESCRIPTION:Нургаянова Ольга Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:32097ec1c48ca862@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T113500
+DTEND;TZID=Asia/Yekaterinburg:20270208T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:8e978f0ff65af69e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T113500
+DTEND;TZID=Asia/Yekaterinburg:20270215T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:c6a74e47df09a24f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
+DTEND;TZID=Asia/Yekaterinburg:20270301T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:50be5dc1d01060e2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T113500
+DTEND;TZID=Asia/Yekaterinburg:20270315T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:1a5fee22bfe1edb9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T113500
+DTEND;TZID=Asia/Yekaterinburg:20270322T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:d05930159bd25bd9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T113500
+DTEND;TZID=Asia/Yekaterinburg:20270329T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:51302c5b4667623b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T113500
+DTEND;TZID=Asia/Yekaterinburg:20270405T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n3 пар
+ а
 END:VEVENT
 BEGIN:VEVENT
 UID:9727c06711de4576@uust-schedule
@@ -1221,6 +1352,83 @@ LOCATION:6-417\, Корпус 6
 DESCRIPTION:Веденяпин Игорь Эдуардович\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:8470f53789891d16@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T093500
+DTEND;TZID=Asia/Yekaterinburg:20270209T105500
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Макеев Григорий Анатольевич\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:f928df768fb08e12@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T093500
+DTEND;TZID=Asia/Yekaterinburg:20270216T105500
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Макеев Григорий Анатольевич\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:1443a60c7059b325@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T093500
+DTEND;TZID=Asia/Yekaterinburg:20270302T105500
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Макеев Григорий Анатольевич\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:e1597bebcfaa8a07@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T093500
+DTEND;TZID=Asia/Yekaterinburg:20270316T105500
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Макеев Григорий Анатольевич\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:5568c53aff31468c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T093500
+DTEND;TZID=Asia/Yekaterinburg:20270323T105500
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Макеев Григорий Анатольевич\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:4a039f45dc9d5d00@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T093500
+DTEND;TZID=Asia/Yekaterinburg:20270330T105500
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Макеев Григорий Анатольевич\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:75ca776cb0eda4ca@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T093500
+DTEND;TZID=Asia/Yekaterinburg:20270406T105500
+SUMMARY:Функциональное программирование (ле
+ кция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:Макеев Григорий Анатольевич\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
 UID:039a8e59d11e34c5@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260901T113500
@@ -1282,6 +1490,78 @@ DTEND;TZID=Asia/Yekaterinburg:20261020T125500
 SUMMARY:Операционные системы (лекция)
 LOCATION:7-401\, Корпус 7
 DESCRIPTION:Нургаянова Ольга Сергеевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c96d7a7001fd966e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T113500
+DTEND;TZID=Asia/Yekaterinburg:20270209T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:58e182c86d53be94@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T113500
+DTEND;TZID=Asia/Yekaterinburg:20270216T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:75f8c60aa52e8923@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T113500
+DTEND;TZID=Asia/Yekaterinburg:20270302T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c90e052af8d08017@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T113500
+DTEND;TZID=Asia/Yekaterinburg:20270316T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:be08d9db09e9ccce@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T113500
+DTEND;TZID=Asia/Yekaterinburg:20270323T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ab53e4703f87eb45@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T113500
+DTEND;TZID=Asia/Yekaterinburg:20270330T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:74a970acd4da89c4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T113500
+DTEND;TZID=Asia/Yekaterinburg:20270406T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:33487d07be7ac5f0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T113500
+DTEND;TZID=Asia/Yekaterinburg:20270413T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Гаянова Майя Марсовна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:d05a7e26cd8cac01@uust-schedule
@@ -3315,6 +3595,16 @@ LOCATION:6-217а\, Корпус 6
 DESCRIPTION:Гусаренко Артем Сергеевич\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:01e2de4d159fddf6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T080000
+DTEND;TZID=Asia/Yekaterinburg:20270211T092000
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-406\, Корпус 7
+DESCRIPTION:Кучкарова Наиля Вакилевна\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a46a914a4e41bc82@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261029T093500
@@ -3394,6 +3684,66 @@ DTEND;TZID=Asia/Yekaterinburg:20261224T105500
 SUMMARY:Базы данных (лаб.)
 LOCATION:6-217а\, Корпус 6
 DESCRIPTION:Гусаренко Артем Сергеевич\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a1201cc5be80004e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T093500
+DTEND;TZID=Asia/Yekaterinburg:20270211T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-406\, Корпус 7
+DESCRIPTION:Кучкарова Наиля Вакилевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9dde6f86df7debb6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T093500
+DTEND;TZID=Asia/Yekaterinburg:20270218T105500
+SUMMARY:Программирование на С++ (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:559c557a86effcf0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T093500
+DTEND;TZID=Asia/Yekaterinburg:20270225T105500
+SUMMARY:Программирование на С++ (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:40acf83d7240c297@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T093500
+DTEND;TZID=Asia/Yekaterinburg:20270304T105500
+SUMMARY:Программирование на С++ (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1aa6d6ef348e8429@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T093500
+DTEND;TZID=Asia/Yekaterinburg:20270311T105500
+SUMMARY:Программирование на С++ (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d9b9921f51a45b96@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T093500
+DTEND;TZID=Asia/Yekaterinburg:20270318T105500
+SUMMARY:Программирование на С++ (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Котельников Виталий Александрови
+ ч\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:254dc99c1a38892b@uust-schedule
@@ -3865,6 +4215,86 @@ DESCRIPTION:Верхотурова Галина Николаевна\n2 п
  ара
 END:VEVENT
 BEGIN:VEVENT
+UID:20156e8fc7ad3556@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T093500
+DTEND;TZID=Asia/Yekaterinburg:20270219T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:Кучкарова Наиля Вакилевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:35a90c415cad7227@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T093500
+DTEND;TZID=Asia/Yekaterinburg:20270226T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:Кучкарова Наиля Вакилевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:154b545cec3e2226@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T093500
+DTEND;TZID=Asia/Yekaterinburg:20270305T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:Кучкарова Наиля Вакилевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c5c7f8b514459f08@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T093500
+DTEND;TZID=Asia/Yekaterinburg:20270312T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:Кучкарова Наиля Вакилевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:431d747e2aa91251@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T093500
+DTEND;TZID=Asia/Yekaterinburg:20270319T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:Кучкарова Наиля Вакилевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a423d9d8b7d7094c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T093500
+DTEND;TZID=Asia/Yekaterinburg:20270326T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:Кучкарова Наиля Вакилевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:eac1455c09446585@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T093500
+DTEND;TZID=Asia/Yekaterinburg:20270402T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:Кучкарова Наиля Вакилевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7c52d82426fd32bb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T093500
+DTEND;TZID=Asia/Yekaterinburg:20270409T105500
+SUMMARY:Информационная безопасность (лекция
+ )
+LOCATION:7-304\, Корпус 7
+DESCRIPTION:Кучкарова Наиля Вакилевна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:ce7e4b46a968ec49@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260911T093500
@@ -4054,6 +4484,105 @@ DTEND;TZID=Asia/Yekaterinburg:20261211T125500
 SUMMARY:Сети и телекоммуникации (лаб.)
 LOCATION:6-403а
 DESCRIPTION:Мешков Иван Константинович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8933fb7f9746ab13@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T113500
+DTEND;TZID=Asia/Yekaterinburg:20270212T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:b939cc61ff826ada@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T113500
+DTEND;TZID=Asia/Yekaterinburg:20270219T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:c8d248c72de0479c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T113500
+DTEND;TZID=Asia/Yekaterinburg:20270226T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:ac83f3269f49f7ba@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T113500
+DTEND;TZID=Asia/Yekaterinburg:20270305T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:7553df529d489f2b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T113500
+DTEND;TZID=Asia/Yekaterinburg:20270312T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:26a8de91e119d8d7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T113500
+DTEND;TZID=Asia/Yekaterinburg:20270319T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:ed5f0ab46e813b95@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T113500
+DTEND;TZID=Asia/Yekaterinburg:20270326T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:87c22e22e6545716@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T113500
+DTEND;TZID=Asia/Yekaterinburg:20270402T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:6c407c9b96cc31f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T113500
+DTEND;TZID=Asia/Yekaterinburg:20270409T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:Абдрахманова Римма Петровна\n3 пар
+ а
 END:VEVENT
 BEGIN:VEVENT
 UID:445767f50c942ae6@uust-schedule

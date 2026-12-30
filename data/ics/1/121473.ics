@@ -117,6 +117,26 @@ LOCATION:6-202\, Корпус 6
 DESCRIPTION:ПРО-404Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:3cadafd8bd9f6f5c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T113500
+DTEND;TZID=Asia/Yekaterinburg:20270215T125500
+SUMMARY:Логическое программирование (лекция
+ )
+LOCATION:103\, Корпус 9
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5e7a7a426ce01d67@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
+DTEND;TZID=Asia/Yekaterinburg:20270301T125500
+SUMMARY:Логическое программирование (лекция
+ )
+LOCATION:103\, Корпус 9
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:98157e24c2ece3b3@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270208T113500
@@ -231,6 +251,26 @@ DTEND;TZID=Asia/Yekaterinburg:20260928T143000
 SUMMARY:Карьерная адаптивность (лекция)
 LOCATION:6-415\, Корпус 6
 DESCRIPTION:МО-109Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:27d433fcde9b7fdf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T131000
+DTEND;TZID=Asia/Yekaterinburg:20270215T143000
+SUMMARY:Логическое программирование (лекция
+ )
+LOCATION:103\, Корпус 9
+DESCRIPTION:МО-207Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8a465e23af7cbd26@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T131000
+DTEND;TZID=Asia/Yekaterinburg:20270301T143000
+SUMMARY:Логическое программирование (лекция
+ )
+LOCATION:103\, Корпус 9
+DESCRIPTION:МО-207Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:dc7ea6ff5435aea5@uust-schedule

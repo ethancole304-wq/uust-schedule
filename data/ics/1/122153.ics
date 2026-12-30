@@ -1007,6 +1007,106 @@ LOCATION:6-417а\, Корпус 6
 DESCRIPTION:ПРО-305Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:aa73e785f71a7eb8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T113500
+DTEND;TZID=Asia/Yekaterinburg:20270216T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:90aeb23e4d63ad8f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T113500
+DTEND;TZID=Asia/Yekaterinburg:20270302T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bee4b1e5dd7db5f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T113500
+DTEND;TZID=Asia/Yekaterinburg:20270316T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0852afb37454e34d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T113500
+DTEND;TZID=Asia/Yekaterinburg:20270323T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:de35ebca1480e8ea@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T113500
+DTEND;TZID=Asia/Yekaterinburg:20270330T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:66d4c2974c4ec6fa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T113500
+DTEND;TZID=Asia/Yekaterinburg:20270406T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0dca887aefafe706@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T113500
+DTEND;TZID=Asia/Yekaterinburg:20270413T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:87ba7701e5d0eaa5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270420T113500
+DTEND;TZID=Asia/Yekaterinburg:20270420T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:905a0ecb74bb6fe8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270427T113500
+DTEND;TZID=Asia/Yekaterinburg:20270427T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5a577d6233c8ead9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270504T113500
+DTEND;TZID=Asia/Yekaterinburg:20270504T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:cdb781f306cadc6b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260929T131000
@@ -2708,6 +2808,96 @@ SUMMARY:Теория автоматов и формальных языко
  в (лаб.)
 LOCATION:6-101а\, Корпус 6
 DESCRIPTION:ТОП-201Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:18780469cd4289ca@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T113500
+DTEND;TZID=Asia/Yekaterinburg:20270212T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b4b4491acd43d9d5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T113500
+DTEND;TZID=Asia/Yekaterinburg:20270219T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9d5edc1f6bb9c8b4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T113500
+DTEND;TZID=Asia/Yekaterinburg:20270226T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bef68b0c50a372d4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T113500
+DTEND;TZID=Asia/Yekaterinburg:20270305T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8a9d0c9ed961599d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T113500
+DTEND;TZID=Asia/Yekaterinburg:20270312T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a8731487adba28dc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T113500
+DTEND;TZID=Asia/Yekaterinburg:20270319T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c0876e6b6c3ffd9b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T113500
+DTEND;TZID=Asia/Yekaterinburg:20270326T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:155162351bfc9903@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T113500
+DTEND;TZID=Asia/Yekaterinburg:20270402T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:836b71ae0db4fcc9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T113500
+DTEND;TZID=Asia/Yekaterinburg:20270409T125500
+SUMMARY:Теория автоматов и формальных языко
+ в (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:dd5cf69bbebf5e62@uust-schedule

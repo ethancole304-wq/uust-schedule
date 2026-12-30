@@ -1022,6 +1022,78 @@ LOCATION:6-106\, Корпус 6
 DESCRIPTION:ПРО-111Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:81191997c04146a1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T113500
+DTEND;TZID=Asia/Yekaterinburg:20270209T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9e474e0fc8602307@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T113500
+DTEND;TZID=Asia/Yekaterinburg:20270216T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e4e067fe23d465@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T113500
+DTEND;TZID=Asia/Yekaterinburg:20270302T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6a1b3626634ef591@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T113500
+DTEND;TZID=Asia/Yekaterinburg:20270316T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9387a9fe7d98b9df@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T113500
+DTEND;TZID=Asia/Yekaterinburg:20270323T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d1e46e9f50a03260@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T113500
+DTEND;TZID=Asia/Yekaterinburg:20270330T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bd28a3cf466b3e39@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T113500
+DTEND;TZID=Asia/Yekaterinburg:20270406T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dc545f8432241e90@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T113500
+DTEND;TZID=Asia/Yekaterinburg:20270413T125500
+SUMMARY:Теория информации (лекция)
+LOCATION:6-207\, Корпус 6
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:928b28391158a5df@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270112T131000
@@ -2257,6 +2329,126 @@ SUMMARY:Теория вероятностей и математическа
  я статистика (практика)
 LOCATION:6-207\, Корпус 6
 DESCRIPTION:ТОП-202Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:dec45e53ed35c854@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T113500
+DTEND;TZID=Asia/Yekaterinburg:20270211T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3af75ef760063c3a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T113500
+DTEND;TZID=Asia/Yekaterinburg:20270218T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e45eadbaa5c848f1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T113500
+DTEND;TZID=Asia/Yekaterinburg:20270225T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9a704472cdf5d1d2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T113500
+DTEND;TZID=Asia/Yekaterinburg:20270304T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2b0309f93d601a92@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T113500
+DTEND;TZID=Asia/Yekaterinburg:20270311T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:01a219da3a4a085b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T113500
+DTEND;TZID=Asia/Yekaterinburg:20270318T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a167f8e94fd7ed3b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T113500
+DTEND;TZID=Asia/Yekaterinburg:20270325T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:987d0f83446e487b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T113500
+DTEND;TZID=Asia/Yekaterinburg:20270401T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:31140a19ed6bca2d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T113500
+DTEND;TZID=Asia/Yekaterinburg:20270408T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c4406cd4ec376e1d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T113500
+DTEND;TZID=Asia/Yekaterinburg:20270415T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b4b5d3cd4b98a82f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270422T113500
+DTEND;TZID=Asia/Yekaterinburg:20270422T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e8550f9bfbd518f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270429T113500
+DTEND;TZID=Asia/Yekaterinburg:20270429T125500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:МО-207Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:070509886438c740@uust-schedule
