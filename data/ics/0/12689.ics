@@ -299,6 +299,83 @@ DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
  а
 END:VEVENT
 BEGIN:VEVENT
+UID:d2b971ac57c9f10f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T093500
+DTEND;TZID=Asia/Yekaterinburg:20270208T105500
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:405\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:bfeea652e7240509@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T093500
+DTEND;TZID=Asia/Yekaterinburg:20270215T105500
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:405\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:02fe511487dca05c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T093500
+DTEND;TZID=Asia/Yekaterinburg:20270301T105500
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:405\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:df44266a673122ee@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T093500
+DTEND;TZID=Asia/Yekaterinburg:20270315T105500
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:405\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:77106d240eea4539@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T093500
+DTEND;TZID=Asia/Yekaterinburg:20270322T105500
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:405\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:30e19ae7e8c04ff3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T093500
+DTEND;TZID=Asia/Yekaterinburg:20270329T105500
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:405\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:a9e9d828fd848865@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T093500
+DTEND;TZID=Asia/Yekaterinburg:20270405T105500
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:405\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
 UID:eb394bab2fe47dd8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270208T113500
@@ -2652,6 +2729,94 @@ LOCATION:Тьюторский час
 DESCRIPTION:4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:1b6685862948516f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270210T131000
+DTEND;TZID=Asia/Yekaterinburg:20270210T143000
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:Валиахметова Юлия Ильясовна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:58a1ac5b36a32b84@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270217T131000
+DTEND;TZID=Asia/Yekaterinburg:20270217T143000
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:Валиахметова Юлия Ильясовна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:df59340ef57aecbd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270224T131000
+DTEND;TZID=Asia/Yekaterinburg:20270224T143000
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:Валиахметова Юлия Ильясовна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:df2ffc44eb9a131f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270303T131000
+DTEND;TZID=Asia/Yekaterinburg:20270303T143000
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:Валиахметова Юлия Ильясовна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:3dd07be533273451@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270310T131000
+DTEND;TZID=Asia/Yekaterinburg:20270310T143000
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:Валиахметова Юлия Ильясовна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:8c0d07ce065d6107@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270317T131000
+DTEND;TZID=Asia/Yekaterinburg:20270317T143000
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:Валиахметова Юлия Ильясовна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:5510459a1b39e61f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270324T131000
+DTEND;TZID=Asia/Yekaterinburg:20270324T143000
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:Валиахметова Юлия Ильясовна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:2a26f32da861cda3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270331T131000
+DTEND;TZID=Asia/Yekaterinburg:20270331T143000
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:7-301\, Корпус 7
+DESCRIPTION:Валиахметова Юлия Ильясовна\n4 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
 UID:8c4e6153a533df6e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261118T151000
@@ -3091,6 +3256,87 @@ LOCATION:6-201\, Корпус 6
 DESCRIPTION:Гайсина Галия Ахтяровна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:fcdcec701b3c395a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T113500
+DTEND;TZID=Asia/Yekaterinburg:20270211T125500
+SUMMARY:Проектная деятельность (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Муслимова Галия Рамилевна\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a0278ee99bac9f8d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T113500
+DTEND;TZID=Asia/Yekaterinburg:20270318T125500
+SUMMARY:Сети и телекоммуникации (лекция)
+LOCATION:7-204\, Корпус 7
+DESCRIPTION:Мешков Иван Константинович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:79a303d642fb7df2@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T113500
+DTEND;TZID=Asia/Yekaterinburg:20270325T125500
+SUMMARY:Сети и телекоммуникации (лекция)
+LOCATION:7-204\, Корпус 7
+DESCRIPTION:Мешков Иван Константинович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7eae83db9eefd176@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T113500
+DTEND;TZID=Asia/Yekaterinburg:20270401T125500
+SUMMARY:Сети и телекоммуникации (лекция)
+LOCATION:7-204\, Корпус 7
+DESCRIPTION:Мешков Иван Константинович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a4f6cf592b2776b4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T113500
+DTEND;TZID=Asia/Yekaterinburg:20270408T125500
+SUMMARY:Сети и телекоммуникации (лекция)
+LOCATION:7-204\, Корпус 7
+DESCRIPTION:Мешков Иван Константинович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:41a71c91ba3146a0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T113500
+DTEND;TZID=Asia/Yekaterinburg:20270218T125500
+SUMMARY:Сети и телекоммуникации (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Гизатулин Азат Ринатович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7a5b09804a1ffc41@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T113500
+DTEND;TZID=Asia/Yekaterinburg:20270225T125500
+SUMMARY:Сети и телекоммуникации (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Гизатулин Азат Ринатович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ba7c2c00ae906027@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T113500
+DTEND;TZID=Asia/Yekaterinburg:20270304T125500
+SUMMARY:Сети и телекоммуникации (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Гизатулин Азат Ринатович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6415ad9cc55223f4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T113500
+DTEND;TZID=Asia/Yekaterinburg:20270311T125500
+SUMMARY:Сети и телекоммуникации (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Гизатулин Азат Ринатович\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:4490a31d59b71f6a@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261203T131000
@@ -3212,6 +3458,15 @@ DTEND;TZID=Asia/Yekaterinburg:20261029T143000
 SUMMARY:Карьерная адаптивность (практика)
 LOCATION:7-405\, Корпус 7
 DESCRIPTION:Богданова Диана Радиковна\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a830dcf2e4aa096a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T131000
+DTEND;TZID=Asia/Yekaterinburg:20270211T143000
+SUMMARY:Проектная деятельность (лекция)
+LOCATION:404\, Корпус 9
+DESCRIPTION:Муслимова Галия Рамилевна\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a130e8fe042e1c7d@uust-schedule
@@ -3705,6 +3960,46 @@ DESCRIPTION:Габдулхаков Рамзиль Борисович\n2 п
  ара
 END:VEVENT
 BEGIN:VEVENT
+UID:3576eb9427db150a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T093500
+DTEND;TZID=Asia/Yekaterinburg:20270212T105500
+SUMMARY:Основы современных цифровых техноло
+ гий и искусственного интеллекта (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3df98823b7dc7acd@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T093500
+DTEND;TZID=Asia/Yekaterinburg:20270219T105500
+SUMMARY:Основы современных цифровых техноло
+ гий и искусственного интеллекта (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9b64b695d47ddb5f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T093500
+DTEND;TZID=Asia/Yekaterinburg:20270226T105500
+SUMMARY:Основы современных цифровых техноло
+ гий и искусственного интеллекта (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1ab5c373c8cd871c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T093500
+DTEND;TZID=Asia/Yekaterinburg:20270305T105500
+SUMMARY:Основы современных цифровых техноло
+ гий и искусственного интеллекта (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Нагимова Ирина Альбертовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:b9aa66977f529582@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261106T113500
@@ -3896,6 +4191,116 @@ DTEND;TZID=Asia/Yekaterinburg:20261225T125500
 SUMMARY:Программно-аппаратные комплексы (ла
  б.)
 LOCATION:6-311\, Корпус 6
+DESCRIPTION:Костюкова Анастасия Петровна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
+UID:0b8f38aef290b35f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T113500
+DTEND;TZID=Asia/Yekaterinburg:20270212T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Костюкова Анастасия Петровна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
+UID:468c86caddf643b1@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T113500
+DTEND;TZID=Asia/Yekaterinburg:20270219T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Костюкова Анастасия Петровна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
+UID:12da8cbaf0ccbc2f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T113500
+DTEND;TZID=Asia/Yekaterinburg:20270226T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Костюкова Анастасия Петровна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
+UID:9c2c6c17082676e7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T113500
+DTEND;TZID=Asia/Yekaterinburg:20270305T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Костюкова Анастасия Петровна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
+UID:87db856513566151@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T113500
+DTEND;TZID=Asia/Yekaterinburg:20270312T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Костюкова Анастасия Петровна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
+UID:607c38df5f4f7091@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T113500
+DTEND;TZID=Asia/Yekaterinburg:20270319T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Костюкова Анастасия Петровна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
+UID:e0246773aeac0221@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T113500
+DTEND;TZID=Asia/Yekaterinburg:20270326T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Костюкова Анастасия Петровна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
+UID:8d5e88d3fdd20dc8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T113500
+DTEND;TZID=Asia/Yekaterinburg:20270402T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Костюкова Анастасия Петровна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
+UID:ac06f4066a3f8cce@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T113500
+DTEND;TZID=Asia/Yekaterinburg:20270409T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Костюкова Анастасия Петровна\n3 па
+ ра
+END:VEVENT
+BEGIN:VEVENT
+UID:4afe0bc6bd3b8963@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270416T113500
+DTEND;TZID=Asia/Yekaterinburg:20270416T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
 DESCRIPTION:Костюкова Анастасия Петровна\n3 па
  ра
 END:VEVENT

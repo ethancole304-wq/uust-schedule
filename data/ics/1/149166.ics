@@ -1809,26 +1809,6 @@ LOCATION:6-415\, Корпус 6
 DESCRIPTION:ТОП-106Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:091f8256fa50593b@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270217T093500
-DTEND;TZID=Asia/Yekaterinburg:20270217T105500
-SUMMARY:Дискретная математика и математичес
- кая логика (лекция)
-LOCATION:6-415\, Корпус 6
-DESCRIPTION:ТОП-106Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:b6f2a1e85633b954@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270224T093500
-DTEND;TZID=Asia/Yekaterinburg:20270224T105500
-SUMMARY:Дискретная математика и математичес
- кая логика (лекция)
-LOCATION:6-415\, Корпус 6
-DESCRIPTION:ТОП-106Б\n2 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:f7fd674cc4edc1ac@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270303T093500
@@ -2187,6 +2167,16 @@ SUMMARY:Дискретная математика и математичес
  кая логика (лекция)
 LOCATION:6-415\, Корпус 6
 DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:080b61602c3181db@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270203T113500
+DTEND;TZID=Asia/Yekaterinburg:20270203T125500
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ТОП-106Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:a35a5f0b3c720a93@uust-schedule
@@ -2819,6 +2809,16 @@ SUMMARY:Дискретная математика и математичес
  кая логика (практика)
 LOCATION:6-416\, Корпус 6
 DESCRIPTION:ПРО-АН-104Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c503e5450fa591c8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T080000
+DTEND;TZID=Asia/Yekaterinburg:20270304T092000
+SUMMARY:Дискретная математика и математичес
+ кая логика (лекция)
+LOCATION:6-415\, Корпус 6
+DESCRIPTION:ТОП-106Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:17d9718c1e73248f@uust-schedule
@@ -3499,6 +3499,105 @@ SUMMARY:Параллельные и распределенные вычис
  ления (лаб.)
 LOCATION:6-313
 DESCRIPTION:ПРО-АН-401Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e1a04a086839c0a4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270204T131000
+DTEND;TZID=Asia/Yekaterinburg:20270204T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0ab1f82f84ad1081@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T131000
+DTEND;TZID=Asia/Yekaterinburg:20270211T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5af419442a0a722f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T131000
+DTEND;TZID=Asia/Yekaterinburg:20270218T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ef89831f436e15bf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T131000
+DTEND;TZID=Asia/Yekaterinburg:20270225T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:04693cec3778622b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T131000
+DTEND;TZID=Asia/Yekaterinburg:20270304T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7f10f9b94ffbd76b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T131000
+DTEND;TZID=Asia/Yekaterinburg:20270311T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:32ce766b90423112@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T131000
+DTEND;TZID=Asia/Yekaterinburg:20270318T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:eb372a59e06a377e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T131000
+DTEND;TZID=Asia/Yekaterinburg:20270325T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:2e3f8d75a50f5f5b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T131000
+DTEND;TZID=Asia/Yekaterinburg:20270401T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:02e3e7bd941a514f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T131000
+DTEND;TZID=Asia/Yekaterinburg:20270408T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cea31f37fa163f68@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T131000
+DTEND;TZID=Asia/Yekaterinburg:20270415T143000
+SUMMARY:Вычислительная математика (лекция)
+LOCATION:6-204\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:06d7f0ba9dd2574a@uust-schedule

@@ -2704,6 +2704,46 @@ LOCATION:6-413\, Корпус 6
 DESCRIPTION:ПРО-308Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:eaccc5f44d75bcfe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T093500
+DTEND;TZID=Asia/Yekaterinburg:20270212T105500
+SUMMARY:Основы современных цифровых техноло
+ гий и искусственного интеллекта (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:ПРО-112Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d4b9e99eb9a96e53@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T093500
+DTEND;TZID=Asia/Yekaterinburg:20270219T105500
+SUMMARY:Основы современных цифровых техноло
+ гий и искусственного интеллекта (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:ПРО-112Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:098511b1598b448e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T093500
+DTEND;TZID=Asia/Yekaterinburg:20270226T105500
+SUMMARY:Основы современных цифровых техноло
+ гий и искусственного интеллекта (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:ПРО-112Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3e5a8a893830e69a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T093500
+DTEND;TZID=Asia/Yekaterinburg:20270305T105500
+SUMMARY:Основы современных цифровых техноло
+ гий и искусственного интеллекта (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:ПРО-112Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:3ce5d5b7ed9495d2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260904T093500

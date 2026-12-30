@@ -2377,6 +2377,106 @@ LOCATION:6-311\, Корпус 6
 DESCRIPTION:ТОП-108Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:8f8724d834bff461@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T113500
+DTEND;TZID=Asia/Yekaterinburg:20270211T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ИСТ-ГИС-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4a3ac9d4f9e679fb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T113500
+DTEND;TZID=Asia/Yekaterinburg:20270218T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ИСТ-ГИС-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7372dd5c094eb4b8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270225T113500
+DTEND;TZID=Asia/Yekaterinburg:20270225T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ИСТ-ГИС-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:c9a0297086ac2369@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270304T113500
+DTEND;TZID=Asia/Yekaterinburg:20270304T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ИСТ-ГИС-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0cdda1886b4f0116@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270311T113500
+DTEND;TZID=Asia/Yekaterinburg:20270311T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ИСТ-ГИС-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b31149664673a992@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270318T113500
+DTEND;TZID=Asia/Yekaterinburg:20270318T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ИСТ-ГИС-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fc3ad22772331123@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270325T113500
+DTEND;TZID=Asia/Yekaterinburg:20270325T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ИСТ-ГИС-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6ef0e294b81e2899@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270401T113500
+DTEND;TZID=Asia/Yekaterinburg:20270401T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ИСТ-ГИС-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ddae6223175a8dc3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270408T113500
+DTEND;TZID=Asia/Yekaterinburg:20270408T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ИСТ-ГИС-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a19ec3ab125df65c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270415T113500
+DTEND;TZID=Asia/Yekaterinburg:20270415T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:8-Актовый зал\, Корпус 8
+DESCRIPTION:ИСТ-ГИС-104Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:e1b83d941e0dac7c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261217T113500
@@ -3067,6 +3167,106 @@ LOCATION:6-311\, Корпус 6
 DESCRIPTION:ПРО-112Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:db495c0f3ec63a86@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T113500
+DTEND;TZID=Asia/Yekaterinburg:20270212T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3828e6c2d1a40a31@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T113500
+DTEND;TZID=Asia/Yekaterinburg:20270219T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bb07b4e668a0bf69@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T113500
+DTEND;TZID=Asia/Yekaterinburg:20270226T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0ba787843a3c4267@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T113500
+DTEND;TZID=Asia/Yekaterinburg:20270305T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d0f1c0e7b99178f5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T113500
+DTEND;TZID=Asia/Yekaterinburg:20270312T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:33577ef055fcbd01@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T113500
+DTEND;TZID=Asia/Yekaterinburg:20270319T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d962576dbb116e01@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T113500
+DTEND;TZID=Asia/Yekaterinburg:20270326T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:061206d3b5ea093d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T113500
+DTEND;TZID=Asia/Yekaterinburg:20270402T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5a6e2770d38d78c6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T113500
+DTEND;TZID=Asia/Yekaterinburg:20270409T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a08f7d5f8cea9cd3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270416T113500
+DTEND;TZID=Asia/Yekaterinburg:20270416T125500
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-112Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:b42fc13160cf1a5e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261106T131000
@@ -3205,6 +3405,106 @@ SUMMARY:Программно-аппаратные комплексы (ла
  б.)
 LOCATION:6-311\, Корпус 6
 DESCRIPTION:ПРО-112Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:de4e962037be57a4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270212T131000
+DTEND;TZID=Asia/Yekaterinburg:20270212T143000
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:68dc6b582876d11e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T131000
+DTEND;TZID=Asia/Yekaterinburg:20270219T143000
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:399f5f6a78addbf6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T131000
+DTEND;TZID=Asia/Yekaterinburg:20270226T143000
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8c96f3b27b980b70@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T131000
+DTEND;TZID=Asia/Yekaterinburg:20270305T143000
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5a987cf5ca65c561@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T131000
+DTEND;TZID=Asia/Yekaterinburg:20270312T143000
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:69f62f1b7be9aab8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T131000
+DTEND;TZID=Asia/Yekaterinburg:20270319T143000
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:34c0a70c993b34cb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T131000
+DTEND;TZID=Asia/Yekaterinburg:20270326T143000
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:00ef677703bb120e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T131000
+DTEND;TZID=Asia/Yekaterinburg:20270402T143000
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d6ae822061fc4a6e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T131000
+DTEND;TZID=Asia/Yekaterinburg:20270409T143000
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПИ-111Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:49095f548b86f426@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270416T131000
+DTEND;TZID=Asia/Yekaterinburg:20270416T143000
+SUMMARY:Программно-аппаратные комплексы (ле
+ кция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПИ-111Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:9b9bf0838440ce77@uust-schedule

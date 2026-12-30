@@ -89,6 +89,127 @@ LOCATION:6-215б\, Корпус 6
 DESCRIPTION:ПИ-401Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:847b98bae9e2a973@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270201T113500
+DTEND;TZID=Asia/Yekaterinburg:20270201T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:986c406284ce4957@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T113500
+DTEND;TZID=Asia/Yekaterinburg:20270208T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:9db8a4aea0e6a40a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T113500
+DTEND;TZID=Asia/Yekaterinburg:20270215T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cd7ac7d23a9f4659@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
+DTEND;TZID=Asia/Yekaterinburg:20270301T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ea3b8b20fcd1bb7a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T113500
+DTEND;TZID=Asia/Yekaterinburg:20270315T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:73b1af3ff72b7386@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T113500
+DTEND;TZID=Asia/Yekaterinburg:20270322T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8cb3219fd2bd6eb8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T113500
+DTEND;TZID=Asia/Yekaterinburg:20270329T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:10eca1f71893c866@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T113500
+DTEND;TZID=Asia/Yekaterinburg:20270405T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d095897add2ed221@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T113500
+DTEND;TZID=Asia/Yekaterinburg:20270412T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:10288b8f111626ec@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270419T113500
+DTEND;TZID=Asia/Yekaterinburg:20270419T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e5be2d3008480ffe@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270426T113500
+DTEND;TZID=Asia/Yekaterinburg:20270426T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:02e9735a09457833@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261221T131000
@@ -152,6 +273,127 @@ DTEND;TZID=Asia/Yekaterinburg:20261109T143000
 SUMMARY:Основы DevOps (лаб.)
 LOCATION:6-215б\, Корпус 6
 DESCRIPTION:ПИ-401Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a95c63f19c03e169@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270201T131000
+DTEND;TZID=Asia/Yekaterinburg:20270201T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a1680f7f03afc3bf@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270208T131000
+DTEND;TZID=Asia/Yekaterinburg:20270208T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:4996559a3ba40b2a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270215T131000
+DTEND;TZID=Asia/Yekaterinburg:20270215T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:08bc0be524efe8db@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270301T131000
+DTEND;TZID=Asia/Yekaterinburg:20270301T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0102e7a71b293ef4@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270315T131000
+DTEND;TZID=Asia/Yekaterinburg:20270315T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:624d00822c065090@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270322T131000
+DTEND;TZID=Asia/Yekaterinburg:20270322T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6e3bbeaa1e783bb5@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270329T131000
+DTEND;TZID=Asia/Yekaterinburg:20270329T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:b28aaeeb6b502839@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270405T131000
+DTEND;TZID=Asia/Yekaterinburg:20270405T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:45b59383ed731781@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270412T131000
+DTEND;TZID=Asia/Yekaterinburg:20270412T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e109442ef3acb0e0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270419T131000
+DTEND;TZID=Asia/Yekaterinburg:20270419T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:59b57bdb77f13559@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270426T131000
+DTEND;TZID=Asia/Yekaterinburg:20270426T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:60500ccc3c8c9523@uust-schedule

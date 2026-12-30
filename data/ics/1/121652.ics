@@ -628,6 +628,24 @@ LOCATION:6-303а\, Корпус 6
 DESCRIPTION:ИСТ-ИСТ-203М\n8 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:d2251b0c5904ed13@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270211T093500
+DTEND;TZID=Asia/Yekaterinburg:20270211T105500
+SUMMARY:Проектная деятельность (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:8f4c9f537bf1f269@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270218T093500
+DTEND;TZID=Asia/Yekaterinburg:20270218T105500
+SUMMARY:Проектная деятельность (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-104Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:e9b3b40962ea7ea2@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20260903T113500
@@ -1204,6 +1222,86 @@ SUMMARY:Инструментальные средства информац
  ионных систем (лаб.)
 LOCATION:6-301\, Корпус 6
 DESCRIPTION:ИСТ-АДМО-401Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fc80a2943058317e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270219T151000
+DTEND;TZID=Asia/Yekaterinburg:20270219T163000
+SUMMARY:Технические средства информационны
+ х систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-203Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:fe431a0693fe43a9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270226T151000
+DTEND;TZID=Asia/Yekaterinburg:20270226T163000
+SUMMARY:Технические средства информационны
+ х систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-203Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:5e6df28f191b0d75@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270305T151000
+DTEND;TZID=Asia/Yekaterinburg:20270305T163000
+SUMMARY:Технические средства информационны
+ х систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-203Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:55ff1bf9b2dfe088@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270312T151000
+DTEND;TZID=Asia/Yekaterinburg:20270312T163000
+SUMMARY:Технические средства информационны
+ х систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-203Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a51d645fe598a4ea@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270319T151000
+DTEND;TZID=Asia/Yekaterinburg:20270319T163000
+SUMMARY:Технические средства информационны
+ х систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-203Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6ee42b057b5a1d09@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270326T151000
+DTEND;TZID=Asia/Yekaterinburg:20270326T163000
+SUMMARY:Технические средства информационны
+ х систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-203Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d36e3a59b3ce3813@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270402T151000
+DTEND;TZID=Asia/Yekaterinburg:20270402T163000
+SUMMARY:Технические средства информационны
+ х систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-203Б\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:290dac2b49aef841@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270409T151000
+DTEND;TZID=Asia/Yekaterinburg:20270409T163000
+SUMMARY:Технические средства информационны
+ х систем (лекция)
+LOCATION:6-305\, Корпус 6
+DESCRIPTION:ИСТ-ГИС-203Б\n5 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:19ab90c9db9f006f@uust-schedule

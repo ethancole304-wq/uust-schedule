@@ -1248,6 +1248,86 @@ DESCRIPTION:ФИИТ-301Б\n2 пара\nНачало экзамена в 9:
  00
 END:VEVENT
 BEGIN:VEVENT
+UID:5da18e035735b09c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270209T093500
+DTEND;TZID=Asia/Yekaterinburg:20270209T105500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лекция)
+LOCATION:7-201\, Корпус 7
+DESCRIPTION:СТС-104С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:91dadf5516b2c1fc@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270216T093500
+DTEND;TZID=Asia/Yekaterinburg:20270216T105500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лекция)
+LOCATION:7-201\, Корпус 7
+DESCRIPTION:СТС-104С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:7786f88a30395839@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270302T093500
+DTEND;TZID=Asia/Yekaterinburg:20270302T105500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лекция)
+LOCATION:7-201\, Корпус 7
+DESCRIPTION:СТС-104С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1d9e646671375fbb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270316T093500
+DTEND;TZID=Asia/Yekaterinburg:20270316T105500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лекция)
+LOCATION:7-201\, Корпус 7
+DESCRIPTION:СТС-104С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:793f43d755b93132@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270323T093500
+DTEND;TZID=Asia/Yekaterinburg:20270323T105500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лекция)
+LOCATION:7-201\, Корпус 7
+DESCRIPTION:СТС-104С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:a4b1d89b6585b569@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270330T093500
+DTEND;TZID=Asia/Yekaterinburg:20270330T105500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лекция)
+LOCATION:7-201\, Корпус 7
+DESCRIPTION:СТС-104С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:784324ed61328bc6@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270406T093500
+DTEND;TZID=Asia/Yekaterinburg:20270406T105500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лекция)
+LOCATION:7-201\, Корпус 7
+DESCRIPTION:СТС-104С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:e5b8ba93a2b200a9@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270413T093500
+DTEND;TZID=Asia/Yekaterinburg:20270413T105500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лекция)
+LOCATION:7-201\, Корпус 7
+DESCRIPTION:СТС-104С\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:51c997a7e78c63c7@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261229T093500
@@ -1362,16 +1442,6 @@ UID:cb8b027f4560839c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270427T113500
 DTEND;TZID=Asia/Yekaterinburg:20270427T125500
-SUMMARY:Математические и алгоритмические ос
- новы компьютерной графики (лаб.)
-LOCATION:1-108\, Корпус 1
-DESCRIPTION:СТС-104С\n3 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:59928255e2d0f5d1@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270504T113500
-DTEND;TZID=Asia/Yekaterinburg:20270504T125500
 SUMMARY:Математические и алгоритмические ос
  новы компьютерной графики (лаб.)
 LOCATION:1-108\, Корпус 1
@@ -1705,16 +1775,6 @@ UID:cbd65e0c0c255531@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270427T131000
 DTEND;TZID=Asia/Yekaterinburg:20270427T143000
-SUMMARY:Математические и алгоритмические ос
- новы компьютерной графики (лаб.)
-LOCATION:1-108\, Корпус 1
-DESCRIPTION:СТС-104С\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:07a4d365063a26db@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270504T131000
-DTEND;TZID=Asia/Yekaterinburg:20270504T143000
 SUMMARY:Математические и алгоритмические ос
  новы компьютерной графики (лаб.)
 LOCATION:1-108\, Корпус 1
@@ -4040,6 +4100,16 @@ LOCATION:1-108\, Корпус 1
 DESCRIPTION:ФИИТ-202Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:f33d3cc2bcf0b03b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270603T113500
+DTEND;TZID=Asia/Yekaterinburg:20270603T125500
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:17fc397892db9089@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270121T131000
@@ -4354,6 +4424,16 @@ SUMMARY:Базы данных в компьютерных симулято
  рах и играх (лаб.)
 LOCATION:1-108\, Корпус 1
 DESCRIPTION:ФИИТ-202Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f8cb7526425d5a7c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270603T131000
+DTEND;TZID=Asia/Yekaterinburg:20270603T143000
+SUMMARY:Математические и алгоритмические ос
+ новы компьютерной графики (лаб.)
+LOCATION:1-108\, Корпус 1
+DESCRIPTION:СТС-104С\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:b1bde63da72f433b@uust-schedule
