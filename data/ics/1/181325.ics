@@ -98,6 +98,15 @@ LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:МКН-МНО-103Б\n1 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:a2491eb1497f66f3@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T080000
+DTEND;TZID=Asia/Yekaterinburg:20270222T092000
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:МКН-МНО-103Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:49bcc3b056597b04@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270322T080000
@@ -120,6 +129,15 @@ UID:e2c020397abd7bca@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270419T080000
 DTEND;TZID=Asia/Yekaterinburg:20270419T092000
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:МКН-МНО-103Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:739416a6052cd73d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T080000
+DTEND;TZID=Asia/Yekaterinburg:20270503T092000
 SUMMARY:История России (практика)
 LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:МКН-МНО-103Б\n1 пара
@@ -183,6 +201,15 @@ UID:ddb3765e01002053@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270426T080000
 DTEND;TZID=Asia/Yekaterinburg:20270426T092000
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:МКН-ТПР-103Б\n1 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:1f6dfa53e0535b92@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270510T080000
+DTEND;TZID=Asia/Yekaterinburg:20270510T092000
 SUMMARY:История России (практика)
 LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:МКН-ТПР-103Б\n1 пара
@@ -306,6 +333,15 @@ LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:ПМИ-ПИ-102Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:16e69fe47a39e357@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270510T093500
+DTEND;TZID=Asia/Yekaterinburg:20270510T105500
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:ПМИ-ПИ-102Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:963af24f3370d6be@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270524T093500
@@ -319,6 +355,15 @@ UID:a4c0ac05aeb6b5fd@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270208T093500
 DTEND;TZID=Asia/Yekaterinburg:20270208T105500
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:ПМИ-ММ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:bd9b620a0166088d@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T093500
+DTEND;TZID=Asia/Yekaterinburg:20270222T105500
 SUMMARY:История России (практика)
 LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:ПМИ-ММ-103Б\n2 пара
@@ -346,6 +391,15 @@ UID:80c013b03209affc@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270419T093500
 DTEND;TZID=Asia/Yekaterinburg:20270419T105500
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:ПМИ-ММ-103Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f1ba24adb3fb29cb@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T093500
+DTEND;TZID=Asia/Yekaterinburg:20270503T105500
 SUMMARY:История России (практика)
 LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:ПМИ-ММ-103Б\n2 пара
@@ -495,6 +549,15 @@ LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:БИТ-103С\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:63416db325872a4a@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270510T113500
+DTEND;TZID=Asia/Yekaterinburg:20270510T125500
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:БИТ-103С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a2642d621fbd035b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270524T113500
@@ -508,6 +571,15 @@ UID:0d2fc8478bc20f5c@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270208T113500
 DTEND;TZID=Asia/Yekaterinburg:20270208T125500
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:КБ-103С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:ebc034cb147c7b8e@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T113500
+DTEND;TZID=Asia/Yekaterinburg:20270222T125500
 SUMMARY:История России (практика)
 LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:КБ-103С\n3 пара
@@ -535,6 +607,15 @@ UID:d58cc4f5ba6a820d@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270419T113500
 DTEND;TZID=Asia/Yekaterinburg:20270419T125500
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:КБ-103С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:76320d234fb2e371@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T113500
+DTEND;TZID=Asia/Yekaterinburg:20270503T125500
 SUMMARY:История России (практика)
 LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:КБ-103С\n3 пара
@@ -648,6 +729,15 @@ LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:ПМИ-ПАД-107Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:7e14245ae204e229@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T131000
+DTEND;TZID=Asia/Yekaterinburg:20270222T143000
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:ПМИ-ПАД-107Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:144155f00c87164f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270322T131000
@@ -670,6 +760,15 @@ UID:9fcbe9f39a2237fc@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270419T131000
 DTEND;TZID=Asia/Yekaterinburg:20270419T143000
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:ПМИ-ПАД-107Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:d166f058f0e54882@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T131000
+DTEND;TZID=Asia/Yekaterinburg:20270503T143000
 SUMMARY:История России (практика)
 LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:ПМИ-ПАД-107Б\n4 пара
@@ -733,6 +832,15 @@ UID:237da1cc9ec1060f@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270426T131000
 DTEND;TZID=Asia/Yekaterinburg:20270426T143000
+SUMMARY:История России (практика)
+LOCATION:526\, Физмат (Заки Валиди 32/1)
+DESCRIPTION:ПМИ-ПАД-108Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0fe796846ffcabca@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270510T131000
+DTEND;TZID=Asia/Yekaterinburg:20270510T143000
 SUMMARY:История России (практика)
 LOCATION:526\, Физмат (Заки Валиди 32/1)
 DESCRIPTION:ПМИ-ПАД-108Б\n4 пара

@@ -187,6 +187,16 @@ LOCATION:1-114\, Корпус 1
 DESCRIPTION:ФИИТ-301Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:1c1b6b2f6873beb8@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T113500
+DTEND;TZID=Asia/Yekaterinburg:20270503T125500
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:c82e46224d1946e8@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261109T113500
@@ -401,6 +411,16 @@ LOCATION:1-114\, Корпус 1
 DESCRIPTION:ФИИТ-301Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:47c8712bbe7ee346@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T131000
+DTEND;TZID=Asia/Yekaterinburg:20270503T143000
+SUMMARY:Основы компьютерного инжиниринга (л
+ аб.)
+LOCATION:1-114\, Корпус 1
+DESCRIPTION:ФИИТ-301Б\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:40367343d9ccbb4e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20261221T131000
@@ -574,6 +594,16 @@ DESCRIPTION:МО-402Б\n5 пара\nНачало консультации
  в 15:00
 END:VEVENT
 BEGIN:VEVENT
+UID:353d97399b254dd7@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T151000
+DTEND;TZID=Asia/Yekaterinburg:20270222T163000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:a3fc091574dae034@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270322T151000
@@ -598,6 +628,16 @@ UID:5687e5d489e1e775@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270419T151000
 DTEND;TZID=Asia/Yekaterinburg:20270419T163000
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n5 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:f5792063044709aa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T151000
+DTEND;TZID=Asia/Yekaterinburg:20270503T163000
 SUMMARY:Имитационное моделирование в органи
  зационно-технических системах (лаб.)
 LOCATION:1-112\, Корпус 1
@@ -800,6 +840,16 @@ LOCATION:6-307\, Корпус 6
 DESCRIPTION:ПРО-404Б\n6 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:404b1e849ad81424@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T164500
+DTEND;TZID=Asia/Yekaterinburg:20270222T180500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:65f60da9b4b49955@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270322T164500
@@ -824,6 +874,16 @@ UID:8631a69edf989a06@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270419T164500
 DTEND;TZID=Asia/Yekaterinburg:20270419T180500
+SUMMARY:Имитационное моделирование в органи
+ зационно-технических системах (лаб.)
+LOCATION:1-112\, Корпус 1
+DESCRIPTION:СТС-401С\n6 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:14b8086a89a8f9aa@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T164500
+DTEND;TZID=Asia/Yekaterinburg:20270503T180500
 SUMMARY:Имитационное моделирование в органи
  зационно-технических системах (лаб.)
 LOCATION:1-112\, Корпус 1

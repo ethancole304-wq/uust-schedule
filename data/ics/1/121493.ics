@@ -137,6 +137,16 @@ LOCATION:405\, Корпус 9
 DESCRIPTION:ПРО-112Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:f9557e86c2cde78f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T093500
+DTEND;TZID=Asia/Yekaterinburg:20270222T105500
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:405\, Корпус 9
+DESCRIPTION:ПРО-112Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:37c64281fab7d79b@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T093500
@@ -231,6 +241,16 @@ UID:cada67d6a1bcefe7@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270215T113500
 DTEND;TZID=Asia/Yekaterinburg:20270215T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:ПРО-210Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:cddc7ca1a5cb81b0@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T113500
+DTEND;TZID=Asia/Yekaterinburg:20270222T125500
 SUMMARY:Теория вычислительных процессов и с
  труктур (лекция)
 LOCATION:402\, Корпус 9

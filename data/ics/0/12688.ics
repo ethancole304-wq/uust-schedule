@@ -356,6 +356,17 @@ DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
  а
 END:VEVENT
 BEGIN:VEVENT
+UID:c30e657254e26d68@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T093500
+DTEND;TZID=Asia/Yekaterinburg:20270222T105500
+SUMMARY:Языки и методы программирования (лек
+ ция)
+LOCATION:405\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n2 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
 UID:2704fe5c411f6d56@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T093500
@@ -429,6 +440,15 @@ LOCATION:506\, Корпус 9
 DESCRIPTION:3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:39154e8afb8cdc41@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T113500
+DTEND;TZID=Asia/Yekaterinburg:20270222T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:506\, Корпус 9
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:0861c8210adce1bb@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
@@ -496,6 +516,15 @@ UID:0205085d05e599db@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270426T113500
 DTEND;TZID=Asia/Yekaterinburg:20270426T125500
+SUMMARY:Иностранный язык (практика)
+LOCATION:506\, Корпус 9
+DESCRIPTION:3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:6c38f787621a8e74@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T113500
+DTEND;TZID=Asia/Yekaterinburg:20270503T125500
 SUMMARY:Иностранный язык (практика)
 LOCATION:506\, Корпус 9
 DESCRIPTION:3 пара
@@ -787,6 +816,16 @@ UID:ecb0236ff6f67882@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270215T131000
 DTEND;TZID=Asia/Yekaterinburg:20270215T143000
+SUMMARY:Элективные дисциплины по физической
+  культуре и спорту (практика)
+LOCATION:Спортивный зал\, Корпус 3 - Спортзал
+DESCRIPTION:4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:0088807344cda994@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T131000
+DTEND;TZID=Asia/Yekaterinburg:20270222T143000
 SUMMARY:Элективные дисциплины по физической
   культуре и спорту (практика)
 LOCATION:Спортивный зал\, Корпус 3 - Спортзал
