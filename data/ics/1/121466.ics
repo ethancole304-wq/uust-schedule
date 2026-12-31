@@ -103,7 +103,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261214T093500
 DTEND;TZID=Asia/Yekaterinburg:20261214T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:d36edf18fbb56660@uust-schedule
@@ -112,7 +112,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260914T093500
 DTEND;TZID=Asia/Yekaterinburg:20260914T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1911e02567c35838@uust-schedule
@@ -121,7 +121,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260921T093500
 DTEND;TZID=Asia/Yekaterinburg:20260921T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1aa5c861ce14d884@uust-schedule
@@ -130,7 +130,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260928T093500
 DTEND;TZID=Asia/Yekaterinburg:20260928T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:79df27c9a75c7dca@uust-schedule
@@ -139,7 +139,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261005T093500
 DTEND;TZID=Asia/Yekaterinburg:20261005T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:545053240e8035c8@uust-schedule
@@ -148,7 +148,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261019T093500
 DTEND;TZID=Asia/Yekaterinburg:20261019T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:bd5ff5ef602776af@uust-schedule
@@ -157,7 +157,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261026T093500
 DTEND;TZID=Asia/Yekaterinburg:20261026T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:ea0acd11d1a864db@uust-schedule
@@ -166,7 +166,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261102T093500
 DTEND;TZID=Asia/Yekaterinburg:20261102T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:767cd5690f17ceb9@uust-schedule
@@ -175,7 +175,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261109T093500
 DTEND;TZID=Asia/Yekaterinburg:20261109T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:0f741decc442ac9e@uust-schedule
@@ -184,7 +184,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261116T093500
 DTEND;TZID=Asia/Yekaterinburg:20261116T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3998ef51e56307df@uust-schedule
@@ -193,7 +193,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261130T093500
 DTEND;TZID=Asia/Yekaterinburg:20261130T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:ee82b73082de2d3b@uust-schedule
@@ -202,7 +202,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261221T093500
 DTEND;TZID=Asia/Yekaterinburg:20261221T105500
 SUMMARY:Распознавание образов (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-404Б\n2 пара
+DESCRIPTION:ПРО-402Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:0620361cdc07acb0@uust-schedule
@@ -1216,7 +1216,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260916T113500
 DTEND;TZID=Asia/Yekaterinburg:20260916T125500
 SUMMARY:Инженерия знаний (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3744bc11ec23b827@uust-schedule
@@ -1225,7 +1225,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260923T113500
 DTEND;TZID=Asia/Yekaterinburg:20260923T125500
 SUMMARY:Инженерия знаний (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:d7c55bbdb533f607@uust-schedule
@@ -1234,7 +1234,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20260930T113500
 DTEND;TZID=Asia/Yekaterinburg:20260930T125500
 SUMMARY:Инженерия знаний (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:d1f9dd892f2e7b4b@uust-schedule
@@ -1243,7 +1243,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261007T113500
 DTEND;TZID=Asia/Yekaterinburg:20261007T125500
 SUMMARY:Инженерия знаний (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:fa369cac7378c4e8@uust-schedule
@@ -1252,7 +1252,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261014T113500
 DTEND;TZID=Asia/Yekaterinburg:20261014T125500
 SUMMARY:Инженерия знаний (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:3b772add4ce72689@uust-schedule
@@ -1261,7 +1261,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261021T113500
 DTEND;TZID=Asia/Yekaterinburg:20261021T125500
 SUMMARY:Инженерия знаний (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:fe6b1075da8cac2b@uust-schedule
@@ -1270,7 +1270,7 @@ DTSTART;TZID=Asia/Yekaterinburg:20261028T113500
 DTEND;TZID=Asia/Yekaterinburg:20261028T125500
 SUMMARY:Инженерия знаний (лекция)
 LOCATION:6-202\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1e918516e0ae3a39@uust-schedule

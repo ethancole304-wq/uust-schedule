@@ -725,7 +725,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260901T125500
 SUMMARY:Методы приближенных вычислений (лек
  ция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:69d7ddde0ac34101@uust-schedule
@@ -735,7 +735,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260908T125500
 SUMMARY:Методы приближенных вычислений (лек
  ция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:8e788b2ce8c3bfd1@uust-schedule
@@ -745,7 +745,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260915T125500
 SUMMARY:Методы приближенных вычислений (лек
  ция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:246636e1399dfa42@uust-schedule
@@ -755,7 +755,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260922T125500
 SUMMARY:Методы приближенных вычислений (лек
  ция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:4fd3b4c54cd8be00@uust-schedule
@@ -805,7 +805,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260901T143000
 SUMMARY:Методы приближенных вычислений (лек
  ция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-306Б\n4 пара
+DESCRIPTION:ПРО-308Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:69d199f7d611dea0@uust-schedule
@@ -815,7 +815,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260908T143000
 SUMMARY:Методы приближенных вычислений (лек
  ция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-306Б\n4 пара
+DESCRIPTION:ПРО-308Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:711415766f96d502@uust-schedule
@@ -825,7 +825,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260915T143000
 SUMMARY:Методы приближенных вычислений (лек
  ция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-306Б\n4 пара
+DESCRIPTION:ПРО-308Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:16064330e40e64b6@uust-schedule
@@ -835,7 +835,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260922T143000
 SUMMARY:Методы приближенных вычислений (лек
  ция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-306Б\n4 пара
+DESCRIPTION:ПРО-308Б\n4 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:9573e6d4be4531ce@uust-schedule
@@ -2186,7 +2186,7 @@ DTEND;TZID=Asia/Yekaterinburg:20260909T125500
 SUMMARY:Методы приближенных вычислений (лек
  ция)
 LOCATION:6-416\, Корпус 6
-DESCRIPTION:ПРО-306Б\n3 пара
+DESCRIPTION:ПРО-308Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
 UID:1151261043085bf6@uust-schedule
