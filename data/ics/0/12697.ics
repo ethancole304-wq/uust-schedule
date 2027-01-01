@@ -50,17 +50,6 @@ DESCRIPTION:Абдрахманова Римма Петровна\n2 пар
  а
 END:VEVENT
 BEGIN:VEVENT
-UID:68b8150c9de4eb9d@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270222T093500
-DTEND;TZID=Asia/Yekaterinburg:20270222T105500
-SUMMARY:Компьютерная обработка эксперимент
- альных данных (лекция)
-LOCATION:7-301\, Корпус 7
-DESCRIPTION:Абдрахманова Римма Петровна\n2 пар
- а
-END:VEVENT
-BEGIN:VEVENT
 UID:1de120c348626a75@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T093500
@@ -279,15 +268,6 @@ LOCATION:7-206\, Корпус 7
 DESCRIPTION:Павлов Сергей Владимирович\n3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:ccd7800781e55e79@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270222T113500
-DTEND;TZID=Asia/Yekaterinburg:20270222T125500
-SUMMARY:Системный анализ (лекция)
-LOCATION:7-206\, Корпус 7
-DESCRIPTION:Павлов Сергей Владимирович\n3 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:3023a703ff4c40d4@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
@@ -390,15 +370,6 @@ UID:594160f475229c10@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270215T131000
 DTEND;TZID=Asia/Yekaterinburg:20270215T143000
-SUMMARY:Компьютерное моделирование (лекция)
-LOCATION:7-206\, Корпус 7
-DESCRIPTION:Валеева Аида Фаритовна\n4 пара
-END:VEVENT
-BEGIN:VEVENT
-UID:f187aa90db386fd5@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270222T131000
-DTEND;TZID=Asia/Yekaterinburg:20270222T143000
 SUMMARY:Компьютерное моделирование (лекция)
 LOCATION:7-206\, Корпус 7
 DESCRIPTION:Валеева Аида Фаритовна\n4 пара

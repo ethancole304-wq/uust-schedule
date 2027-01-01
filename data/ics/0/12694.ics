@@ -346,15 +346,6 @@ LOCATION:7-201\, Корпус 7
 DESCRIPTION:Валеева Аида Фаритовна\n3 пара
 END:VEVENT
 BEGIN:VEVENT
-UID:f71f8fc033fc781e@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270222T113500
-DTEND;TZID=Asia/Yekaterinburg:20270222T125500
-SUMMARY:Методы оптимизации (лекция)
-LOCATION:7-201\, Корпус 7
-DESCRIPTION:Валеева Аида Фаритовна\n3 пара
-END:VEVENT
-BEGIN:VEVENT
 UID:662c26f9b24fdb74@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
@@ -420,17 +411,6 @@ UID:818f004e4c8a0259@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270215T131000
 DTEND;TZID=Asia/Yekaterinburg:20270215T143000
-SUMMARY:Системы автоматизированного проект
- ирования (лекция)
-LOCATION:7-201\, Корпус 7
-DESCRIPTION:Верхотурова Галина Николаевна\n4 п
- ара
-END:VEVENT
-BEGIN:VEVENT
-UID:867edc9546a73ad7@uust-schedule
-DTSTAMP:20260831T000000Z
-DTSTART;TZID=Asia/Yekaterinburg:20270222T131000
-DTEND;TZID=Asia/Yekaterinburg:20270222T143000
 SUMMARY:Системы автоматизированного проект
  ирования (лекция)
 LOCATION:7-201\, Корпус 7
