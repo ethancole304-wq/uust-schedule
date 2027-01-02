@@ -238,6 +238,15 @@ LOCATION:6-304\, Корпус 6
 DESCRIPTION:Закиева Елена Шавкатовна\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:4cae4a7c45821591@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T093500
+DTEND;TZID=Asia/Yekaterinburg:20270222T105500
+SUMMARY:Системный анализ (лекция)
+LOCATION:6-304\, Корпус 6
+DESCRIPTION:Закиева Елена Шавкатовна\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:e64bcc3bfe939650@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T093500
@@ -399,6 +408,17 @@ UID:8e978f0ff65af69e@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270215T113500
 DTEND;TZID=Asia/Yekaterinburg:20270215T125500
+SUMMARY:Теория вычислительных процессов и с
+ труктур (лекция)
+LOCATION:402\, Корпус 9
+DESCRIPTION:Валиахметова Юлия Ильясовна\n3 пар
+ а
+END:VEVENT
+BEGIN:VEVENT
+UID:a5d90d38e4165d72@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T113500
+DTEND;TZID=Asia/Yekaterinburg:20270222T125500
 SUMMARY:Теория вычислительных процессов и с
  труктур (лекция)
 LOCATION:402\, Корпус 9

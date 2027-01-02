@@ -37,6 +37,16 @@ LOCATION:6-416\, Корпус 6
 DESCRIPTION:ТОП-108Б\n2 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:9ba1f9b2e551564b@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T093500
+DTEND;TZID=Asia/Yekaterinburg:20270222T105500
+SUMMARY:Введение в искусственный интеллект (
+ лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:ТОП-108Б\n2 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:5e570249cd710a40@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T093500
@@ -287,6 +297,16 @@ LOCATION:6-416\, Корпус 6
 DESCRIPTION:МО-305Б\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:daa52e8bd73779ad@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T113500
+DTEND;TZID=Asia/Yekaterinburg:20270222T125500
+SUMMARY:Современные проблемы информационны
+ х технологий (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:87aae7b13f5f2cb4@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
@@ -361,6 +381,16 @@ UID:4984ca55d3ebd881@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270426T113500
 DTEND;TZID=Asia/Yekaterinburg:20270426T125500
+SUMMARY:Современные проблемы информационны
+ х технологий (лекция)
+LOCATION:6-416\, Корпус 6
+DESCRIPTION:МО-305Б\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:97712d2c3ab6484f@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T113500
+DTEND;TZID=Asia/Yekaterinburg:20270503T125500
 SUMMARY:Современные проблемы информационны
  х технологий (лекция)
 LOCATION:6-416\, Корпус 6

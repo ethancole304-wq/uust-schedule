@@ -122,6 +122,17 @@ LOCATION:6-201\, Корпус 6
 DESCRIPTION:ЭАС-203С\n3 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:4a7179d238d2da36@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T113500
+DTEND;TZID=Asia/Yekaterinburg:20270222T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:cd7ac7d23a9f4659@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T113500
@@ -203,6 +214,17 @@ UID:e5be2d3008480ffe@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270426T113500
 DTEND;TZID=Asia/Yekaterinburg:20270426T125500
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:ЭАС-203С\n3 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:24c2363d3bee717c@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T113500
+DTEND;TZID=Asia/Yekaterinburg:20270503T125500
 SUMMARY:Предметно-ориентированные автомати
  зированные информационные системы (лекц
  ия)
@@ -308,6 +330,17 @@ LOCATION:6-201\, Корпус 6
 DESCRIPTION:СТС-203С\n4 пара
 END:VEVENT
 BEGIN:VEVENT
+UID:80045c5aad6a3f11@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270222T131000
+DTEND;TZID=Asia/Yekaterinburg:20270222T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
 UID:08bc0be524efe8db@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270301T131000
@@ -389,6 +422,17 @@ UID:59b57bdb77f13559@uust-schedule
 DTSTAMP:20260831T000000Z
 DTSTART;TZID=Asia/Yekaterinburg:20270426T131000
 DTEND;TZID=Asia/Yekaterinburg:20270426T143000
+SUMMARY:Предметно-ориентированные автомати
+ зированные информационные системы (лекц
+ ия)
+LOCATION:6-201\, Корпус 6
+DESCRIPTION:СТС-203С\n4 пара
+END:VEVENT
+BEGIN:VEVENT
+UID:3e67d2ac073d3001@uust-schedule
+DTSTAMP:20260831T000000Z
+DTSTART;TZID=Asia/Yekaterinburg:20270503T131000
+DTEND;TZID=Asia/Yekaterinburg:20270503T143000
 SUMMARY:Предметно-ориентированные автомати
  зированные информационные системы (лекц
  ия)
